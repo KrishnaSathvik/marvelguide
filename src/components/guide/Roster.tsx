@@ -51,7 +51,13 @@ export function Roster() {
               </div>
               <Art artKey={`char-${h.id}`} alt={h.n} label="Character art" icon="users" color={t.c} sizes="(max-width: 640px) 50vw, 20vw" />
               <div className="tx">
-                {h.rm ? <span className="rmtag">Rumored</span> : h.tz ? <span className="rmtag tz">Set up on screen</span> : null}
+                {h.id === "strange" ? (
+                  <span className="rmtag nx">Not expected</span>
+                ) : h.rm ? (
+                  <span className="rmtag">Rumored</span>
+                ) : h.tz ? (
+                  <span className="rmtag tz">Canon setup</span>
+                ) : null}
                 <b className="nm">{h.n}</b>
                 <div className="ac">
                   {h.a}

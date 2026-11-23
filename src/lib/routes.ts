@@ -15,7 +15,8 @@ export const GUIDE_STEPS = [
   { slug: "story", legacyId: "story", label: "Story", title: "The story so far" },
   { slug: "watch", legacyId: "watch", label: "Watch", title: "What to watch" },
   { slug: "universes", legacyId: "universes", label: "Universes", title: "The 3 universes" },
-  { slug: "characters", legacyId: "roster", label: "Characters", title: "The characters" },
+  { slug: "characters", legacyId: "roster", label: "Characters", title: "The players" },
+  { slug: "doom", legacyId: "doom", label: "Doom", title: "What does Doom want?" },
 ] as const;
 
 export type GuideStep = (typeof GUIDE_STEPS)[number];
@@ -84,6 +85,15 @@ export function mcuGroupHref(group: McuGroup) {
 
 export const MCU_HOME = mcuGroupHref(MCU_GROUPS[0]);
 
+const MCU_LAST_GROUP = MCU_GROUPS[MCU_GROUPS.length - 1];
+const MCU_LAST_CHAPTER = MCU_LAST_GROUP.chapters[MCU_LAST_GROUP.chapters.length - 1];
+
+/** Last MCU Explained page. The header order continues from here into Posters. */
+export const MCU_END = {
+  href: `/mcu/${MCU_LAST_GROUP.slug}/${MCU_LAST_CHAPTER.slug}`,
+  title: MCU_LAST_CHAPTER.title,
+};
+
 /**
  * Old single-page hash links (#watch, #g-basics, #e-films …) → new URLs.
  * Hashes never reach the server, so <HashRedirect/> applies this on the client.
@@ -103,6 +113,7 @@ export function legacyHashTarget(hash: string): string | null | undefined {
     links: "/links",
     official: "/links",
     edit: null,
+    theories: "/guide/doom",
   };
   if (id in fixed) return fixed[id];
   const step = GUIDE_STEPS.find((s) => s.legacyId === id);

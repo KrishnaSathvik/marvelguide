@@ -6,7 +6,7 @@
   "i": "shield",
   "what": "The Avengers undo Thanos's snap with a time heist, and it costs them. Tony Stark dies using the Stones. Steve Rogers goes back in time to live the life he missed with Peggy, then returns as an old man and hands the shield to Sam Wilson. Thor gives up the throne and flies off with the Guardians.",
   "why": "The people who held the MCU together are gone or retired. No new Avengers team forms after this.",
-  "lead": "The heist leaves one loose end. In 2012, a Loki grabs the Tesseract and disappears. That small slip is what drags the TVA, and the whole multiverse, into the story."
+  "lead": "The heist leaves one loose end. In 2012, a Loki grabs the Tesseract and disappears. That small slip is what drags the TVA, and the whole multiverse, into the story. Steve's choice to stay is no longer just a goodbye. The Encore footage treats that life as where Doomsday starts."
  },
  {
   "y": "2021–23",
@@ -54,12 +54,30 @@
   "lead": "The Fantastic Four are heading for our universe, and Doom has already found their son. That's the setup Doomsday opens on."
  },
  {
+  "y": "2026",
+  "h": "The warning arrives",
+  "w": "Avengers: Endgame: Encore",
+  "i": "git-branch",
+  "what": "The rerelease adds scenes that were not in the 2019 cut. Loki comes to the home Steve built with Peggy and says he is there to help. Doom appears to Bruce Banner and tells him he is there to collect him. The TVA watches Earth-10005 head into an incursion with an unidentified Earth-1127, then more than 3,000 other incursions appear. The footage also cuts Tony forging his first armor against Victor forging the Doom mask.",
+  "why": "Anthony Russo has called this Steve and Peggy continuation the place where Doomsday is born. Joe Russo has said these scenes are clues, and they will not simply be replayed inside the movie.",
+  "lead": "Doom is not shown raising an army here. He is collecting specific people, while the TVA is already counting a collapsing multiverse. Kevin Feige has said the man forging the mask is Victor von Doom."
+ },
+ {
+  "y": "2026",
+  "h": "The Scarlet Witch awakens",
+  "w": "VisionQuest",
+  "i": "flame",
+  "what": "Episode 8, “Forever,” leaves Vision alive again, with Billy and Tommy. A second post-credits scene returns to Wanda under Mount Wundagore. Doom lifts the rubble and says, “Scarlet Witch, awaken. Your power will be mine.” She wakes.",
+  "why": "Wanda is alive, and Doom wants her power. Vision, Billy, and Tommy are together on one side of that story. She is with Doom on the other.",
+  "lead": "The show does not say what he does with that power. It does say she is part of what he is building."
+ },
+ {
   "y": "Dec 18, 2026",
   "h": "Doomsday",
   "w": "Avengers: Doomsday",
   "i": "flame",
-  "what": "Marvel's official pitch is that heroes from three separate universes end up on a collision course against a threat unlike any before. Feige told Empire the Avengers reassemble for the first time since Endgame, this time led by Sam Wilson. He also shut down the Tony Stark theory: Doom isn't a variant of Tony, “He's Victor Von Doom.” Joe Russo says Doom looking like Tony will all make sense when you see the film.",
-  "why": "Everything since Endgame lands here: the open multiverse, the incursions, the Fox X-Men, the Fantastic Four and Doom.",
+  "what": "Marvel's official pitch is that heroes from three separate universes end up on a collision course against a threat unlike any before. The final trailer shows the life Steve built with Peggy, including their son Steven Grant Rogers, and the Fantastic Four arriving at that house. Doom sends Sentinels. Cyclops calls the X-Men. Feige told Empire the Avengers reassemble for the first time since Endgame, led by Sam Wilson, and that Doom is Victor von Doom.",
+  "why": "The open multiverse, the incursions, Earth-10005, Earth-828, Steve's altered life, Banner, and Wanda all land here.",
   "lead": "It's part one of two. The Russos say Doomsday and Secret Wars (Dec 17, 2027) tell one story together, connected like Infinity War and Endgame were, but not in exactly the same way."
  }
 ]

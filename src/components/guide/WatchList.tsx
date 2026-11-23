@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Art } from "@/components/Art";
+import { ENCORE_POSTER, PosterFrame } from "@/components/EncorePosters";
 import { Icon } from "@/components/Icon";
 import { C, CAST, LANE, OFFICIAL, TRACKS, WATCH, type TrackKey } from "@/content";
 import { useSearchReveal } from "@/lib/search-events";
@@ -40,7 +41,7 @@ const useStored = (k: string) => useSyncExternalStore(subscribe, () => read(k), 
 const TABS: { k: TrackKey; b: string; s: string }[] = [
   { k: "weekend", b: "Weekend sprint", s: "5 titles · ~11.5 hrs" },
   { k: "official", b: "Official Disney+ 15", s: "14 films + Loki · ~41 hrs" },
-  { k: "deep", b: "Deep cuts", s: "6 fan-favorite extras" },
+  { k: "deep", b: "Deep cuts", s: "7 extras, including Encore" },
 ];
 
 const byId = Object.fromEntries(WATCH.map((x) => [x.id, x]));
@@ -176,7 +177,11 @@ export function WatchList({ list }: { list?: string }) {
               className={["wc", done[id] ? "done" : "", i < visible ? "show" : ""].filter(Boolean).join(" ")}
             >
               <div className="pw">
-                <Art artKey={`poster-${id}`} alt={`${x.n} poster`} label="Poster" icon="film" color={c} sizes="(max-width: 640px) 100vw, 25vw" />
+                {id === "encore" ? (
+                  <PosterFrame src={ENCORE_POSTER} alt="Avengers: Endgame: Encore poster" />
+                ) : (
+                  <Art artKey={`poster-${id}`} alt={`${x.n} poster`} label="Poster" icon="film" color={c} sizes="(max-width: 640px) 100vw, 25vw" />
+                )}
                 <span className="num">{String(i + 1).padStart(2, "0")}</span>
                 {off && track !== "official" && (
                   <span className="off">
@@ -203,7 +208,11 @@ export function WatchList({ list }: { list?: string }) {
                   </span>
                   <span>
                     <Icon name="clock" />
-                    {x.m ? (series ? "~" : "") + fmt(x.m) : series ? "Disney+" : "Theatrical"}
+                    {x.m
+                      ? (series ? "~" : "") + fmt(x.m)
+                      : x.link?.includes("disneyplus.com")
+                        ? "Disney+"
+                        : "Theatrical"}
                   </span>
                 </div>
                 {cast && (

@@ -10,8 +10,8 @@ export function CharactersStep() {
         icon="users"
         kicker="Step 4 · Characters"
         title="The"
-        accent="confirmed roster"
-        lede="Marvel's confirmed cast, Scarlet Witch (set up on screen in VisionQuest's finale), two strongly rumored extras (marked Rumored, at the end), and where to meet each character first."
+        accent="players"
+        lede="Confirmed cast, Scarlet Witch (canon setup in VisionQuest), rumored names, and Doctor Strange, who the actor has said is not part of this chapter. Each card says where to meet them first."
       />
       <div className="doom rv" id="char-doom">
         <Art artKey="char-doom" alt="Doctor Doom" label="Doctor Doom" />
@@ -49,6 +49,17 @@ export function CharactersStep() {
         </div>
       </div>
       <Roster />
+      <article className="box rv" id="not-listed" style={{ marginTop: 22 }}>
+        <div className="top">
+          <h4>Not on this roster</h4>
+          <span className="tag rumor">Rumor</span>
+        </div>
+        <p>
+          Wolverine and Deadpool are the stronger rumors. Earth-10005 is in the film, and their names have shown up in
+          writing-credit reporting. A credit is not a casting announcement. Tom Holland is absent from the current
+          official list. Tobey Maguire is a rumor tied to the unidentified Earth-1127.
+        </p>
+      </article>
     </>
   );
 }

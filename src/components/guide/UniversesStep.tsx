@@ -45,6 +45,21 @@ export function UniversesStep() {
           </Row>
         ))}
       </div>
+      <article className="box mystery rv" id="earth-1127">
+        <div className="top">
+          <h4>Earth-1127</h4>
+          <span className="tag rumor">Unknown</span>
+        </div>
+        <p>
+          It appears on the TVA board in Endgame: Encore, entering an incursion with Earth-10005. Marvel has not
+          identified the universe. The Raimi films are usually numbered Earth-96283, so calling 1127 Tobey&apos;s Earth
+          is not confirmed.
+        </p>
+      </article>
+      <p className="why rv" id="incursion">
+        <b>What an incursion is.</b> Two universes begin colliding. If that collision is not stopped, one or both
+        realities can be destroyed. Heroes can be protecting their own world and still end up fighting each other.
+      </p>
       <div className="collide rv" id="collide-box">
         <h3>How they end up colliding</h3>
         <ol id="collide">

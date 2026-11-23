@@ -10,6 +10,9 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   cacheComponents: true,
   poweredByHeader: false,
+  async redirects() {
+    return [{ source: "/guide/theories", destination: "/guide/doom", permanent: true }];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

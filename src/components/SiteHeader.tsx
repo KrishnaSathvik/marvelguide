@@ -54,7 +54,8 @@ export function SiteHeader() {
       <header className="topbar">
         <div className="wrap">
           <Link className="logo" href="/" aria-label="Marvel Guide home">
-            <Image src="/brand/wordmark.png" alt="Marvel Guide" width={640} height={135} priority sizes="200px" />
+            <Image className="logo-full" src="/brand/wordmark.png" alt="Marvel Guide" width={640} height={135} priority sizes="200px" />
+            <Image className="logo-mark" src="/brand/favicon.png" alt="" width={48} height={48} priority />
           </Link>
           <nav className="tabsnav" aria-label="Pages">
             {TABS.map((t) => (

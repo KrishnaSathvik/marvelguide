@@ -72,8 +72,12 @@ async function ChapterPage({ params }: { params: PageProps<"/mcu/[group]/[chapte
         />
         <Chapter id={r.chapter.legacyId} />
         <Pager
-          prev={prev ? { href: href(prev), title: prev.chapter.title } : null}
-          next={next ? { href: href(next), title: next.chapter.title } : null}
+          prev={
+            prev
+              ? { href: href(prev), title: prev.chapter.title }
+              : { href: "/guide/doom", title: "What does Doom want?" }
+          }
+          next={next ? { href: href(next), title: next.chapter.title } : { href: "/posters", title: "Posters" }}
         />
       </div>
     </section>

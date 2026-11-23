@@ -156,6 +156,9 @@
     height: 40px;
     width: auto;
   }
+  .logo-mark {
+    display: none;
+  }
   .tabsnav {
     display: flex;
     gap: 4px;
@@ -216,25 +219,40 @@
       height: 34px;
     }
   }
-  /* phones: logo shrinks to one block, Home tab hidden (logo is home), tabs scroll */
+  /* phones: favicon only, labels fill the bar instead of floating in it */
   @media (max-width: 640px) {
+    :root {
+      --topbar-h: 48px;
+    }
     .topbar .wrap {
       gap: 8px;
+      padding-left: 10px;
+      padding-right: 8px;
     }
     .logo {
-      height: 42px;
+      width: 34px;
+      height: 34px;
+      flex: 0 0 34px;
+      overflow: hidden;
     }
-    .logo img {
-      height: 26px;
+    .logo:hover {
+      transform: none;
+    }
+    a.logo > .logo-full {
+      display: none;
+    }
+    a.logo > .logo-mark {
+      display: block;
+      width: 34px;
+      height: 34px;
+      max-width: 34px;
     }
     .tabsnav {
-      gap: 2px;
+      gap: 0;
       min-width: 0;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-    .tabsnav::-webkit-scrollbar {
-      display: none;
+      flex: 1 1 auto;
+      justify-content: space-between;
+      overflow: hidden;
     }
     .tabsnav .lg,
     .tabsnav .hm {
@@ -244,8 +262,9 @@
       display: inline;
     }
     .tabsnav a {
-      padding: 7px 5px;
-      font-size: 11.5px;
+      padding: 4px 2px;
+      font-size: 12.5px;
+      line-height: 1;
       letter-spacing: 0.04em;
     }
   }
@@ -379,6 +398,10 @@
     background: var(--blue);
     color: #fff;
   }
+  .tc .rmtag.nx {
+    background: var(--ink);
+    color: var(--yellow);
+  }
 }
 
 /* ---------- chatbot (Phase 5): modern chat with comic accents ---------- */
@@ -445,6 +468,17 @@
     .chat-fab {
       right: 12px;
       bottom: 12px;
+      gap: 0;
+      padding: 3px;
+      border-radius: 50%;
+    }
+    .chat-fab .chat-fab-label {
+      display: none;
+    }
+    .chat-fab img {
+      width: 44px;
+      height: 44px;
+      margin: 0;
     }
     .cb-panel-wrap {
       inset: 8px;
@@ -525,6 +559,11 @@
   .cb-act .ico {
     width: 18px;
     height: 18px;
+  }
+  .cb-x {
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    background: var(--white);
   }
 
   .cb-avatar {
@@ -919,5 +958,12 @@
     .cb-typing i {
       opacity: 0.6;
     }
+  }
+}
+
+/* Unlayered so it wins over the base --topbar-h. The phone bar is shorter than 60px. */
+@media (max-width: 640px) {
+  :root {
+    --topbar-h: 48px;
   }
 }

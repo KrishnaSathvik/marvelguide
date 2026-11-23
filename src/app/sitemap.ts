@@ -4,9 +4,13 @@ import { doomPosterShots, posterPageCount, posterPageHref, posterShots } from "@
 import { GUIDE_STEPS, MCU_GROUPS } from "@/lib/routes";
 import { SITE } from "@/lib/seo";
 
+/** Content revision reflected in lastmod. Redirects are not listed. */
+const UPDATED = new Date("2026-11-23T15:30:00.000Z");
+
 /**
- * Every indexable page. Redirects (/guide, /mcu, /mcu/[group]) are omitted.
- * /ask stays reachable from the chat button and is left out on purpose.
+ * Every indexable page.
+ * Left out on purpose: /guide, /mcu, and /mcu/[group] (they redirect),
+ * /guide/theories (308 to /guide/doom), /ask, /api, and /ingest.
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const posters = doomPosterShots(await getArtMap()).length + posterShots().length;
@@ -19,5 +23,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/faq",
     "/links",
   ];
-  return paths.map((p) => ({ url: `${SITE.url}${p === "/" ? "" : p}` }));
+  return paths.map((p) => ({
+    url: `${SITE.url}${p === "/" ? "" : p}`,
+    lastModified: UPDATED,
+  }));
 }

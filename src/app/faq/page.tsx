@@ -7,6 +7,7 @@ import { Spoiler } from "@/components/Spoiler";
 import { FAQ } from "@/content";
 import { faqParts, faqPlain, isFaqLink, type FaqPart } from "@/lib/faq";
 import { Reveal } from "@/components/Reveal";
+import { Pager } from "@/components/ui";
 
 export const metadata: Metadata = pageMeta({
   title: "Avengers: Doomsday FAQ",
@@ -76,6 +77,7 @@ export default function FaqPage() {
           <div id="qas">
             <FaqAnswers />
           </div>
+          <Pager prev={{ href: "/news", title: "News" }} next={{ href: "/links", title: "Official links" }} />
         </div>
       </section>
     </main>

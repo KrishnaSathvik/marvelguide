@@ -11,6 +11,7 @@ const TAGS: Record<string, [string, string]> = {
   theory: ["theory", "Theory"],
   edit: ["edit", "Editorial"],
   rumor: ["rumor", "Rumor"],
+  connected: ["soft", "Connected"],
 };
 
 /** Certainty label (legacy `tagH`). */

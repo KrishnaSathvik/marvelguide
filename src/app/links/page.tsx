@@ -3,6 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 import { LINKS } from "@/content";
 import { Reveal } from "@/components/Reveal";
+import { Pager } from "@/components/ui";
 
 export const metadata: Metadata = pageMeta({
   title: "Official links",
@@ -41,6 +42,7 @@ export default function LinksPage() {
             ))}
           </div>
           <p className="disclaimer rv">Unofficial fan project. Not affiliated with Marvel or Disney.</p>
+          <Pager prev={{ href: "/faq", title: "FAQ" }} next={null} />
         </div>
       </section>
     </main>

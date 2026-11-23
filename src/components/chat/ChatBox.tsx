@@ -4,6 +4,7 @@ import { useChat } from "@ai-sdk/react";
 import type { UIMessage } from "ai";
 import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ComponentProps, type ReactNode } from "react";
 import posthog from "posthog-js";
 import ReactMarkdown from "react-markdown";
@@ -157,6 +158,7 @@ export function ChatBox({
   const [input, setInput] = useState("");
   const [human, setHuman] = useState(humanVerified);
   const mdComponents = useMemo(() => ({ a: makeMdLink(onClose) }), [onClose]);
+  const router = useRouter();
   const listRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const stick = useRef(true);
@@ -224,15 +226,26 @@ export function ChatBox({
           </button>
         )}
         {variant === "panel" && (
-          <>
-            <Link href="/ask" className="cb-act" aria-label="Open full page" title="Full page" onClick={onClose}>
-              <Icon name="maximize-2" />
-            </Link>
-            <button type="button" className="cb-act" onClick={onClose} aria-label="Close" title="Close">
-              <Icon name="x" />
-            </button>
-          </>
+          <Link href="/ask" className="cb-act" aria-label="Open full page" title="Full page" onClick={onClose}>
+            <Icon name="maximize-2" />
+          </Link>
         )}
+        <button
+          type="button"
+          className="cb-act cb-x"
+          onClick={() => {
+            if (variant === "panel") {
+              onClose?.();
+              return;
+            }
+            if (window.history.length > 1) router.back();
+            else router.push("/");
+          }}
+          aria-label="Close"
+          title="Close"
+        >
+          <Icon name="x" />
+        </button>
       </header>
 
       <div

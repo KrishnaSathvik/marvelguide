@@ -36,8 +36,8 @@ export function ChatLauncher() {
     </div>
   ) : (
     <button type="button" className="chat-fab" onClick={() => setOpen(true)} aria-label="Ask the Watcher">
-      <Image src="/brand/watcher.png" alt="" width={256} height={256} sizes="34px" />
-      Ask the Watcher
+      <Image src="/brand/watcher.png" alt="" width={256} height={256} sizes="44px" />
+      <span className="chat-fab-label">Ask the Watcher</span>
     </button>
   );
 }

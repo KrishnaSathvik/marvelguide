@@ -1,5 +1,37 @@
 [
  {
+  "id": "news-trailer",
+  "section": "latest",
+  "source": "Marvel Entertainment",
+  "tag": "Official",
+  "big": true,
+  "title": "The final trailer is here",
+  "body": [
+   "Marvel Entertainment posted the last trailer, captioned “Team up and stand together.” It plays on the home page. Doomsday is in theaters December 18.",
+   "It shows the life Steve Rogers built with Peggy Carter, and their teenage son. The Fantastic Four arrive at that house to bring Steve back. The boy walks in on them and asks, “Holy crap! Dad, were you a superhero?”",
+   "Doom sends Sentinels at the heroes. Cyclops yells “To me, my X-Men.” Nightcrawler teleports in Gambit, Mystique, and Beast, and the fight fills out with Mister Fantastic, Shang-Chi, Thor, and Yelena.",
+   "The boy is addressed as Steven Grant Rogers, Steve's own full name. The trailer does not show him with powers or a suit. Screen Rant identifies the actor as Wesley Holloway. Doom says the heroes have lived stolen lives, and that they have to give them back. The Sentinels line up with the giant green armor on the posters."
+  ],
+  "links": [
+   {
+    "name": "Marvel Entertainment",
+    "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+   },
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-1236893948/"
+   },
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/avengers-doomsday-final-trailer-12272341"
+   },
+   {
+    "name": "Screen Rant",
+    "url": "https://screenrant.com/avengers-doomsday-trailer-final-marvel/"
+   }
+  ]
+ },
+ {
   "id": "news-posters",
   "section": "latest",
   "source": "Marvel Studios",
@@ -11,7 +43,7 @@
    "The pairs: Reed Richards with Professor X, Bucky Barnes with Shang-Chi, M'Baku with Nightcrawler, Thor with Steve Rogers, Magneto with Shuri, Sam Wilson with Cyclops, Sue Storm with Namor, Gambit with Yelena Belova, Red Guardian with Ant-Man, and Loki with Mystique.",
    "Nightcrawler has white hair and a sword. Steve is in a black T-shirt with Mjolnir, and that lightning is blue. Thor's lightning, off Stormbreaker, is yellow. Sam carries the shield. Red Guardian has his. Gambit's staff is charged pink, and blue energy runs along Yelena's arms.",
    "A giant armored figure stands behind several of the pairs: green eyes, a glowing palm, and a round light in the chest.",
-   "Fans are reading the pairs as team-ups. Sue and Namor on the same side after Wakanda Forever. Loki beside Mystique, two shapeshifters. Magneto next to Shuri, metal next to vibranium. Sam out front with Cyclops. And that yellow lightning on Thor is the Odinforce, the power Odin used.",
+   "Fans are reading the pairs as team-ups, not as a published team sheet. Sue and Namor on the same side after Wakanda Forever. Loki beside Mystique, two shapeshifters. Magneto next to Shuri, metal next to vibranium. Sam out front with Cyclops. Thor's lightning is yellow. Fans read that as the Odinforce. The posters show the color. They don't name the power.",
    "The chest light is drawn like an arc reactor, and Doom's armor is the same green. IGN is calling the figures Sentinels and Doombots. It looks narrower than that: Doom built them on Stark tech, not a straight copy of the Fox Sentinels. The posters don't say so. This set is pairings, not the whole cast. Johnny, Ben, the Hulk, and Wanda are not on these 11, and that is not a cut."
   ],
   "links": [
@@ -36,7 +68,7 @@
   "tag": "Official",
   "title": "The Hulk is in Doomsday",
   "body": [
-   "After months of Mark Ruffalo saying no, The Hollywood Reporter reports he's officially back as Bruce Banner. He last played the Hulk in Spider-Man: Brand New Day."
+   "After months of Mark Ruffalo saying no, The Hollywood Reporter reports he's officially back as Bruce Banner. He last played the Hulk in Spider-Man: Brand New Day. Endgame: Encore also puts Doom in a scene with him. That part is in the Encore spoilers below."
   ],
   "links": [
    {
@@ -51,12 +83,12 @@
  },
  {
   "id": "news-runtime",
-  "section": "latest",
+  "section": "release",
   "source": "Report",
-  "tag": "Unconfirmed",
+  "tag": "Report",
   "title": "Runtime: about 2½ hours",
   "body": [
-   "Brazilian outlet Omelete reports the cut runs 2h 29m 36s (about 149 minutes), the same as Infinity War. The Infinity Vision edition is said to run 2h 30m 55s, roughly 90 seconds longer because of one extra scene. Disney declined to comment."
+   "Joe Russo has described the movie as roughly two and a half hours. Brazilian outlet Omelete reports a cut of 2h 29m 36s. Disney has not posted an official runtime, and the exact minute count can still change."
   ],
   "links": [
    {
@@ -67,7 +99,7 @@
  },
  {
   "id": "news-release",
-  "section": "latest",
+  "section": "release",
   "source": "Release plan",
   "tag": "Official",
   "title": "Dec 16 internationally, Dec 18 in the US",
@@ -103,7 +135,7 @@
  },
  {
   "id": "news-encore",
-  "section": "latest",
+  "section": "encore",
   "source": "Disney+",
   "tag": "Canon",
   "title": "Endgame: Encore is streaming",
@@ -122,12 +154,12 @@
  },
  {
   "id": "news-boxoffice",
-  "section": "latest",
+  "section": "release",
   "source": "Box office tracking",
   "tag": "Unconfirmed",
-  "title": "Eyeing a $1B+ opening",
+  "title": "Trackers expect a monster opening",
   "body": [
-   "Analysts on social media put global presales near $150 million and talk of the biggest worldwide opening ever, above $1 billion. These are unofficial tracking numbers, not studio figures."
+   "Separate from Disney's $50 million advance-sales figure, tracking talk includes a $400 million domestic opening and a $1 billion worldwide one. Those are forecasts and fan models, not studio guarantees."
   ],
   "links": [
    {
@@ -254,6 +286,352 @@
    {
     "name": "ComingSoon",
     "url": "https://www.comingsoon.net/movies/news/2220104-stitch-marvel-cosbi-collection-series-2"
+   }
+  ]
+ },
+ {
+  "id": "news-son",
+  "section": "trailer",
+  "source": "Final trailer",
+  "tag": "Official",
+  "title": "Steve Rogers has a son",
+  "body": [
+   "The trailer opens on the life Steve built with Peggy. They have a teenage son, and he is addressed as Steven Grant Rogers — Steve's own full name.",
+   "The boy asks if his dad was a superhero. Steve says there were six of them, and they were called the Avengers.",
+   "Nothing in the trailer shows the son with powers, a shield, or a suit. Screen Rant identifies the actor as Wesley Holloway."
+  ],
+  "links": [
+   {
+    "name": "Marvel Entertainment",
+    "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+   },
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/avengers-doomsday-final-trailer-12272341"
+   },
+   {
+    "name": "Screen Rant",
+    "url": "https://screenrant.com/avengers-doomsday-trailer-final-marvel/"
+   }
+  ]
+ },
+ {
+  "id": "news-f4-steve",
+  "section": "trailer",
+  "source": "Final trailer",
+  "tag": "Official",
+  "title": "The Fantastic Four come for Steve",
+  "body": [
+   "Steve is home. The Fantastic Four arrive at that house, and the quiet ending of Endgame is over.",
+   "What we don't know: why they need Steve specifically. Variety reads the trip as them going back in time to pull him into the main fight."
+  ],
+  "links": [
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/avengers-doomsday-final-trailer-12272341"
+   },
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-1236893948/"
+   }
+  ]
+ },
+ {
+  "id": "news-stolen",
+  "section": "trailer",
+  "source": "Marvel Guide theory",
+  "tag": "Theory",
+  "title": "“You have lived stolen lives”",
+  "body": [
+   { "label": "What Doom says.", "text": "“All of you have lived stolen lives.” Then they have to give them back. The line has shown up more than once in the marketing." },
+   { "label": "What it may mean.", "text": "Lives that exist because someone changed a timeline or crossed a universe: Steve and Peggy's son, Loki surviving 2012, Wanda trying to get a family back, Thor's daughter Love, maybe Franklin Richards." },
+   { "label": "What it does not prove.", "text": "Marvel has not defined the phrase. Steve staying with Peggy is part of the conversation. It is not established as the sole cause of the crisis." }
+  ],
+  "links": [
+   {
+    "name": "Marvel Entertainment",
+    "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+   },
+   {
+    "name": "The Direct",
+    "url": "https://thedirect.com/article/doctor-doom-chilling-threat-avengers-doomsday-teaser"
+   }
+  ]
+ },
+ {
+  "id": "news-cyclops",
+  "section": "trailer",
+  "source": "Final trailer",
+  "tag": "Official",
+  "title": "“To me, my X-Men”",
+  "body": [
+   "Cyclops calls the X-Men in as Doom's Sentinels hit. Nightcrawler brings Gambit, Mystique, and Beast into the fight, with Mister Fantastic, Shang-Chi, Thor, and Yelena already in it.",
+   "Entertainment Weekly confirms the line and the Sentinel attack. The X-Men are a side in the story, not a poster cameo."
+  ],
+  "links": [
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/avengers-doomsday-final-trailer-12272341"
+   },
+   {
+    "name": "Marvel Entertainment",
+    "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+   }
+  ]
+ },
+ {
+  "id": "news-kate",
+  "section": "latest",
+  "source": "Variety",
+  "tag": "Confirmed",
+  "title": "Kate Bishop is back",
+  "body": [
+   "Hailee Steinfeld is returning as Kate Bishop. Kathryn Newton's Cassie Lang is already on the announced cast. Kamala Khan is still not on it."
+  ],
+  "links": [
+   {
+    "name": "Variety",
+    "url": "https://au.variety.com/2026/film/news/hailee-steinfeld-avengers-doomsday-kate-bishop-42838/"
+   }
+  ]
+ },
+ {
+  "id": "news-encore-loki",
+  "section": "encore",
+  "source": "Endgame: Encore",
+  "tag": "Canon",
+  "title": "Loki visits Steve and Peggy",
+  "body": [],
+  "spoiler": [
+   "Loki arrives at the home Steve built with Peggy and says he is there to help. The Russos have pointed at this extension as the start of the Doomsday story. Joe Russo has also said those Encore scenes are clues, and they will not simply be replayed inside the movie."
+  ],
+  "links": [
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/avengers-endgame-encore-bonus-scenes-doomsday-12138224"
+   },
+   {
+    "name": "GamesRadar+",
+    "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-endgame-encores-bonus-scenes-wont-appear-in-doomsday-says-director-joe-russo/"
+   }
+  ]
+ },
+ {
+  "id": "news-encore-banner",
+  "section": "encore",
+  "source": "Endgame: Encore",
+  "tag": "Canon",
+  "title": "Doom comes for Bruce Banner",
+  "body": [],
+  "spoiler": [
+   "Doom appears to Banner and tells him he is there to collect him. The Russos have confirmed Banner is part of Doom's story, and that Doom is gathering more people than the Hulk. They have not said what Doom wants him for."
+  ],
+  "links": [
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/avengers-endgame-encore-bonus-scenes-doomsday-12138224"
+   },
+   {
+    "name": "GamesRadar+",
+    "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-directors-confirm-doctor-doom-is-collecting-more-mcu-heroes-than-just-hulk-and-it-may-have-answered-our-big-spider-man-brand-new-day-post-credits-question/"
+   }
+  ]
+ },
+ {
+  "id": "news-encore-tva",
+  "section": "encore",
+  "source": "Endgame: Encore",
+  "tag": "Canon",
+  "title": "The TVA sees thousands of incursions",
+  "body": [],
+  "spoiler": [
+   "The TVA watches Earth-10005, the Fox X-Men universe, heading into an incursion with Earth-1127. Then more than 3,000 other incursions appear. That is the clearest picture of the crisis so far: universes are colliding, not one villain attacking one Earth."
+  ],
+  "links": [
+   {
+    "name": "GamesRadar+",
+    "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-endgame-encore-bonus-footage-explained/"
+   },
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/avengers-endgame-encore-bonus-scenes-doomsday-12138224"
+   }
+  ]
+ },
+ {
+  "id": "news-encore-forge",
+  "section": "encore",
+  "source": "Endgame: Encore",
+  "tag": "Canon",
+  "title": "Tony's hammer, Doom's mask",
+  "body": [],
+  "spoiler": [
+   "The new footage cuts Tony forging the first Iron Man armor against Victor forging the Doom mask. The resemblance is deliberate. Kevin Feige has said the man in the mask is Victor von Doom."
+  ],
+  "links": [
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/avengers-endgame-encore-bonus-scenes-doomsday-12138224"
+   },
+   {
+    "name": "ComingSoon",
+    "url": "https://www.comingsoon.net/movies/news/2222058-avengers-doomsday-kevin-feige-clear-answer-doctor-doom-tony-stark-variant/"
+   }
+  ]
+ },
+ {
+  "id": "news-1127",
+  "section": "crisis",
+  "source": "Endgame: Encore",
+  "tag": "Rumor",
+  "title": "What is Earth-1127?",
+  "body": [
+   { "label": "On screen.", "text": "Earth-1127 is the universe entering an incursion with Earth-10005. Marvel has not named the world." },
+   { "label": "Already named.", "text": "Earth-10005 is the Fox X-Men universe. The usual number for the Raimi Spider-Man films is Earth-96283." },
+   { "label": "Fan theories.", "text": "A Raimi-style New York, some other Spider-Man reality, or a universe Marvel has not used before. “1127 is Tobey's Earth” is a theory." }
+  ],
+  "links": [
+   {
+    "name": "GamesRadar+",
+    "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-endgame-encore-bonus-footage-explained/"
+   }
+  ]
+ },
+ {
+  "id": "news-wanda-why",
+  "section": "visionquest",
+  "source": "Marvel Guide theory",
+  "tag": "Theory",
+  "title": "Why does Doom need Wanda?",
+  "body": [
+   { "label": "On screen.", "text": "In the VisionQuest finale, Doom wakes Wanda and says her power will be his." },
+   { "label": "Marvel Guide theory.", "text": "The Secret Wars comics build a new reality with Molecule Man. The MCU has not set Owen Reece up. Wanda already rewrites reality. Doom may want her for that job. The show does not say so." }
+  ],
+  "links": [
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/news/visionquest-elizabeth-olsen-avengers-doomsday-scarlet-witch-1235365599/"
+   },
+   {
+    "name": "GamesRadar+",
+    "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/visionquest-episode-8-post-credits-scene-explained-mcu/"
+   }
+  ]
+ },
+ {
+  "id": "news-rating",
+  "section": "release",
+  "source": "MPA",
+  "tag": "Official",
+  "title": "PG-13, with bloody images",
+  "body": [
+   "The MPA rating is PG-13 for violence/action, bloody images, and language. Endgame's card did not call out bloody images. Disney's movie page can lag the rating board."
+  ],
+  "links": [
+   {
+    "name": "FilmRatings",
+    "url": "https://www.filmratings.com/search-results/?search=Avengers%3A+Doomsday"
+   }
+  ]
+ },
+ {
+  "id": "news-presales",
+  "section": "release",
+  "source": "Disney finance",
+  "tag": "Confirmed",
+  "title": "Presales already past $50 million",
+  "body": [
+   "Disney CFO Hugh Johnston said advance sales had passed $50 million three months before release, most of them premium-format tickets. That figure comes from Disney.",
+   "A $400 million domestic opening, or a $1 billion worldwide opening, is tracking and fan talk. It is not a Disney guarantee."
+  ],
+  "links": [
+   {
+    "name": "TheWrap",
+    "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-presales-50-million-before-release/"
+   }
+  ]
+ },
+ {
+  "id": "news-doom-tony",
+  "section": "debunked",
+  "source": "Kevin Feige",
+  "tag": "Debunked",
+  "title": "Doom is not a Tony Stark variant",
+  "body": [
+   "Kevin Feige has said Robert Downey Jr. is playing Victor von Doom. The Encore footage still rhymes Tony forging the armor with Victor forging the mask. People who knew Tony can flinch at the face. The identity is Victor's."
+  ],
+  "links": [
+   {
+    "name": "ComingSoon",
+    "url": "https://www.comingsoon.net/movies/news/2222058-avengers-doomsday-kevin-feige-clear-answer-doctor-doom-tony-stark-variant/"
+   },
+   {
+    "name": "GamesRadar+",
+    "url": "https://www.gamesradar.com/entertainment/marvel-movies/kevin-feige-confirms-doctor-doom-isnt-a-variant-of-tony-stark-which-makes-that-endgame-encore-post-credits-scene-even-more-confusing/"
+   }
+  ]
+ },
+ {
+  "id": "news-fake-steve",
+  "section": "debunked",
+  "source": "Final trailer",
+  "tag": "Theory",
+  "title": "This Steve is the one who stayed",
+  "body": [
+   "Earlier guesses said the Steve in the ads was Loki, a variant, or a Doom trick. The trailer puts him in the house with Peggy and their son, and the Fantastic Four come to that door. The plain reading is the Steve who stayed after Endgame. A later twist can still add another Steve. “The man in the trailer is fake” is a weak theory now."
+  ],
+  "links": [
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/avengers-doomsday-final-trailer-12272341"
+   }
+  ]
+ },
+ {
+  "id": "news-strange",
+  "section": "debunked",
+  "source": "Variety",
+  "tag": "Report",
+  "title": "Strange is lined up for Secret Wars",
+  "body": [
+   "Benedict Cumberbatch told Variety that Doctor Strange does not fit this chapter, and that he is in a lot of Secret Wars. The interview is older than some later production changes. Until Marvel says otherwise, a Doomsday theory that needs Strange in the room is on thin ice. On this site he is still marked rumored, not confirmed."
+  ],
+  "links": [
+   {
+    "name": "Variety",
+    "url": "https://au.variety.com/2025/film/features/benedict-cumberbatch-doctor-strange-future-sherlock-sundance-19851/"
+   }
+  ]
+ },
+ {
+  "id": "news-test-score",
+  "section": "debunked",
+  "source": "Scooper talk",
+  "tag": "Rumor",
+  "title": "“Higher than Endgame” is not a score",
+  "body": [
+   "Reports say Marvel has screened the movie and that reactions were strong. A separate claim says one screening beat Endgame. No score and no method have been published. Screenings are plausible. A ranking against Endgame is not."
+  ],
+  "links": [
+   {
+    "name": "9to5Marvel",
+    "url": "https://www.9to5marvel.com/avengers-doomsday-test-screening-reactions/"
+   }
+  ]
+ },
+ {
+  "id": "rumor-reshoot",
+  "section": "rumors",
+  "source": "Scooper report",
+  "tag": "Rumor",
+  "title": "A reshoot nobody can name",
+  "body": [
+   "A report said reshoots added a scene that would make a lot of people happy. Wolverine, Tobey, Deadpool, and a Young Avengers beat are the guesses. The new Cyclops line, or Kate Bishop's return, could be what that chatter was about. Nobody reliable has named the scene."
+  ],
+  "links": [
+   {
+    "name": "ComicBook.com",
+    "url": "https://comicbook.com/movies/news/doomsday-reshoots-reportedly-add-audience-pleaser-scene-but-fans-are-hoping-for-different-things/"
    }
   ]
  }

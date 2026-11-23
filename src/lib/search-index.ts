@@ -71,7 +71,12 @@ function build(): SearchItem[] {
   WATCH.forEach((x) => add("Watch list", x.n, `${x.y} · ${x.t} — ${x.why}`, "/guide/watch", `watch-${x.id}`, "monitor-play"));
   UNIS.forEach((u) => add("Universe", `${u.code} — ${u.tag}`, u.what, "/guide/universes", `uni-${u.k}`, "orbit"));
   add("Universe", "How the universes collide", "Incursions, the open multiverse and who has crossed over", "/guide/universes", "collide-box", "orbit");
+  add("Universe", "Earth-1127", "Unidentified universe in the Endgame Encore TVA incursion with Earth-10005. Not confirmed as Tobey's world", "/guide/universes", "earth-1127", "orbit");
+  add("Topic", "What does Doctor Doom want?", "Stolen lives, collecting Banner, Wanda's power, thousands of incursions", "/guide/doom", "stolen", "crown");
+  add("Topic", "What Doom's plan could mean", "Saving the multiverse, altered destinies, Wanda's power, Loki, Battleworld, Doom winning", "/guide/doom", "could-mean", "zap");
+  add("Topic", "Not confirmed about Doomsday", "Doom is not Tony Stark. Steve did not cause the collapse alone. Steve is not Loki. No verified test score", "/guide/doom", "not-confirmed", "zap");
   add("Character", "Doctor Doom", "Robert Downey Jr. · Victor von Doom, the villain of Avengers: Doomsday", "/guide/characters", "char-doom", "crown");
+  add("Character", "Names not on the roster", "Wolverine, Deadpool, Tom Holland, and Tobey Maguire are rumors, not confirmed cast", "/guide/characters", "not-listed", "users");
   CH.forEach((h) =>
     add(
       "Character",
@@ -163,6 +168,11 @@ function build(): SearchItem[] {
   news("Thor yellow lightning / Odinforce", "Shanghai billboard and the new posters; Steve holds Mjolnir", "rumor-thor", "zap", "Rumor");
   news("Anthony Mackie name-drops Paul Bettany", "Vision in Doomsday?", "rumor-vision", "zap", "Rumor");
   news("Stitch Cosbi toys: Scarlet Witch, Thanos, Ghost Rider", "Hot Toys Doomsday collectibles", "rumor-stitch", "zap", "Rumor");
+  news("Kate Bishop is back", "Hailee Steinfeld confirmed, Cassie Lang, Kamala Khan not confirmed", "news-kate", "users");
+  news("PG-13 with bloody images", "MPA rating, violence, language", "news-rating", "zap");
+  news("Presales past $50 million", "Disney CFO Hugh Johnston, advance sales, premium formats", "news-presales", "zap");
+  news("Endgame Encore: Loki, Banner, incursions", "Earth-1127, 3000 incursions, Doom collects Banner", "news-encore-tva", "tv");
+  news("Doom is not a Tony Stark variant", "Kevin Feige, Victor von Doom", "news-doom-tony", "crown");
 
   return out;
 }

@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
-import { Art } from "@/components/Art";
 import { Countdown } from "@/components/Countdown";
 import { HeroSearch } from "@/components/HeroSearch";
 import { Icon } from "@/components/Icon";
+import { TicketLinks } from "@/components/TicketLinks";
+import { Trailer } from "@/components/Trailer";
 
 const HOME_TITLE = "What to Watch Before Avengers: Doomsday · Marvel Guide";
 const home = pageMeta({
   description:
-    "What to watch before Avengers: Doomsday, plus the MCU timeline, the cast, and how the multiverse fits together.",
+    "What to watch before Avengers: Doomsday, plus the final trailer, the MCU timeline, the cast, and how the multiverse fits together.",
   path: "/",
 });
 
@@ -27,7 +28,7 @@ export default function HomePage() {
       <section id="hero" className="hero">
         <div className="speed" />
         <div className="wrap hero-grid">
-          <div>
+          <div className="hero-copy">
             <h1>
               <span className="l1">Before you see</span>
               <span className="l2">Doomsday</span>
@@ -55,20 +56,11 @@ export default function HomePage() {
                 <Icon name="flame" />
                 Start the guide
               </Link>
-              <a className="btn" href="https://www.youtube.com/watch?v=irVNGjRFZGk" target="_blank" rel="noopener noreferrer">
-                <Icon name="play" />
-                Official trailer
-              </a>
-              <a className="btn yellow" href="https://www.fandango.com/avengersdoomsday" target="_blank" rel="noopener noreferrer">
-                <Icon name="ticket" />
-                Tickets
-              </a>
+              <TicketLinks />
             </div>
           </div>
           <div className="hero-art">
-            <span className="burst">Doom is coming!</span>
-            <Art artKey="hero-poster" alt="Avengers: Doomsday key art" label="Key art" sizes="(max-width: 900px) 86vw, 420px" />
-            <span className="tag2">DEC 18</span>
+            <Trailer />
           </div>
         </div>
       </section>

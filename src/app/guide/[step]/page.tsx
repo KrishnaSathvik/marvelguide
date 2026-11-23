@@ -3,6 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { Suspense, type ComponentType } from "react";
 import { CharactersStep } from "@/components/guide/CharactersStep";
+import { DoomStep } from "@/components/guide/DoomStep";
 import { StoryStep } from "@/components/guide/StoryStep";
 import { UniversesStep } from "@/components/guide/UniversesStep";
 import { WatchStep } from "@/components/guide/WatchStep";
@@ -13,30 +14,38 @@ import { Reveal } from "@/components/Reveal";
 const STEP: Record<string, { Body: ComponentType; alt?: boolean; description: string }> = {
   story: {
     Body: StoryStep,
-    description: "Seven chapters from Endgame to Doom: what happened, why it matters and how it leads to Doomsday.",
+    description: "Nine chapters from Endgame to Doomsday, including Endgame: Encore and the VisionQuest finale.",
   },
   watch: {
     Body: WatchStep,
     alt: true,
     description:
-      "Three lists of what to watch before Avengers: Doomsday: a five-title weekend, Disney+'s official 15, and a longer deep cut.",
+      "What to watch before Avengers: Doomsday: a five-title weekend, Disney+'s official 15, and deep cuts that include Endgame: Encore and VisionQuest.",
   },
   universes: {
     Body: UniversesStep,
-    description: "Earth-616, Earth-828 and Earth-10005: the three universes colliding in Doomsday.",
+    description: "Earth-616, Earth-828 and Earth-10005, plus the unidentified Earth-1127 from Endgame: Encore.",
   },
   characters: {
     Body: CharactersStep,
     alt: true,
     description:
-      "The Avengers: Doomsday cast: Doctor Doom, the confirmed roster, who is set up on screen, and who is only rumored.",
+      "The Avengers: Doomsday players: confirmed cast, Scarlet Witch as canon setup, rumored names, and who is not expected.",
+  },
+  doom: {
+    Body: DoomStep,
+    description:
+      "What Avengers: Doomsday has shown about Doctor Doom's plan, what those facts may mean, and the claims that are not confirmed.",
   },
 };
 
 /** Search titles. Visible headings stay the short step names. The layout template adds " · Marvel Guide". */
 const SEO_TITLE: Partial<Record<(typeof GUIDE_STEPS)[number]["slug"], string>> = {
+  story: "The Story Before Avengers: Doomsday",
   watch: "Watch Lists Before Avengers: Doomsday",
+  universes: "The Universes in Avengers: Doomsday",
   characters: "Avengers: Doomsday Cast",
+  doom: "What Does Doctor Doom Want?",
 };
 
 export function generateStaticParams() {
@@ -104,11 +113,11 @@ async function Step({
         />
         {step.slug === "watch" ? <WatchStep list={list} /> : <Body />}
         <Pager
-          prev={prev ? { href: `/guide/${prev.slug}`, title: prev.title } : null}
+          prev={prev ? { href: `/guide/${prev.slug}`, title: prev.title } : { href: "/", title: "Home" }}
           next={
             next
               ? { href: `/guide/${next.slug}`, title: next.title }
-              : { href: MCU_HOME, top: "Done? Go deeper →", title: "MCU Explained" }
+              : { href: MCU_HOME, title: "What is the MCU?" }
           }
         />
       </div>

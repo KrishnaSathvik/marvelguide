@@ -7,6 +7,8 @@ import { Reveal } from "@/components/Reveal";
 import { doomPosterShots, POSTER_PAGE_SIZE, posterPageCount, posterPageHref, posterShots } from "@/lib/posters";
 import { getArtMap } from "@/lib/art";
 import { pageMeta } from "@/lib/seo";
+import { Pager } from "@/components/ui";
+import { MCU_END } from "@/lib/routes";
 import type { PosterShot } from "@/lib/poster-pages";
 
 const movieShots = posterShots();
@@ -71,6 +73,7 @@ export default async function PostersPage({ searchParams }: Props) {
             <PosterRequest searchParams={searchParams} shots={shots} pages={pages} />
           </Suspense>
           <p className="disclaimer rv">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+          <Pager prev={MCU_END} next={{ href: "/news", title: "News" }} />
         </div>
       </section>
     </main>

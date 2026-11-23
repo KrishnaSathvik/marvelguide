@@ -169,10 +169,10 @@ import NEWS_ from "@data/site/NEWS.json";
 export type NewsPara = string | { label: string; text: string; tag?: string };
 export type NewsItem = {
   id: string;
-  section: "latest" | "visionquest" | "rumors";
+  section: "latest" | "trailer" | "visionquest" | "encore" | "crisis" | "rumors" | "debunked" | "release";
   /** Dateline label, e.g. "The Hollywood Reporter" or "Release plan". Cards carry no dates (owner's call). */
   source: string;
-  tag: "Official" | "Canon" | "Report" | "Unconfirmed" | "Rumor";
+  tag: "Official" | "Canon" | "Confirmed" | "Report" | "Unconfirmed" | "Rumor" | "Theory" | "Debunked";
   title: string;
   body: NewsPara[];
   spoiler?: NewsPara[];

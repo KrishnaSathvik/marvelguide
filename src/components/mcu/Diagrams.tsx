@@ -66,14 +66,14 @@ export function SacredTimeline() {
         })}
         <g {...label} fontSize="13" letterSpacing="1.2" fill="#111" textAnchor="end">
           <text x="940" y="83">EARTH-828 · FANTASTIC FOUR</text>
-          <text x="940" y="191">EARTH-616 · THE MCU</text>
+          <text x="940" y="191">EARTH-616 · MAIN MCU</text>
           <text x="940" y="299">EARTH-10005 · FOX X-MEN</text>
         </g>
         <circle cx="525" cy="200" r="28" fill={C.purple} stroke="#111" strokeWidth="5" />
         <text x="525" y="208" textAnchor="middle" style={{ fontFamily: "var(--head)" }} fontSize="22" fill="#fff">L</text>
         <text x="525" y="258" textAnchor="middle" {...label} fontSize="13" letterSpacing="1.2" fill="#111">HOLDS THE</text>
         <text x="525" y="275" textAnchor="middle" {...label} fontSize="13" letterSpacing="1.2" fill="#111">BRANCHES</text>
-        <text x="604" y="326" {...body} fontSize="13" fill="#6b6658">Every branch is its own universe.</text>
+        <text x="604" y="326" {...body} fontSize="13" fill="#6b6658">Branches are allowed to keep growing.</text>
         <text x="604" y="344" {...body} fontSize="13" fill="#6b6658">Doomsday pulls three of them together.</text>
       </svg>
     </div>

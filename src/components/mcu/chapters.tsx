@@ -316,7 +316,7 @@ export const CHAPTER_META: Record<string, { kick: string; title: string; lede?: 
   "e-mcu": {
     kick: "The foundation",
     title: "What is the MCU?",
-    lede: "What the MCU is: one story shared by the films and the Disney+ shows, run by Marvel Studios, and why some heroes arrived years after the rest.",
+    lede: "Marvel Studios' connected screen continuity. Most of it follows Earth-616. The rest is alternate timelines and universes that can cross into that story.",
   },
   "e-phases": {
     kick: "The shape of the story",
@@ -336,7 +336,7 @@ export const CHAPTER_META: Record<string, { kick: string; title: string; lede?: 
   "e-stones": {
     kick: "The six singularities",
     title: "The Infinity Stones",
-    lede: "The six Infinity Stones, where each one appears, and how they power the Infinity Saga.",
+    lede: "The six Infinity Stones, where each one appears, and where they are now. Thanos destroyed them. Steve returned the borrowed copies.",
   },
   "e-infinity": {
     kick: "The climax",
@@ -361,22 +361,22 @@ export const CHAPTER_META: Record<string, { kick: string; title: string; lede?: 
   "e-power": {
     kick: "Who would win",
     title: "Power scale",
-    lede: "Who would actually win? From street-level fighters to cosmic beings who outrank gods, each tier can generally overpower everything below it.",
+    lede: "An editorial tier list, not a canon ranking. Feats shown on screen, from street-level fighters to cosmic beings. Tiers overlap.",
   },
   "e-tva": {
     kick: "How time works",
     title: "The TVA & the timelines",
-    lede: "The rules of time that the Loki series set up, and that the whole Multiverse Saga runs on.",
+    lede: "The Sacred Timeline was the old TVA's protected path. Earth-616 is the main MCU universe. After Loki season 2 the TVA still exists and no longer prunes every branch.",
   },
   "e-multiverse": {
     kick: "A map of realities",
     title: "The multiverse",
-    lede: "The MCU multiverse: the known earths, what an incursion is, and how people cross from one universe to another.",
+    lede: "Earth-616 is the main MCU, not another name for the Sacred Timeline. The other known realities, what an incursion is, and how people cross between them.",
   },
   "e-time": {
     kick: "The rules of the road",
     title: "Time travel",
-    lede: "How the MCU handles time: the Quantum Realm, and the Endgame rule that you cannot change your own past.",
+    lede: "The Quantum Realm, and the Endgame rules. You cannot change your own past. Returning the Stones does not erase every branch.",
   },
   "e-tech": {
     kick: "The building blocks",
@@ -408,11 +408,11 @@ export const CHAPTER_BODY: Record<string, () => ReactNode> = {
       <div className="sagas rv">
         <div>
           <b>The Infinity Saga</b>
-          <span>Phases 1–3 · 2008–2019 · ends with Endgame</span>
+          <span>Phases 1–3 · 2008–2019 · Thanos and the Infinity Stones · ends with Endgame</span>
         </div>
         <div>
           <b>The Multiverse Saga</b>
-          <span>Phases 4–6 · 2021–2027 · ends with Secret Wars</span>
+          <span>Phases 4–6 · 2021–2027 · branches, universes and incursions · Doomsday, then Secret Wars</span>
         </div>
       </div>
       <EncRows rows={ENC["e-phases"]} />
@@ -420,7 +420,15 @@ export const CHAPTER_BODY: Record<string, () => ReactNode> = {
   ),
   "e-films": () => <FilmsGrid />,
   "e-series": () => <SeriesGrid />,
-  "e-stones": () => <EncRows rows={ENC["e-stones"]} />,
+  "e-stones": () => (
+    <>
+      <EncRows rows={ENC["e-stones"]} />
+      <Why label="Where are the Stones now?">
+        Thanos destroyed the six Stones in the main timeline. The Avengers later borrowed earlier versions during the
+        Time Heist, and Steve returned those borrowed Stones to their original points in history.
+      </Why>
+    </>
+  ),
   "e-infinity": () => <EncRows rows={ENC["e-infinity"]} />,
   "e-heroes": () => <Directory />,
   "e-villains": () => <Villains />,

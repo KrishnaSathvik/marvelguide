@@ -1,85 +1,25 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
-import { Spoiler } from "@/components/Spoiler";
-import { Tag } from "@/components/ui";
-import { NEWS, type NewsItem, type NewsPara } from "@/content";
 import { Reveal } from "@/components/Reveal";
+import { Card, RumorCard } from "@/components/news/Card";
+import { Pager } from "@/components/ui";
+import { NEWS, type NewsItem } from "@/content";
 
 export const metadata: Metadata = pageMeta({
   title: "News",
   description:
-    "The latest Avengers: Doomsday news, sourced and labelled Official, Canon, Report or Unconfirmed.",
+    "The latest Avengers: Doomsday news, sourced and labelled Official, Canon, Confirmed, Report, Rumor, or Theory.",
   path: "/news",
 });
-
-const TAG_CLASS: Record<NewsItem["tag"], string> = {
-  Official: "canon",
-  Canon: "canon",
-  Report: "rumor",
-  Unconfirmed: "rumor",
-  Rumor: "rumor",
-};
-
-
-function Para({ p }: { p: NewsPara }) {
-  if (typeof p === "string") return <p>{p}</p>;
-  return (
-    <p>
-      <b>{p.label}</b> {p.text} {p.tag && <Tag t={p.tag} />}
-    </p>
-  );
-}
-
-function Sources({ links }: { links: NewsItem["links"] }) {
-  if (!links.length) return null;
-  return (
-    <div className="src">
-      Sources:{" "}
-      {links.map((l) => (
-        <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer">
-          {l.name}
-        </a>
-      ))}
-    </div>
-  );
-}
-
-function Card({ n }: { n: NewsItem }) {
-  return (
-    <article className={n.big ? "nc big rv" : "nc rv"} id={n.id}>
-      <div className="top">
-        <small className="d">{n.source}</small>
-        <span className={`tag ${TAG_CLASS[n.tag]}`}>{n.tag}</span>
-      </div>
-      <h3>{n.title}</h3>
-      {n.body.map((p, i) => (
-        <Para key={i} p={p} />
-      ))}
-      {n.spoiler && (
-        <Spoiler>
-          {n.spoiler.map((p, i) => (
-            <Para key={i} p={p} />
-          ))}
-        </Spoiler>
-      )}
-      {n.spoilerList && (
-        <Spoiler>
-          <ul>
-            {n.spoilerList.map((li) => (
-              <li key={li}>{li}</li>
-            ))}
-          </ul>
-        </Spoiler>
-      )}
-      <Sources links={n.links} />
-    </article>
-  );
-}
 
 const section = (s: NewsItem["section"]) => NEWS.filter((n) => n.section === s);
 
 export default function NewsPage() {
+  const theories = NEWS.filter((n) => n.tag === "Theory" && n.section !== "debunked");
+  const visionquest = section("visionquest").filter((n) => n.tag !== "Theory");
+
   return (
     <main>
       <section id="latest" className="newspage">
@@ -93,14 +33,42 @@ export default function NewsPage() {
             Breaking: <span className="r">the final countdown</span>
           </h1>
           <p className="lede rv">
-            Eleven new posters are out, a month from the US opening. The runtime is still a leak, and Endgame: Encore is
-            on Disney+. Below that, the VisionQuest finale, whose post-credits scene leads straight into Doomsday.
+            The final trailer is up, Kate Bishop is confirmed, and Endgame: Encore and the VisionQuest finale are the
+            two bridges into the movie. What those scenes mean is on the <Link href="/guide/doom">Doom</Link> step of
+            the guide.
           </p>
+
           <div className="news desk">
             {section("latest").map((n) => (
               <Card key={n.id} n={n} />
             ))}
           </div>
+
+          <h2 className="h3 rv">
+            <small>Dates, length, money</small>Release watch
+          </h2>
+          <div className="news desk">
+            {section("release").map((n) => (
+              <Card key={n.id} n={n} />
+            ))}
+          </div>
+
+          <h2 className="h3 rv">
+            <small>Now on Disney+</small>Endgame: Encore
+          </h2>
+          <div className="alert rv">
+            <Icon name="eye" />
+            Spoilers for the new Encore scenes are hidden. Tap a striped box to reveal
+          </div>
+          <div className="news desk">
+            {section("encore").map((n) => (
+              <Card key={n.id} n={n} />
+            ))}
+            {section("crisis").map((n) => (
+              <Card key={n.id} n={n} />
+            ))}
+          </div>
+
           <h2 className="h3 rv">
             <small>Episode 8 “Forever”</small>The VisionQuest finale
           </h2>
@@ -109,25 +77,41 @@ export default function NewsPage() {
             Spoilers for VisionQuest and the Doomsday tease are hidden. Tap a striped box to reveal
           </div>
           <div className="news">
-            {section("visionquest").map((n) => (
+            {visionquest.map((n) => (
               <Card key={n.id} n={n} />
             ))}
           </div>
+
           <h2 className="h3 rv">
-            <small>Unconfirmed · same week</small>The rumor mill
+            <small>Short readings</small>Fan theories
+          </h2>
+          <p className="lede rv">
+            The short version. The longer readings are on the <Link href="/guide/doom">Doom</Link> step.
+          </p>
+          <div className="news">
+            {theories.map((n) => (
+              <Card key={n.id} n={n} />
+            ))}
+          </div>
+
+          <h2 className="h3 rv">
+            <small>Reports and leaks</small>The rumor mill
           </h2>
           <div className="rumors">
             {section("rumors").map((n) => (
-              <div key={n.id} className="rm rv" id={n.id}>
-                <span className="tag rumor">{n.tag}</span>
-                <h3 className="rmh">{n.title}</h3>
-                {n.body.map((p, i) => (
-                  <Para key={i} p={p} />
-                ))}
-                <Sources links={n.links} />
-              </div>
+              <RumorCard key={n.id} n={n} />
             ))}
           </div>
+
+          <h2 className="h3 rv">
+            <small>Claims to drop</small>Cleared up
+          </h2>
+          <div className="news desk">
+            {section("debunked").map((n) => (
+              <Card key={n.id} n={n} />
+            ))}
+          </div>
+          <Pager prev={{ href: "/posters", title: "Posters" }} next={{ href: "/faq", title: "FAQ" }} />
         </div>
       </section>
     </main>

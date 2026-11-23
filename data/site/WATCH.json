@@ -88,7 +88,7 @@
   "t": "Film",
   "m": 181,
   "lane": "gold",
-  "why": "Closes out the original team. Steve hands the shield to Sam, Thor leaves still grieving, and Scott Lang's return from the Quantum Realm kicks off the finale.",
+  "why": "Closes out the original team. Steve hands the shield to Sam and stays with Peggy. The Encore cut on Disney+ adds the new scenes that bridge that ending into Doomsday.",
   "ch": [
    "Steve Rogers",
    "Sam Wilson",
@@ -305,7 +305,7 @@
   "t": "Series · 8 eps",
   "m": null,
   "lane": "purple",
-  "why": "The final chapter of the WandaVision trilogy, and the last MCU release before Doomsday. Stay for the second post-credits scene in episode 8: it leads straight into the movie.",
+  "why": "The final chapter of the WandaVision trilogy. Stay for the second post-credits scene in episode 8: Doom wakes Wanda and says her power will be his.",
   "ch": [
    "Vision",
    "Tommy",
@@ -327,6 +327,23 @@
    "Beast"
   ],
   "link": "https://www.disneyplus.com/browse/entity-75c90eca-8969-4edb-ac1a-7165cff2671c",
+  "lt": "Watch on Disney+"
+ },
+ {
+  "id": "encore",
+  "n": "Avengers: Endgame: Encore",
+  "y": 2026,
+  "t": "Film · extended",
+  "m": null,
+  "lane": "gold",
+  "why": "The same movie, plus new scenes: Loki at Steve and Peggy's door, Doom collecting Banner, and the TVA watching thousands of incursions, including Earth-1127.",
+  "ch": [
+   "Steve Rogers",
+   "Peggy Carter",
+   "Loki",
+   "Hulk"
+  ],
+  "link": "https://www.disneyplus.com/browse/entity-28e07482-7213-4ce6-94ca-bd195963ca81",
   "lt": "Watch on Disney+"
  }
 ]

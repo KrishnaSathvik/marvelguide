@@ -9,7 +9,7 @@ export function WatchStep({ list }: { list?: string }) {
         kicker="Step 2 · What to watch"
         title="The"
         accent="watch list"
-        lede="All official titles stream on Disney+ in the “Countdown to Avengers: Doomsday” collection. Mark titles as watched to track your progress."
+        lede="Disney+'s official 15 are the Countdown collection. Deep cuts add Endgame: Encore and VisionQuest, which are not part of that 15. Mark titles as watched to track your progress."
       />
       <WatchList list={list} />
     </>
