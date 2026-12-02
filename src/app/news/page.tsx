@@ -33,9 +33,9 @@ export default function NewsPage() {
             Breaking: <span className="r">the final countdown</span>
           </h1>
           <p className="lede rv">
-            The final trailer is up, Kate Bishop is confirmed, and Endgame: Encore and the VisionQuest finale are the
-            two bridges into the movie. What those scenes mean is on the <Link href="/guide/doom">Doom</Link> step of
-            the guide.
+            The final trailer is up, a new TV spot is out, and the Brand New Day re-release adds a Doomsday
+            stinger. Endgame: Encore and the VisionQuest finale are the other bridges. What those scenes mean is
+            on the <Link href="/guide/doom">Doom</Link> step of the guide.
           </p>
 
           <div className="news desk">

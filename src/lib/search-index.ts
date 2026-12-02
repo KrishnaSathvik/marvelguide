@@ -76,7 +76,6 @@ function build(): SearchItem[] {
   add("Topic", "What Doom's plan could mean", "Saving the multiverse, altered destinies, Wanda's power, Loki, Battleworld, Doom winning", "/guide/doom", "could-mean", "zap");
   add("Topic", "Not confirmed about Doomsday", "Doom is not Tony Stark. Steve did not cause the collapse alone. Steve is not Loki. No verified test score", "/guide/doom", "not-confirmed", "zap");
   add("Character", "Doctor Doom", "Robert Downey Jr. · Victor von Doom, the villain of Avengers: Doomsday", "/guide/characters", "char-doom", "crown");
-  add("Character", "Names not on the roster", "Wolverine, Deadpool, Tom Holland, and Tobey Maguire are rumors, not confirmed cast", "/guide/characters", "not-listed", "users");
   CH.forEach((h) =>
     add(
       "Character",
@@ -89,7 +88,7 @@ function build(): SearchItem[] {
   );
   add("Section", "The watch list", "Weekend sprint, official Disney+ 15, deep cuts", "/guide/watch", undefined, "monitor-play");
   add("Section", "Who's colliding — three universes", "Earth-616, Earth-828, Earth-10005", "/guide/universes", undefined, "orbit");
-  add("Section", "Confirmed roster", "Every confirmed Doomsday cast member", "/guide/characters", undefined, "users");
+  add("Section", "Doomsday roster", "Confirmed cast and rumored names", "/guide/characters", undefined, "users");
 
   /* FAQ & links */
   FAQ.forEach((q, i) => add("FAQ", q.q, q.sp ? "Spoiler answer — open to reveal" : faqPlain(q.a), "/faq", `faq-${i + 1}`, "circle-help"));
@@ -107,8 +106,8 @@ function build(): SearchItem[] {
   MCU_GROUPS.forEach((g) => add("Encyclopedia part", `MCU Explained: ${g.title}`, g.description, mcuGroupHref(g), undefined, g.icon));
   add(
     "Poster",
-    "Eleven Doomsday posters",
-    "Doctor Doom, Reed and Xavier, Bucky and Shang-Chi, M'Baku and Nightcrawler, Thor and Steve, Magneto and Shuri, Sam and Cyclops, Sue and Namor, Gambit and Yelena, Red Guardian and Ant-Man, Loki and Mystique",
+    "Doomsday posters",
+    "Solo posters: Steve Rogers, Thor, Doctor Doom, Yelena Belova, Bucky Barnes, Professor X, Magneto. Pairs: Reed and Xavier, Bucky and Shang-Chi, M'Baku and Nightcrawler, Thor and Steve, Magneto and Shuri, Sam and Cyclops, Sue and Namor, Gambit and Yelena, Red Guardian and Ant-Man, Loki and Mystique",
     "/posters",
     DOOM_POSTERS[0].id,
     "film",
@@ -152,6 +151,14 @@ function build(): SearchItem[] {
   const news = (title: string, text: string, target: string, icon: string, type = "Latest") =>
     add(type, title, text, "/news", target, icon);
   news("Eleven Doomsday posters, one fight", "Marvel Studios poster set, Nightcrawler, Sentinels, Doombots, Thor yellow lightning, Steve Mjolnir, team-up pairs", "news-posters", "zap");
+  news("Magneto goes for Doom's mask", "TV spot, He is extinction, Latveria, Stormbreaker, Latverian Witches", "news-spot", "zap");
+  news(
+    "Brand New Day re-release post-credits scene (spoiler)",
+    "Doctor Strange, Wong, Doom, incursions, Sanctum Sanctorum",
+    "news-bnd",
+    "zap",
+  );
+  news("The Variety quote on Strange is out of date", "Benedict Cumberbatch, Secret Wars, Brand New Day re-release", "news-strange", "zap");
   news("Runtime: about 2½ hours (149 min reported)", "Omelete report, Infinity Vision edition extra scene, how long is Doomsday", "news-runtime", "clock");
   news("Release: Dec 16 internationally, Dec 18 US", "international release date, world tour, LA premiere, previews", "news-release", "calendar");
   news("Feige: the Avengers are back together", "Empire interview, Sam Wilson leads the team, Captain America", "news-feige", "users");

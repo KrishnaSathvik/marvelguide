@@ -9,6 +9,15 @@
   "lp": 1
  },
  {
+  "id": "love",
+  "n": "Love",
+  "a": "India Rose Hemsworth",
+  "s": "Thor's daughter",
+  "tm": "avengers",
+  "meet": "Thor: Love and Thunder",
+  "l": "https://www.disneyplus.com/browse/entity-0007d7a0-2515-411e-9294-2de6a7b8d00e"
+ },
+ {
   "id": "steve",
   "n": "Steve Rogers",
   "a": "Chris Evans",
@@ -24,6 +33,15 @@
   "tm": "avengers",
   "meet": "The First Avenger",
   "l": "https://www.marvel.com/movies/captain-america-the-first-avenger"
+ },
+ {
+  "id": "steven",
+  "n": "Steven Grant Rogers",
+  "a": "Wesley Holloway",
+  "s": "Steve and Peggy's son",
+  "tm": "avengers",
+  "meet": "the Doomsday trailer",
+  "l": "https://www.marvel.com/movies/avengers-doomsday"
  },
  {
   "id": "hulk",
@@ -48,8 +66,15 @@
   "a": "Benedict Cumberbatch",
   "tm": "avengers",
   "meet": "Multiverse of Madness",
-  "l": "https://www.disneyplus.com/browse/entity-6fe6062c-2499-4f44-a48a-fc93f59cb504",
-  "rm": 1
+  "l": "https://www.disneyplus.com/browse/entity-6fe6062c-2499-4f44-a48a-fc93f59cb504"
+ },
+ {
+  "id": "wong",
+  "n": "Wong",
+  "a": "Benedict Wong",
+  "tm": "avengers",
+  "meet": "Doctor Strange",
+  "l": "https://www.disneyplus.com/browse/entity-43a741e8-2369-4577-9bec-ef94f4aaae0b"
  },
  {
   "id": "wanda",
@@ -58,8 +83,26 @@
   "s": "Wanda Maximoff",
   "tm": "avengers",
   "meet": "WandaVision → Multiverse of Madness",
-  "l": "https://www.disneyplus.com/browse/entity-90affd1f-0851-48bc-9cab-c142d5c9c20c",
-  "tz": 1
+  "l": "https://www.disneyplus.com/browse/entity-90affd1f-0851-48bc-9cab-c142d5c9c20c"
+ },
+ {
+  "id": "carol",
+  "n": "Captain Marvel",
+  "a": "Brie Larson",
+  "s": "Carol Danvers",
+  "tm": "avengers",
+  "meet": "The Marvels",
+  "l": "https://www.marvel.com/characters/captain-marvel-carol-danvers",
+  "lp": 1
+ },
+ {
+  "id": "kate",
+  "n": "Kate Bishop",
+  "a": "Hailee Steinfeld",
+  "tm": "avengers",
+  "meet": "Hawkeye",
+  "l": "https://www.marvel.com/characters/kate-bishop",
+  "lp": 1
  },
  {
   "id": "loki",
@@ -288,8 +331,7 @@
   "a": "Alex Livinalli",
   "tm": "wak",
   "meet": "Wakanda Forever",
-  "l": "https://www.disneyplus.com/browse/entity-86e14fdb-3841-4282-ad38-07c8c4aab4b6",
-  "rm": 1
+  "l": "https://www.disneyplus.com/browse/entity-86e14fdb-3841-4282-ad38-07c8c4aab4b6"
  },
  {
   "id": "namora",
@@ -298,5 +340,45 @@
   "tm": "wak",
   "meet": "Wakanda Forever",
   "l": "https://www.marvel.com/movies/black-panther-wakanda-forever"
+ },
+ {
+  "id": "wolverine",
+  "n": "Wolverine",
+  "a": "Hugh Jackman",
+  "s": "Logan",
+  "tm": "x",
+  "meet": "Deadpool & Wolverine",
+  "l": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1",
+  "rm": 1
+ },
+ {
+  "id": "deadpool",
+  "n": "Deadpool",
+  "a": "Ryan Reynolds",
+  "s": "Wade Wilson",
+  "tm": "x",
+  "meet": "Deadpool & Wolverine",
+  "l": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1",
+  "rm": 1
+ },
+ {
+  "id": "holland",
+  "n": "Spider-Man",
+  "a": "Tom Holland",
+  "s": "Peter Parker",
+  "tm": "avengers",
+  "meet": "No Way Home",
+  "l": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984",
+  "rm": 1
+ },
+ {
+  "id": "tobey",
+  "n": "Spider-Man",
+  "a": "Tobey Maguire",
+  "s": "Raimi films",
+  "tm": "avengers",
+  "meet": "No Way Home",
+  "l": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984",
+  "rm": 1
  }
 ]

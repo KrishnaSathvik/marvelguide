@@ -1,5 +1,54 @@
 [
  {
+  "id": "news-bnd",
+  "section": "latest",
+  "source": "Brand New Day re-release",
+  "tag": "Report",
+  "big": true,
+  "title": "A new post-credits scene",
+  "body": [
+   "Spider-Man: Brand New Day is back in theaters with added footage. The US re-release is December 4. Overseas screenings this week already include a new post-credits scene that leads into Doomsday.",
+   "Kotaku and ComicBookMovie describe a scene recorded off a cinema screen. The dialogue in the spoiler is a fan translation of that recording."
+  ],
+  "spoiler": [
+   "Wong is in the basement of the Sanctum Sanctorum. Doctor Strange steps out of the Mirror Dimension, worn down. The scene does not show the third eye from Multiverse of Madness, and Clea is not with him.",
+   "Strange says he was running. Doom triggered the incursions and is taking out anyone who can stop them. The translated line names Banner, Captain Marvel, and Strange. They talk about gathering every magic user. Doom's green light floods the Sanctum, and the scene cuts.",
+   "That sits with Doom collecting the Hulk in Endgame: Encore and Wanda in the VisionQuest finale. Strange, Captain Marvel, and Banner are the three he names."
+  ],
+  "links": [
+   {
+    "name": "Kotaku",
+    "url": "https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649"
+   },
+   {
+    "name": "ComicBookMovie",
+    "url": "https://comicbookmovie.com/avengers/avengers-doomsday/update-spider-man-brand-new-day-re-releases-avengers-doomsday-post-credits-scene-leaks-spoiler-returns-a231286"
+   }
+  ]
+ },
+ {
+  "id": "news-spot",
+  "section": "latest",
+  "source": "Marvel Studios",
+  "tag": "Official",
+  "title": "Magneto goes for the mask",
+  "body": [
+   "Marvel posted a US TV spot built around the line “He is extinction.” Magneto tries to pull Doctor Doom's mask off. He says, “He is pain. He is extinction.” Doom answers, “I am Doom.”",
+   "Under the mask the spot shows scarring and green light, not a clear face. Steve Rogers and Thor walk up to Doom in Latveria. Steve looks angry. Thor swings Stormbreaker, and Doom stops the axe with a finger.",
+   "The Latverian Witches are in the spot. Who is under the masks is still unconfirmed. Fans have guessed Sylvie, Clea, and Wanda. The footage does not name them."
+  ],
+  "links": [
+   {
+    "name": "IGN",
+    "url": "https://www.ign.com/articles/avengers-doomsday-teaser-shows-magneto-trying-to-rip-dooms-mask-off-leaves-us-with-more-questions-than-answers"
+   },
+   {
+    "name": "SuperHeroHype",
+    "url": "https://superherohype.com/movies/709449-doctor-doom-vs-magneto-avengers-doomsday-tv-spot"
+   }
+  ]
+ },
+ {
   "id": "news-trailer",
   "section": "latest",
   "source": "Marvel Entertainment",
@@ -590,11 +639,12 @@
  {
   "id": "news-strange",
   "section": "debunked",
-  "source": "Variety",
+  "source": "Variety, then the re-release",
   "tag": "Report",
-  "title": "Strange is lined up for Secret Wars",
+  "title": "The Variety quote is out of date",
   "body": [
-   "Benedict Cumberbatch told Variety that Doctor Strange does not fit this chapter, and that he is in a lot of Secret Wars. The interview is older than some later production changes. Until Marvel says otherwise, a Doomsday theory that needs Strange in the room is on thin ice. On this site he is still marked rumored, not confirmed."
+   "Benedict Cumberbatch told Variety that Doctor Strange does not fit this chapter, and that he is in a lot of Secret Wars. That interview is older than the Brand New Day re-release.",
+   "The new post-credits scene puts Strange on screen with Wong as Doom arrives. He is in the Doomsday roster. A later Secret Wars role can still be true."
   ],
   "links": [
    {

@@ -30,7 +30,7 @@ const STEP: Record<string, { Body: ComponentType; alt?: boolean; description: st
     Body: CharactersStep,
     alt: true,
     description:
-      "The Avengers: Doomsday players: confirmed cast, Scarlet Witch as canon setup, rumored names, and who is not expected.",
+      "The Avengers: Doomsday roster, including Doctor Strange, Scarlet Witch, Captain Marvel, and Kate Bishop.",
   },
   doom: {
     Body: DoomStep,

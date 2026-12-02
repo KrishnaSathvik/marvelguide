@@ -12,8 +12,15 @@ export type PosterShot = {
   mark?: string;
 };
 
-/** The eleven Marvel Studios Doomsday posters, in the order they were posted. */
+/** Doomsday one-sheets: the seven solos, then the eleven pairs, in the order they were posted. */
 export const DOOM_POSTERS = [
+  { id: "doom-poster-solo-steve", title: "Steve Rogers" },
+  { id: "doom-poster-solo-thor", title: "Thor" },
+  { id: "doom-poster-solo-doom", title: "Doctor Doom" },
+  { id: "doom-poster-solo-yelena", title: "Yelena Belova" },
+  { id: "doom-poster-solo-bucky", title: "Bucky Barnes" },
+  { id: "doom-poster-solo-xavier", title: "Professor X" },
+  { id: "doom-poster-solo-magneto", title: "Magneto" },
   { id: "doom-poster-doom", title: "Doctor Doom" },
   { id: "doom-poster-reed-xavier", title: "Reed & Xavier" },
   { id: "doom-poster-bucky-shangchi", title: "Bucky & Shang-Chi" },

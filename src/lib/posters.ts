@@ -6,7 +6,7 @@ import { DOOM_POSTERS, POSTER_PAGE_SIZE, postersNewestFirst, type PosterShot } f
 export { POSTER_PAGE_SIZE, posterPageHref } from "./poster-pages";
 export type { PosterShot } from "./poster-pages";
 
-/** The eleven Doomsday posters, ahead of the movie one-sheets. Skips a key the art table does not have. */
+/** The Doomsday one-sheets, ahead of the movie posters. Skips a key the art table does not have. */
 export function doomPosterShots(art: ArtMap): PosterShot[] {
   return DOOM_POSTERS.flatMap((poster) => {
     const src = art[poster.id]?.src;

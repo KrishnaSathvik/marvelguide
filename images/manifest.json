@@ -670,12 +670,22 @@
   "source": "uploaded"
  },
  {
+  "key": "char-carol",
+  "file": "images/dir-captain-marvel.webp",
+  "source": "uploaded"
+ },
+ {
   "key": "dir-doctor-strange",
   "file": "images/dir-doctor-strange.jpg",
   "source": "uploaded"
  },
  {
   "key": "dir-spider-man",
+  "file": "images/dir-spider-man.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "char-holland",
   "file": "images/dir-spider-man.jpg",
   "source": "uploaded"
  },
@@ -711,6 +721,11 @@
  },
  {
   "key": "dir-wong",
+  "file": "images/dir-wong.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "char-wong",
   "file": "images/dir-wong.jpg",
   "source": "uploaded"
  },
@@ -830,6 +845,11 @@
   "source": "uploaded"
  },
  {
+  "key": "char-kate",
+  "file": "images/dir-hawkeye-kate-bishop.avif",
+  "source": "uploaded"
+ },
+ {
   "key": "dir-ms-marvel",
   "file": "images/dir-ms-marvel.jpg",
   "source": "uploaded"
@@ -945,7 +965,17 @@
   "source": "uploaded"
  },
  {
+  "key": "char-wolverine",
+  "file": "images/dir-wolverine.jpg",
+  "source": "uploaded"
+ },
+ {
   "key": "dir-deadpool",
+  "file": "images/dir-deadpool.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "char-deadpool",
   "file": "images/dir-deadpool.jpg",
   "source": "uploaded"
  },
@@ -1400,9 +1430,60 @@
   "file": "images/doom-poster-guardian-antman.jpg",
   "source": "uploaded"
  },
- {
+  {
   "key": "doom-poster-loki-mystique",
   "file": "images/doom-poster-loki-mystique.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "doom-poster-solo-steve",
+  "file": "images/doom-poster-solo-steve.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "doom-poster-solo-thor",
+  "file": "images/doom-poster-solo-thor.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "doom-poster-solo-doom",
+  "file": "images/doom-poster-solo-doom.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "doom-poster-solo-yelena",
+  "file": "images/doom-poster-solo-yelena.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "doom-poster-solo-bucky",
+  "file": "images/doom-poster-solo-bucky.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "doom-poster-solo-xavier",
+  "file": "images/doom-poster-solo-xavier.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "doom-poster-solo-magneto",
+  "file": "images/doom-poster-solo-magneto.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "char-steven",
+  "file": "images/char-steven.webp",
+  "source": "uploaded",
+  "focus": "22% center"
+ },
+ {
+  "key": "char-love",
+  "file": "images/char-love.jpg",
+  "source": "uploaded"
+ },
+ {
+  "key": "char-tobey",
+  "file": "images/char-tobey.webp",
   "source": "uploaded"
  }
 ]
