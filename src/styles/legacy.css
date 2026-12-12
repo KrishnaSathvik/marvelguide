@@ -710,6 +710,7 @@ a.quiz-flag:hover{box-shadow:10px 10px 0 var(--yellow)}
 .q-card .btn:disabled,.q-polls .btn:disabled{opacity:.45;cursor:default}
 .q-bar span{transition:width .25s ease}
 .q-shared{margin:8px 0 12px;padding:10px 14px;border:var(--bw) solid var(--ink);background:var(--yellow);font-family:var(--label);font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.q-results .nc p a{text-decoration:underline;text-underline-offset:3px;font-weight:600;color:var(--red)}
 .q-share-note{min-height:1.2em;margin-top:14px;font-family:var(--label);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
 .q-share-note:empty{margin:0;min-height:0}
 .q-share-text{display:block;width:100%;margin-top:8px;padding:10px 12px;font:14px/1.4 var(--body);border:var(--bw) solid var(--ink);background:var(--paper);resize:vertical}
