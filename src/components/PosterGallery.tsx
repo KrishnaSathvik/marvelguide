@@ -71,7 +71,9 @@ export function PosterGallery({ shots }: { shots: readonly PosterShot[] }) {
               alt={`${p.title}${p.textless ? ", no title text" : ""}`}
               width={p.w}
               height={p.h}
-              loading="lazy"
+              // The first two rows are on screen at load: fetch them now instead of waiting for lazy loading.
+              loading={i < 10 ? "eager" : "lazy"}
+              fetchPriority={i < 5 ? "high" : "auto"}
               decoding="async"
             />
           </button>

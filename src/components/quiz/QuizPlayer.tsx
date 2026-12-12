@@ -1,14 +1,35 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Spoiler } from "@/components/Spoiler";
 import type { Asked, Question, QuizLink, TrackSlice, WatchRec } from "@/lib/quiz/bank";
-import { applyAnswers, writeBest, writeDaily } from "@/lib/quiz/progress";
+import { clearRun, readRun, recordAnswer, writeBest, writeDaily, writeRun, type SavedRun } from "@/lib/quiz/progress";
 import { blurExplanation, isComicsQuestion, rankFor } from "@/lib/quiz/score";
 import { SITE } from "@/lib/seo";
 
 type Choice = Record<string, string>;
+type Phase = SavedRun["phase"];
+
+/** Keeps the top of the quiz card in view below the sticky header after the question changes. */
+function scrollCardIntoView(el: HTMLElement | null) {
+  if (!el) return;
+  const header = document.querySelector<HTMLElement>(".topbar");
+  const offset = (header?.getBoundingClientRect().bottom ?? 0) + 12;
+  const top = el.getBoundingClientRect().top;
+  if (top >= offset && top < window.innerHeight * 0.4) return;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({ top: window.scrollY + top - offset, behavior: reduce ? "auto" : "smooth" });
+}
+
+/** A score someone shared: `?score=23-24`. */
+function readSharedScore(): { correct: number; total: number } | null {
+  const match = /^(\d{1,3})-(\d{1,3})$/.exec(new URLSearchParams(window.location.search).get("score") ?? "");
+  if (!match) return null;
+  const correct = Number(match[1]);
+  const total = Number(match[2]);
+  return total > 0 && correct <= total ? { correct, total } : null;
+}
 
 export function QuizPlayer({
   quizId,
@@ -30,50 +51,108 @@ export function QuizPlayer({
   sharePath: string;
   next?: QuizLink;
 }) {
+  const sig = [dailyDay ?? "", ...questions.map((q) => q.id)].join(",");
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [locked, setLocked] = useState(false);
   const [choices, setChoices] = useState<Choice>({});
-  const [phase, setPhase] = useState<"main" | "bonus" | "done">("main");
+  const [phase, setPhase] = useState<Phase>("main");
   const [bonusChoices, setBonusChoices] = useState<Choice>({});
+  const [recorded, setRecorded] = useState(false);
+  const [restored, setRestored] = useState(false);
+  const [shared, setShared] = useState<{ correct: number; total: number } | null>(null);
+  const cardRef = useRef<HTMLDivElement>(null);
+  const moved = useRef(false);
+
+  // Pick up an unfinished run in this tab (refresh mid-quiz), and a score someone shared in the link.
+  useEffect(() => {
+    const run = readRun(quizId, sig);
+    if (run) {
+      setIndex(run.index);
+      setPhase(run.phase);
+      setChoices(run.choices);
+      setBonusChoices(run.bonusChoices);
+      setPicked(run.picked);
+      setLocked(run.locked);
+      setRecorded(run.recorded);
+    }
+    setShared(readSharedScore());
+    setRestored(true);
+  }, [quizId, sig]);
+
+  useEffect(() => {
+    if (!restored) return;
+    writeRun(quizId, { sig, index, phase, choices, bonusChoices, picked, locked, recorded });
+  }, [restored, quizId, sig, index, phase, choices, bonusChoices, picked, locked, recorded]);
+
+  useEffect(() => {
+    if (!moved.current) return;
+    moved.current = false;
+    scrollCardIntoView(cardRef.current);
+  }, [index, phase]);
+
+  function reset() {
+    clearRun(quizId);
+    moved.current = true;
+    setIndex(0);
+    setPicked(null);
+    setLocked(false);
+    setChoices({});
+    setBonusChoices({});
+    setRecorded(false);
+    setPhase("main");
+  }
 
   const list = phase === "bonus" && bonus ? bonus : questions;
   const question = list[index];
   if (!question || phase === "done") {
     return (
-      <Results
-        quizId={quizId}
-        questions={questions}
-        choices={choices}
-        tracks={tracks}
-        recommendations={recommendations}
-        bonus={bonus}
-        bonusChoices={bonusChoices}
-        dailyDay={dailyDay}
-        sharePath={sharePath}
-        next={next}
-        onBonus={() => {
-          setPhase("bonus");
-          setIndex(0);
-          setPicked(null);
-          setLocked(false);
-        }}
-      />
+      <div ref={cardRef}>
+        <Results
+          questions={questions}
+          choices={choices}
+          tracks={tracks}
+          recommendations={recommendations}
+          bonus={bonus}
+          bonusChoices={bonusChoices}
+          sharePath={sharePath}
+          next={next}
+          recorded={recorded}
+          onRecord={() => {
+            const correct = countCorrect(questions, choices);
+            writeBest(quizId, correct, questions.length);
+            if (dailyDay) writeDaily(dailyDay, correct, questions.length);
+            setRecorded(true);
+          }}
+          onRetake={reset}
+          onBonus={() => {
+            moved.current = true;
+            setPhase("bonus");
+            setIndex(0);
+            setPicked(null);
+            setLocked(false);
+          }}
+        />
+      </div>
     );
   }
 
   const correct = picked === question.correctOptionId;
   const last = index === list.length - 1;
+  const answered = index + (locked ? 1 : 0);
 
   function lockIn() {
     if (!picked) return;
-    const next = { ...(phase === "bonus" ? bonusChoices : choices), [question.id]: picked };
-    if (phase === "bonus") setBonusChoices(next);
-    else setChoices(next);
+    const nextChoices = { ...(phase === "bonus" ? bonusChoices : choices), [question.id]: picked };
+    if (phase === "bonus") setBonusChoices(nextChoices);
+    else setChoices(nextChoices);
+    // Saved now, so Mistake review has it even if the score screen is never reached.
+    recordAnswer(question.id, picked === question.correctOptionId);
     setLocked(true);
   }
 
   function advance() {
+    moved.current = true;
     if (!last) {
       setIndex((n) => n + 1);
       setPicked(null);
@@ -84,61 +163,76 @@ export function QuizPlayer({
   }
 
   return (
-    <article className="nc q-card" aria-live="polite">
-      <div className="top">
-        <small className="d">
-          {"trackTitle" in question && question.trackTitle ? `${question.trackTitle} · ` : ""}
-          {index + 1} / {list.length}
-          {phase === "bonus" ? " · Comics bonus" : ""}
-        </small>
-        {isComicsQuestion(question) && <span className="tag theory">Comics</span>}
-      </div>
-      <div className="q-bar" aria-hidden="true">
-        <span style={{ width: `${(index / list.length) * 100}%` }} />
-      </div>
-      <h2 className="q-ask">{question.question}</h2>
-      <div className="q-opts" role="radiogroup" aria-label="Answers">
-        {question.options.map((option) => {
-          let mark = "";
-          if (locked && option.id === question.correctOptionId) mark = " good";
-          else if (locked && option.id === picked) mark = " bad";
-          else if (!locked && option.id === picked) mark = " on";
-          return (
-            <button
-              key={option.id}
-              type="button"
-              className={`q-opt${mark}`}
-              role="radio"
-              aria-checked={picked === option.id}
-              disabled={locked}
-              onClick={() => setPicked(option.id)}
-            >
-              <b>{option.id}</b>
-              <span>{option.text}</span>
-            </button>
-          );
-        })}
-      </div>
-      {locked ? (
-        <>
-          <p className="q-mark">{correct ? "That's the one." : "Not that one."}</p>
-          {blurExplanation(question) ? (
-            <Spoiler>
-              <p>{question.explanation}</p>
-            </Spoiler>
-          ) : (
-            <p>{question.explanation}</p>
-          )}
-          <button type="button" className="btn red" onClick={advance}>
-            {last ? "See your score" : "Next question"}
-          </button>
-        </>
-      ) : (
-        <button type="button" className="btn red" disabled={!picked} onClick={lockIn}>
-          Check
-        </button>
+    <>
+      {shared && phase === "main" && index === 0 && !locked && (
+        <p className="q-shared">
+          A friend scored <b>{shared.correct} of {shared.total}</b> ({rankFor(shared.correct, shared.total).title}).
+          Your turn.
+        </p>
       )}
-    </article>
+      <article ref={cardRef} className="nc q-card" aria-live="polite">
+        <div className="top">
+          <small className="d">
+            {"trackTitle" in question && question.trackTitle ? `${question.trackTitle} · ` : ""}
+            {index + 1} / {list.length}
+            {phase === "bonus" ? " · Comics bonus" : ""}
+          </small>
+          {isComicsQuestion(question) && <span className="tag theory">Comics</span>}
+        </div>
+        <div
+          className="q-bar"
+          role="progressbar"
+          aria-label="Answered"
+          aria-valuemin={0}
+          aria-valuemax={list.length}
+          aria-valuenow={answered}
+        >
+          <span style={{ width: `${(answered / list.length) * 100}%` }} />
+        </div>
+        <h2 className="q-ask">{question.question}</h2>
+        <div className="q-opts" role="radiogroup" aria-label="Answers">
+          {question.options.map((option) => {
+            let mark = "";
+            if (locked && option.id === question.correctOptionId) mark = " good";
+            else if (locked && option.id === picked) mark = " bad";
+            else if (!locked && option.id === picked) mark = " on";
+            return (
+              <button
+                key={option.id}
+                type="button"
+                className={`q-opt${mark}`}
+                role="radio"
+                aria-checked={picked === option.id}
+                disabled={locked}
+                onClick={() => setPicked(option.id)}
+              >
+                <b>{option.id}</b>
+                <span>{option.text}</span>
+              </button>
+            );
+          })}
+        </div>
+        {locked ? (
+          <>
+            <p className="q-mark">{correct ? "That's the one." : "Not that one."}</p>
+            {blurExplanation(question) ? (
+              <Spoiler>
+                <p>{question.explanation}</p>
+              </Spoiler>
+            ) : (
+              <p>{question.explanation}</p>
+            )}
+            <button type="button" className="btn red" onClick={advance}>
+              {last ? "See your score" : "Next question"}
+            </button>
+          </>
+        ) : (
+          <button type="button" className="btn red" disabled={!picked} onClick={lockIn}>
+            Check
+          </button>
+        )}
+      </article>
+    </>
   );
 }
 
@@ -147,28 +241,30 @@ function countCorrect(questions: { id: string; correctOptionId: string }[], choi
 }
 
 function Results({
-  quizId,
   questions,
   choices,
   tracks,
   recommendations,
   bonus,
   bonusChoices,
-  dailyDay,
   sharePath,
   next,
+  recorded,
+  onRecord,
+  onRetake,
   onBonus,
 }: {
-  quizId: string;
   questions: Asked[];
   choices: Choice;
   tracks?: TrackSlice[];
   recommendations?: WatchRec[];
   bonus?: Question[];
   bonusChoices: Choice;
-  dailyDay?: string;
   sharePath: string;
   next?: QuizLink;
+  recorded: boolean;
+  onRecord: () => void;
+  onRetake: () => void;
   onBonus: () => void;
 }) {
   const correct = countCorrect(questions, choices);
@@ -184,44 +280,55 @@ function Results({
   const bonusPlayed = bonus && Object.keys(bonusChoices).length > 0;
   const bonusCorrect = bonus ? countCorrect(bonus, bonusChoices) : 0;
   const [shareNote, setShareNote] = useState("");
+  const [shareText, setShareText] = useState("");
+  const [copied, setCopied] = useState(false);
 
-  const pairs = questions.map((q) => ({ id: q.id, correct: choices[q.id] === q.correctOptionId }));
-  const [saved] = useState(() => {
-    applyAnswers(pairs);
-    if (bonus && bonusPlayed) {
-      applyAnswers(bonus.map((q) => ({ id: q.id, correct: bonusChoices[q.id] === q.correctOptionId })));
-    }
-    writeBest(quizId, correct, total);
-    if (dailyDay) writeDaily(dailyDay, correct, total);
-    return true;
-  });
-  void saved;
+  useEffect(() => {
+    if (!recorded) onRecord();
+  }, [recorded, onRecord]);
+
+  useEffect(() => {
+    if (!copied) return;
+    const timer = setTimeout(() => setCopied(false), 2500);
+    return () => clearTimeout(timer);
+  }, [copied]);
 
   const weakNames = trackRows.filter((row) => weak.has(row.id)).map((row) => row.title);
   const line =
-    trackRows.length > 0 && weakNames.length > 0
-      ? `Worth another look: ${weakNames.slice(0, 2).join(" and ")}.`
+    recs.length > 0 && weakNames.length > 0
+      ? `Worth another look: ${weakNames.slice(0, 2).join(" and ")}. Your rewatch list is below.`
       : rank.line;
+  const missed = total - correct;
+  const shareUrl = `${SITE.url}${sharePath}?score=${correct}-${total}`;
 
   async function share() {
     const trackLines = trackRows.map((row) => `${row.title}: ${row.correct}/${row.total}`).join("\n");
-    const text = [`Marvel Guide · ${rank.title}`, `${correct} of ${total}`, trackLines, `${SITE.url}${sharePath}`]
+    const text = [`Marvel Guide · ${rank.title}`, `${correct} of ${total}`, trackLines, shareUrl]
       .filter(Boolean)
       .join("\n");
-    try {
-      if (navigator.share) {
+    setShareText("");
+    // Phones get the share sheet. Everyone else (and anyone whose share sheet fails) gets a copy.
+    const touch = window.matchMedia("(pointer: coarse)").matches;
+    if (touch && typeof navigator.share === "function") {
+      try {
         await navigator.share({ text });
         setShareNote("Shared.");
         return;
+      } catch (error) {
+        if (error instanceof DOMException && error.name === "AbortError") {
+          setShareNote("Share closed. Tap again, or copy the text below.");
+          setShareText(text);
+          return;
+        }
       }
-    } catch {
-      return;
     }
     try {
       await navigator.clipboard.writeText(text);
-      setShareNote("Copied. The card has the score, not the answers.");
+      setCopied(true);
+      setShareNote("Copied — paste it anywhere. The link carries your score, not the answers.");
     } catch {
-      setShareNote(text);
+      setShareNote("Copy this:");
+      setShareText(text);
     }
   }
 
@@ -239,6 +346,12 @@ function Results({
           <span>of {total}</span>
         </p>
         <p>{line}</p>
+        {missed > 0 && (
+          <p>
+            {missed === 1 ? "Your miss is" : `Your ${missed} misses are`} saved in{" "}
+            <Link href="/quizzes/review">Mistake review</Link>.
+          </p>
+        )}
         {trackRows.length > 0 && (
           <ul className="q-tracks">
             {trackRows.map((row) => (
@@ -262,8 +375,11 @@ function Results({
               {next.href === "/quizzes" ? "Quiz hub" : `Next: ${next.title}`}
             </Link>
           )}
-          <button type="button" className="btn" onClick={share}>
-            Share score
+          <button type="button" className="btn" onClick={share} aria-describedby="q-share-note">
+            {copied ? "Copied ✓" : "Share score"}
+          </button>
+          <button type="button" className="btn" onClick={onRetake}>
+            Retake
           </button>
           <button
             type="button"
@@ -277,8 +393,24 @@ function Results({
               Comics bonus
             </button>
           )}
+          {recs.length === 0 && missed > 0 && (
+            <Link className="btn" href="/guide/watch">
+              Watch guide
+            </Link>
+          )}
         </div>
-        {shareNote && <p className="src">{shareNote}</p>}
+        <p id="q-share-note" className="q-share-note" role="status" aria-live="polite">
+          {shareNote}
+        </p>
+        {shareText && (
+          <textarea
+            className="q-share-text"
+            readOnly
+            rows={Math.min(8, shareText.split("\n").length + 1)}
+            value={shareText}
+            onFocus={(event) => event.currentTarget.select()}
+          />
+        )}
       </article>
       {recs.length > 0 && (
         <div>

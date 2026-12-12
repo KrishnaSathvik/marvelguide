@@ -226,8 +226,10 @@ section.alt{background:var(--white)}
 .poster-pages .gap{min-width:24px;color:var(--mute);font-family:var(--label);font-weight:700}
 .poster-pages .poster-prev .ico{transform:scaleX(-1)}
 .poster-wall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:16px}
+@keyframes poster-wait{to{background-position:-250% 0}}
+@media(prefers-reduced-motion:reduce){.poster-wall .poster-open img{animation:none}}
 .poster-wall .poster-open{width:auto;scroll-margin-top:calc(var(--topbar-h) + 12px)}
-.poster-wall .poster-open img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;background:var(--ink);border:var(--bw) solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.poster-wall .poster-open img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;background:linear-gradient(110deg,var(--paper2) 30%,var(--paper) 50%,var(--paper2) 70%) 0 0/250% 100%;animation:poster-wait 1.4s linear infinite;border:var(--bw) solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
 .poster-dl{height:44px;padding:0 14px;border:var(--bw) solid var(--ink);background:var(--yellow);color:var(--ink);box-shadow:3px 3px 0 var(--ink);cursor:pointer;font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 .poster-dl:disabled{cursor:wait;opacity:.7}
 .poster-frame img.poster-full{max-width:100%;max-height:calc(100dvh - 148px)}
@@ -706,6 +708,11 @@ a.quiz-flag:hover{box-shadow:10px 10px 0 var(--yellow)}
 .q-mark{font-family:var(--label);font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:8px 0}
 .q-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .q-card .btn:disabled,.q-polls .btn:disabled{opacity:.45;cursor:default}
+.q-bar span{transition:width .25s ease}
+.q-shared{margin:8px 0 12px;padding:10px 14px;border:var(--bw) solid var(--ink);background:var(--yellow);font-family:var(--label);font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.q-share-note{min-height:1.2em;margin-top:14px;font-family:var(--label);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.q-share-note:empty{margin:0;min-height:0}
+.q-share-text{display:block;width:100%;margin-top:8px;padding:10px 12px;font:14px/1.4 var(--body);border:var(--bw) solid var(--ink);background:var(--paper);resize:vertical}
 .nc .q-num{display:flex;align-items:baseline;gap:12px;font-family:var(--head);font-size:clamp(56px,8vw,92px);line-height:.85;text-transform:uppercase;color:var(--ink);margin:4px 0 10px}
 .nc .q-num b{color:var(--red)}
 .nc .q-num span{font-size:.38em;letter-spacing:.04em;color:var(--ink)}

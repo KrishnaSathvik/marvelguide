@@ -10,8 +10,15 @@ export function ReviewQuiz({ questions, next }: { questions: Question[]; next?: 
   const [misses, setMisses] = useState<Question[] | null>(null);
 
   useEffect(() => {
-    const ids = new Set(readWrong());
-    setMisses(questions.filter((q) => ids.has(q.id)));
+    const load = () => {
+      const ids = new Set(readWrong());
+      setMisses(questions.filter((q) => ids.has(q.id)));
+    };
+    load();
+    // Coming back with the browser's Back button can restore an old copy of this page.
+    const onShow = (event: PageTransitionEvent) => event.persisted && load();
+    addEventListener("pageshow", onShow);
+    return () => removeEventListener("pageshow", onShow);
   }, [questions]);
 
   if (!misses) return <p className="lede">Checking this device.</p>;

@@ -39,6 +39,33 @@ export function ChatLauncher() {
     return () => removeEventListener("mg-open-chat", onOpen);
   }, []);
 
+  // On phones the button sits over the bottom-right corner, where the pager's Next link lands.
+  const [tuck, setTuck] = useState(false);
+  useEffect(() => {
+    if (open) return;
+    const phone = matchMedia("(max-width: 640px)");
+    let frame = 0;
+    const check = () => {
+      frame = 0;
+      const pager = phone.matches ? document.querySelector(".pager") : null;
+      if (!pager) return setTuck(false);
+      const box = pager.getBoundingClientRect();
+      // The button covers roughly the bottom 80px of the screen.
+      setTuck(box.top < innerHeight - 8 && box.bottom > innerHeight - 80);
+    };
+    const queue = () => {
+      if (!frame) frame = requestAnimationFrame(check);
+    };
+    queue();
+    addEventListener("scroll", queue, { passive: true });
+    addEventListener("resize", queue);
+    return () => {
+      cancelAnimationFrame(frame);
+      removeEventListener("scroll", queue);
+      removeEventListener("resize", queue);
+    };
+  }, [pathname, open]);
+
   if (!isClient || pathname === "/ask") return null;
 
   return open ? (
@@ -46,7 +73,7 @@ export function ChatLauncher() {
       <ChatBox variant="panel" autoFocus onClose={close} seed={seed} />
     </div>
   ) : (
-    <button type="button" className="chat-fab" onClick={() => { setSeed(""); setOpen(true); }} aria-label="Ask the Watcher">
+    <button type="button" className={tuck ? "chat-fab tuck" : "chat-fab"} onClick={() => { setSeed(""); setOpen(true); }} aria-label="Ask the Watcher">
       <Image src="/brand/watcher.png" alt="" width={256} height={256} sizes="44px" />
       <span className="chat-fab-label">Ask the Watcher</span>
     </button>

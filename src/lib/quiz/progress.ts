@@ -70,3 +70,49 @@ export function writeDaily(day: string, correct: number, total: number) {
   const row: DailyScore = { day, correct, total };
   localStorage.setItem(DAILY, JSON.stringify(row));
 }
+
+/** One wrong or right answer, saved the moment it is checked (not only when the score screen is reached). */
+export function recordAnswer(id: string, correct: boolean) {
+  applyAnswers([{ id, correct }]);
+}
+
+const RUN = "mg-quiz-run:";
+
+/** An unfinished run, kept for this tab so a refresh does not send the player back to question 1. */
+export type SavedRun = {
+  sig: string;
+  index: number;
+  phase: "main" | "bonus" | "done";
+  choices: Record<string, string>;
+  bonusChoices: Record<string, string>;
+  picked: string | null;
+  locked: boolean;
+  recorded: boolean;
+};
+
+export function readRun(quizId: string, sig: string): SavedRun | null {
+  try {
+    const raw = sessionStorage.getItem(RUN + quizId);
+    if (!raw) return null;
+    const run = JSON.parse(raw) as SavedRun;
+    return run && run.sig === sig && typeof run.index === "number" ? run : null;
+  } catch {
+    return null;
+  }
+}
+
+export function writeRun(quizId: string, run: SavedRun) {
+  try {
+    sessionStorage.setItem(RUN + quizId, JSON.stringify(run));
+  } catch {
+    /* private mode or full storage: the run simply won't survive a refresh */
+  }
+}
+
+export function clearRun(quizId: string) {
+  try {
+    sessionStorage.removeItem(RUN + quizId);
+  } catch {
+    /* ignore */
+  }
+}

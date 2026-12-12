@@ -436,7 +436,13 @@
     letter-spacing: 0.08em;
     text-transform: uppercase;
     cursor: pointer;
-    transition: transform 0.12s, box-shadow 0.12s;
+    transition: transform 0.12s, box-shadow 0.12s, opacity 0.15s;
+  }
+  /* Phones: step aside while the Back / Next pager is under the button, so its link stays tappable. */
+  .chat-fab.tuck {
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
   }
   .chat-fab:hover {
     transform: translate(-2px, -2px);

@@ -227,7 +227,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In which fictional country does Ultron lift a city into the sky?",
+      "question": "In Avengers: Age of Ultron, in which fictional country does Ultron lift a city into the sky?",
       "options": [
         {
           "id": "A",
@@ -301,7 +301,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "On which planet does Thanos obtain the Soul Stone?",
+      "question": "In Avengers: Infinity War, on which planet does Thanos obtain the Soul Stone?",
       "options": [
         {
           "id": "A",
@@ -375,7 +375,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which Avenger returns the Infinity Stones after the battle?",
+      "question": "Which Avenger returns the Infinity Stones after the battle in Avengers: Endgame?",
       "options": [
         {
           "id": "A",
@@ -412,7 +412,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "Who receives Steve Rogers' shield at the end of the movie?",
+      "question": "Who receives Steve Rogers' shield at the end of Avengers: Endgame?",
       "options": [
         {
           "id": "A",
@@ -845,7 +845,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What metal is central to Wakanda's technology?",
+      "question": "In Black Panther, what metal is central to Wakanda's technology?",
       "options": [
         {
           "id": "A",
@@ -1061,7 +1061,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "What forge does Thor visit to create Stormbreaker?",
+      "question": "In Avengers: Infinity War, what forge does Thor visit to create Stormbreaker?",
       "options": [
         {
           "id": "A",
@@ -1349,7 +1349,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which Ravager remains loyal to Yondu and later inherits his arrow?",
+      "question": "In Guardians of the Galaxy Vol. 2, which Ravager remains loyal to Yondu and later inherits his arrow?",
       "options": [
         {
           "id": "A",
@@ -1385,7 +1385,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who experimented on Rocket when he was young?",
+      "question": "In Guardians of the Galaxy Vol. 3, who experimented on Rocket when he was young?",
       "options": [
         {
           "id": "A",
@@ -1788,7 +1788,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What number identifies the universe containing the film's Illuminati headquarters?",
+      "question": "In Doctor Strange in the Multiverse of Madness, what number identifies the universe where the Illuminati are based?",
       "options": [
         {
           "id": "A",
@@ -1862,7 +1862,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What TVA official recruits Wade Wilson near the beginning?",
+      "question": "In Deadpool & Wolverine, what TVA official recruits Wade Wilson near the beginning?",
       "options": [
         {
           "id": "A",
@@ -1971,7 +1971,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "Which young mutant absorbs powers through skin contact?",
+      "question": "In X-Men (2000), which young mutant absorbs powers through skin contact?",
       "options": [
         {
           "id": "A",
@@ -2043,7 +2043,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "Who is the military antagonist with a history involving Wolverine?",
+      "question": "In X2, who is the military antagonist with a history involving Wolverine?",
       "options": [
         {
           "id": "A",
@@ -2079,7 +2079,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "Which mutant becomes the Phoenix in the film?",
+      "question": "In X-Men: The Last Stand, which mutant becomes the Phoenix?",
       "options": [
         {
           "id": "A",
@@ -2151,7 +2151,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "hard",
-      "question": "Whose consciousness is sent back to 1973?",
+      "question": "In X-Men: Days of Future Past, whose consciousness is sent back to 1973?",
       "options": [
         {
           "id": "A",
@@ -2187,7 +2187,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "Who develops the Sentinel program targeted by the heroes' plan?",
+      "question": "In X-Men: Days of Future Past, who develops the Sentinel program the heroes set out to stop?",
       "options": [
         {
           "id": "A",
@@ -2223,7 +2223,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "What is the name of the young mutant Logan protects?",
+      "question": "In Logan (2017), what is the name of the young mutant girl Logan protects?",
       "options": [
         {
           "id": "A",
@@ -2481,7 +2481,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which cosmic being threatens their Earth?",
+      "question": "In The Fantastic Four: First Steps, which cosmic being threatens Earth-828?",
       "options": [
         {
           "id": "A",
@@ -2518,7 +2518,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What is the civilian name of the Silver Surfer in this film?",
+      "question": "In The Fantastic Four: First Steps, what is the civilian name of the Silver Surfer?",
       "options": [
         {
           "id": "A",
@@ -2555,7 +2555,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What is the name of Reed and Sue's child?",
+      "question": "In The Fantastic Four: First Steps, what is the name of Reed and Sue's child?",
       "options": [
         {
           "id": "A",
@@ -2592,7 +2592,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which decade inspires the alternate world's retro-futuristic aesthetic?",
+      "question": "Which decade inspires the retro-futuristic look of Earth-828 in The Fantastic Four: First Steps?",
       "options": [
         {
           "id": "A",
@@ -2703,7 +2703,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who is appointed Captain America by the US government early in the series?",
+      "question": "In The Falcon and the Winter Soldier, who is appointed Captain America by the US government early in the series?",
       "options": [
         {
           "id": "A",
@@ -2814,7 +2814,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What team name is announced near the end of the movie?",
+      "question": "What team name is announced near the end of Thunderbolts*?",
       "options": [
         {
           "id": "A",
@@ -2962,7 +2962,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "What is the civilian identity of the Red Hulk in the film?",
+      "question": "In Captain America: Brave New World, what is the civilian identity of the Red Hulk?",
       "options": [
         {
           "id": "A",
@@ -4011,7 +4011,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who trains alongside Clint Barton during the series?",
+      "question": "In the Hawkeye series, who trains alongside Clint Barton?",
       "options": [
         {
           "id": "A",
@@ -4571,7 +4571,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which returning MCU character befriends Simon while pursuing acting work?",
+      "question": "In Wonder Man, which returning MCU character befriends Simon Williams while pursuing acting work?",
       "options": [
         {
           "id": "A",
@@ -4679,7 +4679,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who is the mayor of New York in this season?",
+      "question": "In Daredevil: Born Again Season 2, who is the mayor of New York?",
       "options": [
         {
           "id": "A",
@@ -4715,7 +4715,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which mutant does Sadie Sink portray in the released film?",
+      "question": "Which mutant does Sadie Sink portray in Spider-Man: Brand New Day?",
       "options": [
         {
           "id": "A",
