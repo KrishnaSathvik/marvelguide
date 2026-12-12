@@ -20,13 +20,15 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/quizzes/[slug]">): Promise<Metadata> {
   const page = findQuizPage((await params).slug);
-  return page
-    ? pageMeta({
-        title: page.title,
-        description: page.lede,
-        path: `/quizzes/${page.slug}`,
-      })
-    : {};
+  if (!page) return {};
+  return {
+    ...pageMeta({
+      title: page.seoTitle,
+      description: page.seoDescription,
+      path: `/quizzes/${page.slug}`,
+    }),
+    ...(page.kind === "review" ? { robots: { index: false, follow: true } } : {}),
+  };
 }
 
 export default function QuizSlugPage({ params }: PageProps<"/quizzes/[slug]">) {

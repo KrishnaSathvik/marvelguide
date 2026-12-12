@@ -40,6 +40,10 @@ export type QuizKind = "pack" | "mix" | "hard" | "easy" | "daily" | "challenges"
 export type QuizPageInfo = {
   slug: string;
   title: string;
+  /** Search-result title. The layout adds " · Marvel Guide". */
+  seoTitle: string;
+  /** Search-result description. Kept off the page so the quiz stays simple. */
+  seoDescription: string;
   kicker: string;
   lede: string;
   kind: QuizKind;
@@ -116,6 +120,9 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "infinity-saga",
     title: "The Infinity Saga",
+    seoTitle: "Infinity Saga Quiz",
+    seoDescription:
+      "MCU trivia from Iron Man through Avengers: Endgame. The Infinity Stones, the team, and the choices Avengers: Doomsday is still living with.",
     kicker: "Category",
     lede: "Iron Man through Endgame. The stones, the team, and the choices that Doomsday is still living with.",
     kind: "pack",
@@ -124,6 +131,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "heroes-and-villains",
     title: "Heroes and villains",
+    seoTitle: "Marvel Heroes and Villains Quiz",
+    seoDescription: "Name the heroes, villains, and rivalries the MCU expects you to know before Avengers: Doomsday.",
     kicker: "Category",
     lede: "Names, rivalries, and the people a Doomsday crowd is expected to already know.",
     kind: "pack",
@@ -132,6 +141,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "artifacts-and-locations",
     title: "Stones, artifacts, places",
+    seoTitle: "Infinity Stones Quiz",
+    seoDescription: "Where the Infinity Stones were hidden, what held them, and the places the MCU keeps coming back to.",
     kicker: "Category",
     lede: "Infinity Stones, the objects that held them, and the places the saga keeps coming back to.",
     kind: "pack",
@@ -140,6 +151,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "cosmic-and-spider-man",
     title: "Cosmic Marvel and Spider-Man",
+    seoTitle: "Spider-Man and Cosmic Marvel Quiz",
+    seoDescription: "Trivia on Spider-Man, the Guardians, and the cosmic corners of the MCU outside the main Avengers lineup.",
     kicker: "Category",
     lede: "Space, the webs, and the corners of the MCU that sit outside the Avengers lineup.",
     kind: "pack",
@@ -148,6 +161,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "multiverse",
     title: "The multiverse",
+    seoTitle: "MCU Multiverse Quiz",
+    seoDescription: "The TVA, branched timelines, and incursions. The multiverse rules Avengers: Doomsday is built on.",
     kicker: "Category",
     lede: "The TVA, branched timelines, and incursions. This is the machinery Doomsday is built on.",
     kind: "pack",
@@ -156,6 +171,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "x-men",
     title: "Legacy X-Men",
+    seoTitle: "X-Men Quiz",
+    seoDescription: "Trivia on the Fox X-Men films. Xavier, Magneto, and the legacy team returning for Avengers: Doomsday.",
     kicker: "Category",
     lede: "The Fox films. Xavier, Magneto, and the team Marvel brought back for Doomsday.",
     kind: "pack",
@@ -164,6 +181,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "fantastic-four",
     title: "Fantastic Four",
+    seoTitle: "Fantastic Four Quiz",
+    seoDescription: "Earth-828 trivia. Reed, Sue, Johnny, Ben, and how The Fantastic Four: First Steps introduces Doctor Doom.",
     kicker: "Category",
     lede: "Earth-828. Reed, Sue, Johnny, Ben, and the first time this universe meets Doom.",
     kind: "pack",
@@ -172,6 +191,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "new-avengers-and-wakanda",
     title: "New Avengers and Wakanda",
+    seoTitle: "New Avengers and Wakanda Quiz",
+    seoDescription: "Thunderbolts*, the New Avengers, Talokan, and Wakanda. The people standing with Sam Wilson before Doomsday.",
     kicker: "Category",
     lede: "Thunderbolts*, Talokan, and the people standing next to Sam Wilson.",
     kind: "pack",
@@ -180,6 +201,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "doctor-doom",
     title: "Doctor Doom, the comics",
+    seoTitle: "Doctor Doom Quiz",
+    seoDescription: "Comics trivia on Doctor Doom, Latveria, and Secret Wars. Separate from the Avengers: Doomsday movie.",
     kicker: "Comics",
     lede: "Latveria, the Fantastic Four, and Secret Wars on the page. This round is comics. It is separate from the movie, so skipping it does not change a readiness score.",
     kind: "pack",
@@ -189,6 +212,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "doomsday-confirmed",
     title: "Confirmed Doomsday cast",
+    seoTitle: "Avengers: Doomsday Cast Quiz",
+    seoDescription: "Who Marvel has confirmed for Avengers: Doomsday. Official names only, with no plot guesses.",
     kicker: "Category",
     lede: "Names Marvel has put on the official list. No plot guesses.",
     kind: "pack",
@@ -197,6 +222,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "films-and-series",
     title: "Movies and series",
+    seoTitle: "MCU Movies and Series Quiz",
+    seoDescription: "Match the story to the movie or Disney+ series, from the early MCU films through the shows.",
     kicker: "Category",
     lede: "Which story is which, from the early films through the Disney+ shows.",
     kind: "pack",
@@ -205,6 +232,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "legacy-and-comics",
     title: "Legacy Marvel and comics",
+    seoTitle: "Marvel Comics Quiz",
+    seoDescription: "Comics and legacy Marvel trivia behind the names on screen. Separate from the MCU movie continuity.",
     kicker: "Comics",
     lede: "The page, not the screen. Useful if you want the history behind a name. Movie-only fans can skip it.",
     kind: "pack",
@@ -214,6 +243,9 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "marvel-2026",
     title: "Marvel 2026",
+    seoTitle: "Marvel 2026 Quiz",
+    seoDescription:
+      "Trivia on Wonder Man, Daredevil: Born Again, Spider-Man: Brand New Day, and VisionQuest. Recent-story answers stay hidden until you tap them.",
     kicker: "Category",
     lede: "Wonder Man, Daredevil: Born Again, Brand New Day, and VisionQuest. Explanations for this set stay blurred until you tap them.",
     kind: "pack",
@@ -222,6 +254,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "mcu",
     title: "MCU trivia",
+    seoTitle: "MCU Trivia Quiz",
+    seoDescription: "A mixed MCU trivia quiz from films and series that are already out. No unreleased Avengers: Doomsday plot.",
     kicker: "Mixed",
     lede: "A mixed set from the films and series already out.",
     kind: "mix",
@@ -229,6 +263,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "hard",
     title: "Hard questions",
+    seoTitle: "Hard MCU Quiz",
+    seoDescription: "The harder MCU trivia questions. Multiple choice, with no unreleased Avengers: Doomsday plot.",
     kicker: "Hard",
     lede: "The difficult end of the bank. Still multiple choice, and no unreleased plot.",
     kind: "hard",
@@ -236,6 +272,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "easy",
     title: "Easy questions",
+    seoTitle: "Easy MCU Quiz",
+    seoDescription: "An easy MCU trivia warm-up. The same questions every time, with no unreleased movie plot.",
     kicker: "Easy",
     lede: "A warm-up. The same set every time, and no unreleased plot.",
     kind: "easy",
@@ -243,6 +281,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "daily",
     title: "Daily Marvel",
+    seoTitle: "Daily Marvel Quiz",
+    seoDescription: "A daily Marvel quiz. The same questions for everyone until the day changes. No account.",
     kicker: "Today",
     lede: "The same for everyone until the day rolls over. No account. Your score stays on this device.",
     kind: "daily",
@@ -250,6 +290,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "challenges",
     title: "Challenges",
+    seoTitle: "Marvel Timeline Challenge",
+    seoDescription: "Put MCU events in order, match a character to a clue, and take on short Marvel challenges.",
     kicker: "Rounds",
     lede: "Put a timeline back in order, match a name to a face, or take a character from one clue at a time.",
     kind: "challenges",
@@ -257,6 +299,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   {
     slug: "review",
     title: "Mistake review",
+    seoTitle: "Quiz Mistake Review",
+    seoDescription: "Replay the Marvel quiz questions you missed on this device.",
     kicker: "Your misses",
     lede: "Questions you got wrong on this device. Get one right and it leaves the pile.",
     kind: "review",

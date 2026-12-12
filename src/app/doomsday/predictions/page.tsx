@@ -6,8 +6,9 @@ import { PREDICTIONS, quizNeighbors } from "@/lib/quiz/bank";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Doomsday Predictions",
-  description: "Five yes-or-no predictions for Avengers: Doomsday. Saved on your device, separate from the trivia.",
+  title: "Avengers: Doomsday Predictions",
+  description:
+    "Make yes-or-no predictions for Avengers: Doomsday before it opens. Saved on your device, with no public tally and no spoilers.",
   path: "/doomsday/predictions",
 });
 

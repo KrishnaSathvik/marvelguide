@@ -6,7 +6,7 @@ import { GUIDE_STEPS, MCU_GROUPS } from "@/lib/routes";
 import { SITE } from "@/lib/seo";
 
 /** Content revision reflected in lastmod. Redirects are not listed. */
-const UPDATED = new Date("2026-12-11T18:00:00.000Z");
+const UPDATED = new Date("2026-12-12T01:55:00.000Z");
 
 /**
  * Every indexable page.
@@ -22,7 +22,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...Array.from({ length: posterPageCount(posters) }, (_, i) => posterPageHref(i + 1)),
     "/news",
     "/quizzes",
-    ...QUIZ_PAGES.map((page) => `/quizzes/${page.slug}`),
+    ...QUIZ_PAGES.filter((page) => page.kind !== "review").map((page) => `/quizzes/${page.slug}`),
     "/doomsday/quiz",
     "/doomsday/predictions",
     "/faq",

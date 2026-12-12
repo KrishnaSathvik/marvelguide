@@ -6,9 +6,9 @@ import { quizNeighbors, readinessSet } from "@/lib/quiz/bank";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Are You Ready for Avengers: Doomsday?",
+  title: "Avengers: Doomsday Quiz",
   description:
-    "24 questions across the Avengers, the multiverse, the X-Men, the Fantastic Four, the New Avengers, and the confirmed Doomsday cast. No movie plot.",
+    "Find out if you are ready for Avengers: Doomsday. Questions on the Avengers, X-Men, Fantastic Four, the multiverse, Wakanda, and the confirmed cast. No movie plot.",
   path: "/doomsday/quiz",
 });
 

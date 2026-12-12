@@ -8,9 +8,9 @@ import { QUIZ_PAGES } from "@/lib/quiz/bank";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Marvel Quizzes",
+  title: "Marvel Quiz",
   description:
-    "A Doomsday readiness test, Marvel categories, and a few other ways to play. Scores stay on your device.",
+    "Free MCU trivia and an Avengers: Doomsday readiness quiz. Test the Infinity Saga, X-Men, Fantastic Four, Doctor Doom, and the multiverse. No account.",
   path: "/quizzes",
 });
 
