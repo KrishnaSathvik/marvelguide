@@ -7,6 +7,7 @@ export const TABS = [
   { href: "/mcu/basics/what-is-the-mcu", match: "/mcu", label: "MCU Explained", short: "MCU" },
   { href: "/posters", label: "Posters" },
   { href: "/news", label: "News" },
+  { href: "/quizzes", label: "Quiz" },
   { href: "/faq", label: "FAQ" },
   { href: "/links", label: "Links" },
 ] as const;

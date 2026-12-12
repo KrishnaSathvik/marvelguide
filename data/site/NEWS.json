@@ -1,5 +1,97 @@
 [
  {
+  "id": "news-premiere",
+  "section": "latest",
+  "source": "Marvel.com",
+  "tag": "Official",
+  "big": true,
+  "title": "The premiere streams Monday",
+  "body": [
+   "The world premiere is Monday, December 14, at the Intuit Dome in Los Angeles. Marvel is rolling out a green carpet. The livestream starts at 6 p.m. PT / 9 p.m. ET on Disney+, YouTube, and TikTok.",
+   "The movie still opens December 16 in many countries and December 18 in the US. The release card has the country split, including the UK's 6 a.m. shows."
+  ],
+  "links": [
+   {
+    "name": "Marvel.com",
+    "url": "https://www.marvel.com/articles/movies/avengers-doomsday-world-premiere-live"
+   }
+  ]
+ },
+ {
+  "id": "news-sue",
+  "section": "latest",
+  "source": "London press",
+  "tag": "Official",
+  "title": "Doom and Sue have a history",
+  "body": [
+   "At the London press conference, Robert Downey Jr. said there is a history between the Fantastic Four and Victor, “which obviously means that there must be some history between Sue and Doom.” He told Pedro Pascal, “me and your Mrs. get into it.”",
+   "That is the actor teasing one scene. He said Vanessa Kirby led an inner-work process on those relationships, and that the film will show how important the moment is. Comic stories, where Doom is Valeria's godfather or marries Sue in another reality, are a different continuity."
+  ],
+  "links": [
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/global/robert-downey-jr-doom-sue-reed-history-avengers-doomsday-1236968561/"
+   },
+   {
+    "name": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-doom-sue-storm-history-1236771750/"
+   }
+  ]
+ },
+ {
+  "id": "news-victor",
+  "section": "latest",
+  "source": "Marvel Studios",
+  "tag": "Official",
+  "title": "“Did you do this, Victor?”",
+  "body": [
+   "Marvel put out a clip under that name. Doom is tearing through more than one universe, and an old friend questions him. The clip page does not say who the friend is."
+  ],
+  "links": [
+   {
+    "name": "IGN",
+    "url": "https://www.ign.com/videos/avengers-doomsday-official-did-you-do-this-victor-clip"
+   }
+  ]
+ },
+ {
+  "id": "news-tour",
+  "section": "latest",
+  "source": "Press tour",
+  "tag": "Official",
+  "title": "Thor's speech, Bucky's joke",
+  "body": [
+   "Chris Hemsworth says Thor's “team up and stand together” speech was written the day before they filmed it. He asked Joe Russo to let Thor wrangle the room. Thor has lived the longest, and he has seen this before.",
+   "Sebastian Stan says Bucky is with the New Avengers, “maybe reluctantly,” and that he found a sense of humor in Bucky that the character never had."
+  ],
+  "links": [
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/chris-hemsworth-thor-speech-avengers-doomsday-written-day-before-filming-exclusive-12352501"
+   },
+   {
+    "name": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-doom-sue-storm-history-1236771750/"
+   }
+  ]
+ },
+ {
+  "id": "news-locked",
+  "section": "latest",
+  "source": "Anthony Russo",
+  "tag": "Official",
+  "title": "They've stopped cutting it",
+  "body": [
+   "Anthony Russo said they stopped touching Doomsday about a week and a half before the London press conference. Principal photography wrapped in September 2025. Additional photography happened this year. What is left is waiting for people to see it."
+  ],
+  "links": [
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/news/avengers-doomsday-finished-week-ago-anthony-russo-1236971499/"
+   }
+  ]
+ },
+ {
   "id": "news-bnd",
   "section": "latest",
   "source": "Brand New Day re-release",
@@ -151,18 +243,23 @@
   "section": "release",
   "source": "Release plan",
   "tag": "Official",
-  "title": "Dec 16 internationally, Dec 18 in the US",
+  "title": "Dec 16 in many countries, Dec 18 in the US",
   "body": [
-   "Doomsday opens internationally on December 16, two days before its December 18 US debut. Before that, the cast heads out on a nine-city world tour that ends with the Los Angeles premiere."
+   "Doomsday opens on December 16 in many countries, including the UK, where some screenings start at 6 a.m. The US, Canada, and Japan open on December 18. A few markets list the 17th.",
+   "Marvel.com's US article prints December 18 as the date. The Los Angeles premiere is Monday, December 14, and it streams live that evening."
   ],
   "links": [
    {
-    "name": "Murphy's Multiverse",
-    "url": "https://www.murphysmultiverse.com/avengers-doomsday-clock-update-new-trailer-runtime-release/"
-   },
-   {
     "name": "Marvel.com",
     "url": "https://www.marvel.com/articles/movies/avengers-doomsday-everything-to-know"
+   },
+   {
+    "name": "Bleeding Cool",
+    "url": "https://bleedingcool.com/movies/the-british-get-avengers-doomsday-two-days-early-from-6-am"
+   },
+   {
+    "name": "Venture",
+    "url": "https://ventureapp.world/box-office/avengers-doomsday/release-dates/"
    }
   ]
  },
@@ -601,6 +698,23 @@
   ]
  },
  {
+  "id": "news-one-doom",
+  "section": "debunked",
+  "source": "Joe Russo",
+  "tag": "Debunked",
+  "title": "There is one Victor von Doom",
+  "body": [
+   "Fans matched eyes in the trailers and guessed Cillian Murphy was a second Doom under another mask. Joe Russo told Italian broadcaster Tg1: “Robert Downey is the only Victor von Doom in the film.” Anthony Russo had just said he was not sure they could answer. Joe answered anyway.",
+   "Kevin Feige already said this Doom is Victor, not a Tony Stark variant. A second actor playing Victor is a separate claim, and the director has closed it."
+  ],
+  "links": [
+   {
+    "name": "IGN",
+    "url": "https://www.ign.com/articles/avengers-doomsday-director-kills-cillian-murphy-theories-by-confirming-robert-downey-jr-is-the-only-victor-von-doom-in-the-film"
+   }
+  ]
+ },
+ {
   "id": "news-doom-tony",
   "section": "debunked",
   "source": "Kevin Feige",
@@ -676,7 +790,7 @@
   "tag": "Rumor",
   "title": "A reshoot nobody can name",
   "body": [
-   "A report said reshoots added a scene that would make a lot of people happy. Wolverine, Tobey, Deadpool, and a Young Avengers beat are the guesses. The new Cyclops line, or Kate Bishop's return, could be what that chatter was about. Nobody reliable has named the scene."
+   "An older report said reshoots added a scene that would make a lot of people happy. Wolverine, Tobey, Deadpool, and a Young Avengers beat were the guesses. Nobody reliable has named that scene. Anthony Russo has since said they stopped touching the movie."
   ],
   "links": [
    {

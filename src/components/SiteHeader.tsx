@@ -63,7 +63,13 @@ export function SiteHeader() {
                 key={t.href}
                 href={t.href}
                 className={"homeOnly" in t ? "hm" : undefined}
-                aria-current={isActiveTab(pathname, t.href, "match" in t ? t.match : undefined) ? "page" : undefined}
+                aria-current={
+                  (t.href === "/quizzes"
+                    ? pathname.startsWith("/quizzes") || pathname.startsWith("/doomsday")
+                    : isActiveTab(pathname, t.href, "match" in t ? t.match : undefined))
+                    ? "page"
+                    : undefined
+                }
               >
                 {"short" in t ? (
                   <>

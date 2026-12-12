@@ -262,10 +262,10 @@
       display: inline;
     }
     .tabsnav a {
-      padding: 4px 2px;
-      font-size: 12.5px;
+      padding: 4px 1px;
+      font-size: 11px;
       line-height: 1;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.02em;
     }
   }
 
@@ -959,6 +959,7 @@
       opacity: 0.6;
     }
   }
+
 }
 
 /* Unlayered so it wins over the base --topbar-h. The phone bar is shorter than 60px. */

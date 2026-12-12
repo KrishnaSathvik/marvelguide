@@ -56,6 +56,10 @@ export default function HomePage() {
                 <Icon name="flame" />
                 Start the guide
               </Link>
+              <Link className="btn yellow" href="/doomsday/quiz">
+                <Icon name="list-checks" />
+                Take the quiz
+              </Link>
               <TicketLinks />
             </div>
           </div>

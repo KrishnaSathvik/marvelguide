@@ -155,8 +155,10 @@ section.alt{background:var(--white)}
 .fact{display:flex;align-items:center;gap:10px;background:var(--white);border:2px solid var(--ink);padding:8px 12px;font-size:14px}
 .fact .ico{color:var(--red);width:18px;height:18px}
 .fact b{font-family:var(--label);font-weight:600;letter-spacing:.03em}
-.ctas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:12px;width:100%;margin-top:26px}
+.ctas{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch;gap:12px;width:100%;margin-top:26px}
 .ctas .btn{justify-content:center;min-height:52px;padding:13px 18px}
+.ctas .btn:nth-child(-n+2){grid-column:span 3}
+.ctas .btn:nth-child(n+3){grid-column:span 2}
 @media(min-width:701px){
   .count{flex-wrap:nowrap}
   .count .cbox{flex:1;min-width:0}
@@ -168,6 +170,8 @@ section.alt{background:var(--white)}
   .fact .ico{width:22px;height:22px}
   .ctas{grid-template-columns:1fr 1fr}
   .ctas .btn{padding:12px 8px;font-size:13px;white-space:nowrap}
+  .ctas .btn:nth-child(-n+2),.ctas .btn:nth-child(n+3){grid-column:auto}
+  .ctas .btn:last-child{grid-column:1 / -1}
 }
 .hero-art{position:relative;justify-self:stretch;width:100%;min-width:0}
 .hero-art .trailer-frame{width:100%;margin:0}
@@ -677,4 +681,46 @@ footer .disc{margin-top:30px;font-size:13px;max-width:860px;color:#999;border-to
   .hero-art{width:100%}
 }
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.wc{opacity:1!important;transform:none!important}.tsvg .br{stroke-dashoffset:0}.rv .vbar i{width:var(--w)}}
+}
+
+/* Quiz cards are links. Without display:block the ink frame collapses and the type spills out. */
+@layer components {
+a.nc{display:block;color:inherit;text-decoration:none}
+a.nc:hover{transform:translate(-2px,-2px)}
+.nc h2,.q-ask{font-family:var(--head);font-size:clamp(32px,4vw,52px);line-height:.95;text-transform:uppercase;margin:8px 0 12px}
+a.quiz-flag{margin-top:28px;box-shadow:8px 8px 0 var(--yellow)}
+a.quiz-flag:hover{box-shadow:10px 10px 0 var(--yellow)}
+.q-card{margin-top:8px}
+.q-bar{height:12px;border:var(--bw) solid var(--ink);background:var(--paper2);margin:4px 0 18px}
+.q-bar span{display:block;height:100%;background:var(--red)}
+.q-opts{display:grid;gap:12px;margin:16px 0}
+.q-opt{display:flex;align-items:center;gap:14px;width:100%;min-height:56px;padding:12px 14px;text-align:left;font-family:var(--body);font-size:16px;line-height:1.35;color:var(--ink);background:var(--white);border:var(--bw) solid var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer}
+.q-opt b{font-family:var(--label);font-weight:700;font-size:16px;width:34px;height:34px;display:grid;place-items:center;background:var(--paper);border:2px solid var(--ink);flex:none}
+.q-opt.on{background:var(--yellow)}
+.q-opt.on b{background:var(--ink);color:var(--yellow)}
+.q-opt.good{background:var(--green);color:#fff;box-shadow:4px 4px 0 var(--ink)}
+.q-opt.good b{background:#fff;color:var(--green)}
+.q-opt.bad{background:var(--red);color:#fff}
+.q-opt.bad b{background:#fff;color:var(--red)}
+.q-opt:disabled{cursor:default}
+.q-mark{font-family:var(--label);font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:8px 0}
+.q-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.q-card .btn:disabled,.q-polls .btn:disabled{opacity:.45;cursor:default}
+.nc .q-num{display:flex;align-items:baseline;gap:12px;font-family:var(--head);font-size:clamp(56px,8vw,92px);line-height:.85;text-transform:uppercase;color:var(--ink);margin:4px 0 10px}
+.nc .q-num b{color:var(--red)}
+.nc .q-num span{font-size:.38em;letter-spacing:.04em;color:var(--ink)}
+.nc .q-tracks{list-style:none;display:grid;grid-template-columns:1fr;gap:10px;margin:18px 0 6px;padding:0}
+.nc .q-tracks li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0;border:var(--bw) solid var(--ink);background:var(--paper);padding:12px 14px}
+.nc .q-tracks span{font-family:var(--label);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.nc .q-tracks b{font-family:var(--head);font-size:32px;line-height:1;color:var(--ink)}
+.q-order{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:8px}
+.q-empty{color:var(--mute);padding:8px 0}
+.q-match{display:grid;gap:16px}
+.q-clues{margin:0 0 14px;padding-left:1.2em;display:grid;gap:8px}
+.q-guess{display:grid;gap:6px}
+.q-guess input{width:100%;min-height:56px;padding:12px 14px;font:inherit;color:var(--ink);background:var(--white);border:var(--bw) solid var(--ink)}
+.q-polls{display:grid;gap:16px}
+@media(min-width:700px){
+  .nc .q-tracks,.q-match{grid-template-columns:1fr 1fr}
+}
 }

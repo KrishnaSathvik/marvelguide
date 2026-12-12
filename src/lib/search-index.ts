@@ -160,7 +160,13 @@ function build(): SearchItem[] {
   );
   news("The Variety quote on Strange is out of date", "Benedict Cumberbatch, Secret Wars, Brand New Day re-release", "news-strange", "zap");
   news("Runtime: about 2½ hours (149 min reported)", "Omelete report, Infinity Vision edition extra scene, how long is Doomsday", "news-runtime", "clock");
-  news("Release: Dec 16 internationally, Dec 18 US", "international release date, world tour, LA premiere, previews", "news-release", "calendar");
+  news("Release: Dec 16 in many countries, Dec 18 in the US", "UK 6am screenings, Japan December 18, some markets December 17, Marvel.com US date", "news-release", "calendar");
+  news("World premiere streams Monday, December 14", "Intuit Dome, green carpet, Disney+ YouTube TikTok, 6pm PT 9pm ET, Los Angeles", "news-premiere", "calendar");
+  news("Doom and Sue Storm have a history", "Robert Downey Jr., Vanessa Kirby, Pedro Pascal, London press, Fantastic Four", "news-sue", "zap");
+  news("Did you do this, Victor?", "official clip, Doom questioned by an old friend, unnamed", "news-victor", "zap");
+  news("Thor's speech and Bucky's joke", "written the day before, New Avengers, Sebastian Stan, Chris Hemsworth", "news-tour", "users");
+  news("They've stopped cutting Doomsday", "Anthony Russo, picture locked, additional photography, September 2025 wrap", "news-locked", "clock");
+  news("There is one Victor von Doom", "Joe Russo, Cillian Murphy theory, Robert Downey Jr. is the only Doom", "news-one-doom", "crown");
   news("Feige: the Avengers are back together", "Empire interview, Sam Wilson leads the team, Captain America", "news-feige", "users");
   news("The Hulk is in Doomsday", "Mark Ruffalo, Bruce Banner, Hollywood Reporter", "news-hulk", "zap");
   news("Endgame: Encore now on Disney+", "new scenes, post-credits scene, Loki, Owen Wilson", "news-encore", "tv");
@@ -181,6 +187,18 @@ function build(): SearchItem[] {
   news("Endgame Encore: Loki, Banner, incursions", "Earth-1127, 3000 incursions, Doom collects Banner", "news-encore-tva", "tv");
   news("Doom is not a Tony Stark variant", "Kevin Feige, Victor von Doom", "news-doom-tony", "crown");
 
+  add("Quiz", "Marvel quizzes", "Quiz hub, categories, daily challenge, timeline games", "/quizzes", "quiz-hub", "circle-help");
+  add("Quiz", "Are you ready for Avengers: Doomsday?", "24 questions, readiness test, watch recommendations", "/doomsday/quiz", "doomsday-quiz", "flame");
+  add("Quiz", "Daily Marvel quiz", "Five questions that change each UTC day", "/quizzes/daily", "quiz-daily", "calendar");
+  add("Quiz", "Doctor Doom quiz", "Comics history, Latveria, Secret Wars, separate from the movie score", "/quizzes/doctor-doom", "quiz-doctor-doom", "crown");
+  add("Quiz", "X-Men trivia", "Legacy Fox films, Xavier, Magneto", "/quizzes/x-men", "quiz-x-men", "users");
+  add("Quiz", "Fantastic Four trivia", "Earth-828, First Steps, Reed Sue Johnny Ben", "/quizzes/fantastic-four", "quiz-fantastic-four", "orbit");
+  add("Quiz", "Hard Marvel trivia", "The difficult questions from the bank", "/quizzes/hard", "quiz-hard", "gauge");
+  add("Quiz", "Easy Marvel trivia", "Ten easy questions, a warm-up from the bank", "/quizzes/easy", "quiz-easy", "play");
+  add("Quiz", "Infinity Saga quiz", "Iron Man through Endgame", "/quizzes/infinity-saga", "quiz-infinity-saga", "gem");
+  add("Quiz", "MCU trivia questions", "Mixed questions from films and series already out", "/quizzes/mcu", "quiz-mcu", "clapperboard");
+  add("Quiz", "Doomsday predictions", "Yes or no picks saved on this device, no public tally", "/doomsday/predictions", "doomsday-predictions", "sparkles");
+
   return out;
 }
 
@@ -191,7 +209,7 @@ export const SEARCH_GROUPS: Record<string, string[] | null> = {
   All: null,
   "Films & shows": ["Film", "Series", "Poster", "Watch list", "Watch order", "Phase"],
   People: ["Character", "Hero", "Villain", "Team"],
-  Lore: ["Term", "Universe", "Infinity Stone", "Tech", "Power tier", "Event", "Topic", "Time-travel rule", "Story", "Diagram", "Encyclopedia part"],
+  Lore: ["Term", "Universe", "Infinity Stone", "Tech", "Power tier", "Event", "Topic", "Time-travel rule", "Story", "Diagram", "Encyclopedia part", "Quiz"],
   News: ["Latest", "Rumor"],
 };
 

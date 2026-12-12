@@ -33,9 +33,10 @@ export default function NewsPage() {
             Breaking: <span className="r">the final countdown</span>
           </h1>
           <p className="lede rv">
-            The final trailer is up, a new TV spot is out, and the Brand New Day re-release adds a Doomsday
-            stinger. Endgame: Encore and the VisionQuest finale are the other bridges. What those scenes mean is
-            on the <Link href="/guide/doom">Doom</Link> step of the guide.
+            The world premiere streams Monday, December 14. This week also brought a new clip, a Doom and Sue
+            tease, and Joe Russo's answer that there is one Victor. The trailer, the Magneto spot, and the Brand
+            New Day stinger are below. What those scenes mean is on the <Link href="/guide/doom">Doom</Link> step
+            of the guide.
           </p>
 
           <div className="news desk">

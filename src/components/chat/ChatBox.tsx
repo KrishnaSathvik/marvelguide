@@ -147,10 +147,13 @@ export function ChatBox({
   variant,
   autoFocus = false,
   onClose,
+  seed = "",
 }: {
   variant: "panel" | "page";
   autoFocus?: boolean;
   onClose?: () => void;
+  /** Prefills the composer. Never sent on its own. */
+  seed?: string;
 }) {
   const { messages, sendMessage, status, error, stop, setMessages, clearError, regenerate } = useChat({
     chat: getChat(),
@@ -175,6 +178,10 @@ export function ChatBox({
   useEffect(() => {
     if (autoFocus) inputRef.current?.focus();
   }, [autoFocus]);
+
+  useEffect(() => {
+    if (seed) setInput(seed.slice(0, MAX_CHARS));
+  }, [seed]);
 
   // Grow the input with its content (1-6 lines).
   useLayoutEffect(() => {

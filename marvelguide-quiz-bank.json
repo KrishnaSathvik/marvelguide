@@ -1,0 +1,5254 @@
+{
+  "schemaVersion": "0.1",
+  "preparedDate": "2026-12-11",
+  "editorialNote": "Original wording, not copied quiz collections. Film/show/issue titles are primary work references; web links are direct or general background, not individual verification for every item. Review source-specific facts, spoiler labels and catalog IDs before publishing. No unreleased movie plot answers. Predictions are separate, unscored until reviewed.",
+  "questionCount": 130,
+  "challengeCount": 12,
+  "predictionCount": 5,
+  "packs": [
+    {
+      "id": "infinity-saga",
+      "title": "Infinity Saga",
+      "questionCount": 10
+    },
+    {
+      "id": "heroes-and-villains",
+      "title": "Heroes And Villains",
+      "questionCount": 10
+    },
+    {
+      "id": "artifacts-and-locations",
+      "title": "Artifacts And Locations",
+      "questionCount": 10
+    },
+    {
+      "id": "cosmic-and-spider-man",
+      "title": "Cosmic And Spider Man",
+      "questionCount": 10
+    },
+    {
+      "id": "multiverse",
+      "title": "Multiverse",
+      "questionCount": 10
+    },
+    {
+      "id": "x-men-legacy",
+      "title": "X Men Legacy",
+      "questionCount": 10
+    },
+    {
+      "id": "fantastic-four",
+      "title": "Fantastic Four",
+      "questionCount": 10
+    },
+    {
+      "id": "new-avengers-and-wakanda",
+      "title": "New Avengers And Wakanda",
+      "questionCount": 10
+    },
+    {
+      "id": "doctor-doom-comics",
+      "title": "Doctor Doom Comics",
+      "questionCount": 10
+    },
+    {
+      "id": "doomsday-confirmed",
+      "title": "Doomsday Confirmed",
+      "questionCount": 10
+    },
+    {
+      "id": "films-and-series",
+      "title": "Films And Series",
+      "questionCount": 10
+    },
+    {
+      "id": "legacy-and-comics",
+      "title": "Legacy And Comics",
+      "questionCount": 10
+    },
+    {
+      "id": "marvel-2026",
+      "title": "Marvel 2026",
+      "questionCount": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "infinity-saga-01",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "Which film began the MCU theatrical release sequence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Incredible Hulk"
+        },
+        {
+          "id": "B",
+          "text": "Thor"
+        },
+        {
+          "id": "C",
+          "text": "Iron Man"
+        },
+        {
+          "id": "D",
+          "text": "Captain America: The First Avenger"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Iron Man opened the MCU in 2008.",
+      "sourceTitle": "Iron Man",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "infinity-saga-02",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What powers Tony Stark's first armored suit in the cave?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A miniature arc reactor"
+        },
+        {
+          "id": "B",
+          "text": "A vibranium battery"
+        },
+        {
+          "id": "C",
+          "text": "A Tesseract fragment"
+        },
+        {
+          "id": "D",
+          "text": "A Pym particle cell"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tony builds a miniature arc reactor to power his armor and keep shrapnel away from his heart.",
+      "sourceTitle": "Iron Man",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "infinity-saga-03",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "Which alien force attacks New York under Loki's command?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Skrulls"
+        },
+        {
+          "id": "B",
+          "text": "Kree"
+        },
+        {
+          "id": "C",
+          "text": "Chitauri"
+        },
+        {
+          "id": "D",
+          "text": "Sakaarans"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Loki leads the Chitauri invasion in the 2012 film.",
+      "sourceTitle": "The Avengers",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "infinity-saga-04",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who is revealed as the Winter Soldier?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sam Wilson"
+        },
+        {
+          "id": "B",
+          "text": "Bucky Barnes"
+        },
+        {
+          "id": "C",
+          "text": "Brock Rumlow"
+        },
+        {
+          "id": "D",
+          "text": "Jasper Sitwell"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Steve recognizes his old friend Bucky beneath the assassin's mask.",
+      "sourceTitle": "Captain America: The Winter Soldier",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "infinity-saga-05",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "In which fictional country does Ultron lift a city into the sky?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Madripoor"
+        },
+        {
+          "id": "B",
+          "text": "Wakanda"
+        },
+        {
+          "id": "C",
+          "text": "Sokovia"
+        },
+        {
+          "id": "D",
+          "text": "Latveria"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The final battle centers on the airborne city of Novi Grad in Sokovia.",
+      "sourceTitle": "Avengers: Age of Ultron",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "infinity-saga-06",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What agreement divides the Avengers over oversight?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sokovia Accords"
+        },
+        {
+          "id": "B",
+          "text": "Project Insight"
+        },
+        {
+          "id": "C",
+          "text": "Wakanda Treaty"
+        },
+        {
+          "id": "D",
+          "text": "Geneva Protocol"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Accords seek international oversight of enhanced individuals.",
+      "sourceTitle": "Captain America: Civil War",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "infinity-saga-07",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "On which planet does Thanos obtain the Soul Stone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xandar"
+        },
+        {
+          "id": "B",
+          "text": "Vormir"
+        },
+        {
+          "id": "C",
+          "text": "Knowhere"
+        },
+        {
+          "id": "D",
+          "text": "Titan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The Soul Stone is hidden on Vormir.",
+      "sourceTitle": "Avengers: Infinity War",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "infinity-saga-08",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "Which version of Nebula helps the Avengers in the final battle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nebula from the main timeline"
+        },
+        {
+          "id": "B",
+          "text": "Nebula from 1970"
+        },
+        {
+          "id": "C",
+          "text": "Nebula from 2014"
+        },
+        {
+          "id": "D",
+          "text": "Nebula from 2012"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The main-timeline Nebula opposes her earlier counterpart and Thanos.",
+      "sourceTitle": "Avengers: Endgame",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "infinity-saga-09",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which Avenger returns the Infinity Stones after the battle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clint Barton"
+        },
+        {
+          "id": "B",
+          "text": "Bruce Banner"
+        },
+        {
+          "id": "C",
+          "text": "Steve Rogers"
+        },
+        {
+          "id": "D",
+          "text": "Thor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Steve travels into the past to return the borrowed stones.",
+      "sourceTitle": "Avengers: Endgame",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "infinity-saga-10",
+      "type": "single_select",
+      "pack": "infinity-saga",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "Who receives Steve Rogers' shield at the end of the movie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scott Lang"
+        },
+        {
+          "id": "B",
+          "text": "Sam Wilson"
+        },
+        {
+          "id": "C",
+          "text": "Bucky Barnes"
+        },
+        {
+          "id": "D",
+          "text": "James Rhodes"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "An elderly Steve passes the shield to Sam.",
+      "sourceTitle": "Avengers: Endgame",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "avengers",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-01",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What is T'Challa's homeland?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Madripoor"
+        },
+        {
+          "id": "B",
+          "text": "Asgard"
+        },
+        {
+          "id": "C",
+          "text": "Wakanda"
+        },
+        {
+          "id": "D",
+          "text": "Sokovia"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "T'Challa is a prince and later king of Wakanda.",
+      "sourceTitle": "Black Panther",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-02",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "Who is Thor's adoptive brother?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loki"
+        },
+        {
+          "id": "B",
+          "text": "Fandral"
+        },
+        {
+          "id": "C",
+          "text": "Heimdall"
+        },
+        {
+          "id": "D",
+          "text": "Balder"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Odin and Frigga raise Loki alongside Thor.",
+      "sourceTitle": "Thor",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-03",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What was Stephen Strange's profession before studying magic?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neurosurgeon"
+        },
+        {
+          "id": "B",
+          "text": "Archaeologist"
+        },
+        {
+          "id": "C",
+          "text": "Physicist"
+        },
+        {
+          "id": "D",
+          "text": "Lawyer"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Strange seeks healing after a car crash damages his hands.",
+      "sourceTitle": "Doctor Strange",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-04",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What is Star-Lord's birth name?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Richard Rider"
+        },
+        {
+          "id": "B",
+          "text": "Peter Parker"
+        },
+        {
+          "id": "C",
+          "text": "Peter Quill"
+        },
+        {
+          "id": "D",
+          "text": "Adam Warlock"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Peter Quill takes the name Star-Lord.",
+      "sourceTitle": "Guardians of the Galaxy",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-05",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What name does Erik Stevens use as a mercenary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Klaw"
+        },
+        {
+          "id": "B",
+          "text": "Killmonger"
+        },
+        {
+          "id": "C",
+          "text": "Ghost"
+        },
+        {
+          "id": "D",
+          "text": "Crossbones"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Erik Stevens is also known as N'Jadaka and Killmonger.",
+      "sourceTitle": "Black Panther",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-06",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who is the actor hired to impersonate the Mandarin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anton Vanko"
+        },
+        {
+          "id": "B",
+          "text": "Trevor Slattery"
+        },
+        {
+          "id": "C",
+          "text": "Aldrich Killian"
+        },
+        {
+          "id": "D",
+          "text": "Justin Hammer"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Trevor plays a fabricated terrorist persona.",
+      "sourceTitle": "Iron Man 3",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-07",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who becomes the antagonist Yellowjacket?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Darren Cross"
+        },
+        {
+          "id": "B",
+          "text": "Bill Foster"
+        },
+        {
+          "id": "C",
+          "text": "Sonny Burch"
+        },
+        {
+          "id": "D",
+          "text": "Hank Pym"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Cross develops his own shrinking technology and suit.",
+      "sourceTitle": "Ant-Man",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-08",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "What kind of being is Peter Quill's father Ego described as?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kree"
+        },
+        {
+          "id": "B",
+          "text": "Eternal"
+        },
+        {
+          "id": "C",
+          "text": "Celestial"
+        },
+        {
+          "id": "D",
+          "text": "Deviant"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Ego describes himself as a Celestial.",
+      "sourceTitle": "Guardians of the Galaxy Vol. 2",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-09",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who rules Sakaar when Thor arrives?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collector"
+        },
+        {
+          "id": "B",
+          "text": "Malekith"
+        },
+        {
+          "id": "C",
+          "text": "Grandmaster"
+        },
+        {
+          "id": "D",
+          "text": "Ronan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The Grandmaster runs Sakaar's gladiatorial contests.",
+      "sourceTitle": "Thor: Ragnarok",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "heroes-and-villains-10",
+      "type": "single_select",
+      "pack": "heroes-and-villains",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "What is the name of Carol Danvers' Kree mentor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yon-Rogg"
+        },
+        {
+          "id": "B",
+          "text": "Korath"
+        },
+        {
+          "id": "C",
+          "text": "Talos"
+        },
+        {
+          "id": "D",
+          "text": "Mar-Vell"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Yon-Rogg leads the Starforce team and trains Carol.",
+      "sourceTitle": "Captain Marvel",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-01",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What is the name of Thor's original enchanted hammer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mjolnir"
+        },
+        {
+          "id": "B",
+          "text": "Hofund"
+        },
+        {
+          "id": "C",
+          "text": "Stormbreaker"
+        },
+        {
+          "id": "D",
+          "text": "Gungnir"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Mjolnir is Thor's signature hammer in his early films.",
+      "sourceTitle": "Thor",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-02",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What metal is central to Wakanda's technology?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adamantium"
+        },
+        {
+          "id": "B",
+          "text": "Vibranium"
+        },
+        {
+          "id": "C",
+          "text": "Uru"
+        },
+        {
+          "id": "D",
+          "text": "Carbonadium"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Wakanda's technology is built around vibranium.",
+      "sourceTitle": "Black Panther",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-03",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which Infinity Stone is inside the Tesseract?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reality Stone"
+        },
+        {
+          "id": "B",
+          "text": "Mind Stone"
+        },
+        {
+          "id": "C",
+          "text": "Space Stone"
+        },
+        {
+          "id": "D",
+          "text": "Power Stone"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The Tesseract is the container for the Space Stone.",
+      "sourceTitle": "The Avengers",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-04",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "The Aether is a form of which Infinity Stone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Soul Stone"
+        },
+        {
+          "id": "B",
+          "text": "Space Stone"
+        },
+        {
+          "id": "C",
+          "text": "Time Stone"
+        },
+        {
+          "id": "D",
+          "text": "Reality Stone"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The Aether is the Reality Stone in a fluid form.",
+      "sourceTitle": "Thor: The Dark World",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-05",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which stone is housed in the Eye of Agamotto in the 2016 film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Soul Stone"
+        },
+        {
+          "id": "B",
+          "text": "Power Stone"
+        },
+        {
+          "id": "C",
+          "text": "Mind Stone"
+        },
+        {
+          "id": "D",
+          "text": "Time Stone"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Strange uses the Time Stone to manipulate time.",
+      "sourceTitle": "Doctor Strange",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-06",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which Infinity Stone is hidden inside the Orb?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mind Stone"
+        },
+        {
+          "id": "B",
+          "text": "Power Stone"
+        },
+        {
+          "id": "C",
+          "text": "Space Stone"
+        },
+        {
+          "id": "D",
+          "text": "Reality Stone"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The Orb contains the Power Stone sought by Ronan.",
+      "sourceTitle": "Guardians of the Galaxy",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-07",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which stone is placed in Vision's forehead?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Time Stone"
+        },
+        {
+          "id": "B",
+          "text": "Soul Stone"
+        },
+        {
+          "id": "C",
+          "text": "Mind Stone"
+        },
+        {
+          "id": "D",
+          "text": "Space Stone"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The Mind Stone powers Vision's creation.",
+      "sourceTitle": "Avengers: Age of Ultron",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-08",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "What forge does Thor visit to create Stormbreaker?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vanaheim"
+        },
+        {
+          "id": "B",
+          "text": "Knowhere"
+        },
+        {
+          "id": "C",
+          "text": "Jotunheim"
+        },
+        {
+          "id": "D",
+          "text": "Nidavellir"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Eitri helps Thor forge Stormbreaker at Nidavellir.",
+      "sourceTitle": "Avengers: Infinity War",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-09",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Knowhere is located inside the remains of what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A Kree warship"
+        },
+        {
+          "id": "B",
+          "text": "A Celestial's head"
+        },
+        {
+          "id": "C",
+          "text": "A dead planet"
+        },
+        {
+          "id": "D",
+          "text": "A Watcher's helmet"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The settlement occupies the severed head of an ancient Celestial.",
+      "sourceTitle": "Guardians of the Galaxy",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "artifacts-and-locations-10",
+      "type": "single_select",
+      "pack": "artifacts-and-locations",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "Where does Strange first train under the Ancient One?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kamar-Taj"
+        },
+        {
+          "id": "B",
+          "text": "Ta Lo"
+        },
+        {
+          "id": "C",
+          "text": "Wundagore"
+        },
+        {
+          "id": "D",
+          "text": "New York Sanctum"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kamar-Taj is the sorcerers' training center.",
+      "sourceTitle": "Doctor Strange",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-01",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "Who is the main villain known as the Vulture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mac Gargan"
+        },
+        {
+          "id": "B",
+          "text": "Quentin Beck"
+        },
+        {
+          "id": "C",
+          "text": "Norman Osborn"
+        },
+        {
+          "id": "D",
+          "text": "Adrian Toomes"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Toomes uses salvaged alien technology to build his equipment.",
+      "sourceTitle": "Spider-Man: Homecoming",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-02",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What name does Quentin Beck use as a supposed superhero?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chameleon"
+        },
+        {
+          "id": "B",
+          "text": "Mysterio"
+        },
+        {
+          "id": "C",
+          "text": "Shocker"
+        },
+        {
+          "id": "D",
+          "text": "Prowler"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Beck stages illusions under the identity Mysterio.",
+      "sourceTitle": "Spider-Man: Far From Home",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-03",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who casts the spell intended to make people forget Peter is Spider-Man?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Doctor Strange"
+        },
+        {
+          "id": "B",
+          "text": "America Chavez"
+        },
+        {
+          "id": "C",
+          "text": "Wong"
+        },
+        {
+          "id": "D",
+          "text": "Ned Leeds"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Peter asks Strange to change what people remember about him.",
+      "sourceTitle": "Spider-Man: No Way Home",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-04",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which villain is played by Alfred Molina?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Doctor Octopus"
+        },
+        {
+          "id": "B",
+          "text": "Sandman"
+        },
+        {
+          "id": "C",
+          "text": "Electro"
+        },
+        {
+          "id": "D",
+          "text": "Green Goblin"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Molina reprises Otto Octavius from Spider-Man 2.",
+      "sourceTitle": "Spider-Man: No Way Home",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-05",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What nickname does the tree-like Guardian use?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Groot"
+        },
+        {
+          "id": "B",
+          "text": "Rocket"
+        },
+        {
+          "id": "C",
+          "text": "Cosmo"
+        },
+        {
+          "id": "D",
+          "text": "Kraglin"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Groot is the team's tree-like alien.",
+      "sourceTitle": "Guardians of the Galaxy",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-06",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which Ravager remains loyal to Yondu and later inherits his arrow?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Taserface"
+        },
+        {
+          "id": "B",
+          "text": "Rhomann Dey"
+        },
+        {
+          "id": "C",
+          "text": "Stakar"
+        },
+        {
+          "id": "D",
+          "text": "Kraglin"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kraglin remains loyal to Yondu and later inherits his arrow.",
+      "sourceTitle": "Guardians of the Galaxy Vol. 2",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-07",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who experimented on Rocket when he was young?",
+      "options": [
+        {
+          "id": "A",
+          "text": "High Evolutionary"
+        },
+        {
+          "id": "B",
+          "text": "Collector"
+        },
+        {
+          "id": "C",
+          "text": "Grandmaster"
+        },
+        {
+          "id": "D",
+          "text": "Supreme Intelligence"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rocket's backstory involves experiments by the High Evolutionary.",
+      "sourceTitle": "Guardians of the Galaxy Vol. 3",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-08",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which Eternal can communicate with and control minds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kingo"
+        },
+        {
+          "id": "B",
+          "text": "Phastos"
+        },
+        {
+          "id": "C",
+          "text": "Druig"
+        },
+        {
+          "id": "D",
+          "text": "Makkari"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Druig uses his mental abilities to influence people.",
+      "sourceTitle": "Eternals",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-09",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "Which Kree antagonist seeks to restore Hala?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dar-Benn"
+        },
+        {
+          "id": "B",
+          "text": "Minn-Erva"
+        },
+        {
+          "id": "C",
+          "text": "Ronan"
+        },
+        {
+          "id": "D",
+          "text": "Yon-Rogg"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Dar-Benn uses a Quantum Band in her effort to restore Hala.",
+      "sourceTitle": "The Marvels",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cosmic-and-spider-man-10",
+      "type": "single_select",
+      "pack": "cosmic-and-spider-man",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What is the name of Shang-Chi's father?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xu Xialing"
+        },
+        {
+          "id": "B",
+          "text": "Ying Nan"
+        },
+        {
+          "id": "C",
+          "text": "Xu Wenwu"
+        },
+        {
+          "id": "D",
+          "text": "Guang Bo"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Wenwu leads the Ten Rings organization.",
+      "sourceTitle": "Shang-Chi and the Legend of the Ten Rings",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-01",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What does TVA stand for?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Timeline Vigilance Authority"
+        },
+        {
+          "id": "B",
+          "text": "Time Verification Alliance"
+        },
+        {
+          "id": "C",
+          "text": "Time Variance Authority"
+        },
+        {
+          "id": "D",
+          "text": "Temporal Variant Agency"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The TVA monitors and manages timelines.",
+      "sourceTitle": "Loki",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-02",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who is the TVA analyst that befriends Loki?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Casey"
+        },
+        {
+          "id": "B",
+          "text": "Brad Wolfe"
+        },
+        {
+          "id": "C",
+          "text": "Ouroboros"
+        },
+        {
+          "id": "D",
+          "text": "Mobius"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Mobius recruits Loki to investigate a variant.",
+      "sourceTitle": "Loki",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-03",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What name does the female Loki variant use?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verity"
+        },
+        {
+          "id": "B",
+          "text": "Ravonna"
+        },
+        {
+          "id": "C",
+          "text": "Sif"
+        },
+        {
+          "id": "D",
+          "text": "Sylvie"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Sylvie is the variant pursued by the TVA.",
+      "sourceTitle": "Loki",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-04",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who lives at the Citadel at the End of Time in Season 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Victor Timely"
+        },
+        {
+          "id": "B",
+          "text": "Mobius"
+        },
+        {
+          "id": "C",
+          "text": "He Who Remains"
+        },
+        {
+          "id": "D",
+          "text": "Alioth"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "He Who Remains explains the origin of the TVA.",
+      "sourceTitle": "Loki",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-05",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What creature guards the Void in Season 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Surtur"
+        },
+        {
+          "id": "B",
+          "text": "Alioth"
+        },
+        {
+          "id": "C",
+          "text": "Shuma-Gorath"
+        },
+        {
+          "id": "D",
+          "text": "Dormammu"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Alioth consumes matter in the Void.",
+      "sourceTitle": "Loki",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-06",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "What is the nickname of TVA technician Ouroboros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "O.B."
+        },
+        {
+          "id": "B",
+          "text": "B-15"
+        },
+        {
+          "id": "C",
+          "text": "D-90"
+        },
+        {
+          "id": "D",
+          "text": "X-5"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ouroboros is commonly called O.B.",
+      "sourceTitle": "Loki",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-07",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who can open star-shaped portals between universes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clea"
+        },
+        {
+          "id": "B",
+          "text": "Christine Palmer"
+        },
+        {
+          "id": "C",
+          "text": "America Chavez"
+        },
+        {
+          "id": "D",
+          "text": "Wanda Maximoff"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "America has an innate ability to travel between universes.",
+      "sourceTitle": "Doctor Strange in the Multiverse of Madness",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-08",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What number identifies the universe containing the film's Illuminati headquarters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Earth-10005"
+        },
+        {
+          "id": "B",
+          "text": "Earth-616"
+        },
+        {
+          "id": "C",
+          "text": "Earth-838"
+        },
+        {
+          "id": "D",
+          "text": "Earth-828"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Strange and America encounter the Illuminati on Earth-838.",
+      "sourceTitle": "Doctor Strange in the Multiverse of Madness",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-09",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "What term describes a collision of universes that can destroy one or both?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nexus event"
+        },
+        {
+          "id": "B",
+          "text": "Pruning"
+        },
+        {
+          "id": "C",
+          "text": "Emergence"
+        },
+        {
+          "id": "D",
+          "text": "Incursion"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Reed Richards explains the danger of incursions.",
+      "sourceTitle": "Doctor Strange in the Multiverse of Madness",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "multiverse-10",
+      "type": "single_select",
+      "pack": "multiverse",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What TVA official recruits Wade Wilson near the beginning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "He Who Remains"
+        },
+        {
+          "id": "B",
+          "text": "Mr. Paradox"
+        },
+        {
+          "id": "C",
+          "text": "Mobius"
+        },
+        {
+          "id": "D",
+          "text": "Victor Timely"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Paradox informs Wade about the fate of his timeline.",
+      "sourceTitle": "Deadpool & Wolverine",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "multiverse",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-01",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "easy",
+      "question": "Who plays Charles Xavier in the original X-Men film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ian McKellen"
+        },
+        {
+          "id": "B",
+          "text": "James McAvoy"
+        },
+        {
+          "id": "C",
+          "text": "Michael Fassbender"
+        },
+        {
+          "id": "D",
+          "text": "Patrick Stewart"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Stewart plays the older Professor X in the original film.",
+      "sourceTitle": "X-Men (2000)",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-02",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "easy",
+      "question": "What name is used by the mutant Erik Lehnsherr?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nightcrawler"
+        },
+        {
+          "id": "B",
+          "text": "Cyclops"
+        },
+        {
+          "id": "C",
+          "text": "Magneto"
+        },
+        {
+          "id": "D",
+          "text": "Colossus"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Erik uses the identity Magneto.",
+      "sourceTitle": "X-Men (2000)",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-03",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "medium",
+      "question": "Which young mutant absorbs powers through skin contact?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kitty Pryde"
+        },
+        {
+          "id": "B",
+          "text": "Jean Grey"
+        },
+        {
+          "id": "C",
+          "text": "Rogue"
+        },
+        {
+          "id": "D",
+          "text": "Storm"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rogue's touch can absorb memories and abilities.",
+      "sourceTitle": "X-Men (2000)",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-04",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "medium",
+      "question": "Which teleporting mutant is introduced in X2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pixie"
+        },
+        {
+          "id": "B",
+          "text": "Nightcrawler"
+        },
+        {
+          "id": "C",
+          "text": "Azazel"
+        },
+        {
+          "id": "D",
+          "text": "Blink"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Alan Cumming plays Nightcrawler in X2.",
+      "sourceTitle": "X2",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-05",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "medium",
+      "question": "Who is the military antagonist with a history involving Wolverine?",
+      "options": [
+        {
+          "id": "A",
+          "text": "William Stryker"
+        },
+        {
+          "id": "B",
+          "text": "Sebastian Shaw"
+        },
+        {
+          "id": "C",
+          "text": "Bolivar Trask"
+        },
+        {
+          "id": "D",
+          "text": "Donald Pierce"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Stryker is tied to Wolverine's past and the Weapon X program.",
+      "sourceTitle": "X2",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-06",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "medium",
+      "question": "Which mutant becomes the Phoenix in the film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Storm"
+        },
+        {
+          "id": "B",
+          "text": "Rogue"
+        },
+        {
+          "id": "C",
+          "text": "Mystique"
+        },
+        {
+          "id": "D",
+          "text": "Jean Grey"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jean returns with her powerful Phoenix persona.",
+      "sourceTitle": "X-Men: The Last Stand",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-07",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "medium",
+      "question": "Which actor plays the younger Magneto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kevin Bacon"
+        },
+        {
+          "id": "B",
+          "text": "Michael Fassbender"
+        },
+        {
+          "id": "C",
+          "text": "Nicholas Hoult"
+        },
+        {
+          "id": "D",
+          "text": "James McAvoy"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Fassbender plays Erik in the prequel films.",
+      "sourceTitle": "X-Men: First Class",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-08",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "hard",
+      "question": "Whose consciousness is sent back to 1973?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bishop"
+        },
+        {
+          "id": "B",
+          "text": "Professor X"
+        },
+        {
+          "id": "C",
+          "text": "Magneto"
+        },
+        {
+          "id": "D",
+          "text": "Wolverine"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kitty Pryde sends Logan's consciousness into his younger body.",
+      "sourceTitle": "X-Men: Days of Future Past",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-09",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "medium",
+      "question": "Who develops the Sentinel program targeted by the heroes' plan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "William Stryker"
+        },
+        {
+          "id": "B",
+          "text": "Nathaniel Essex"
+        },
+        {
+          "id": "C",
+          "text": "Sebastian Shaw"
+        },
+        {
+          "id": "D",
+          "text": "Bolivar Trask"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Trask is the scientist behind the Sentinel project.",
+      "sourceTitle": "X-Men: Days of Future Past",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "x-men-legacy-10",
+      "type": "single_select",
+      "pack": "x-men-legacy",
+      "continuity": "Fox legacy films",
+      "difficulty": "medium",
+      "question": "What is the name of the young mutant Logan protects?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kitty"
+        },
+        {
+          "id": "B",
+          "text": "Rogue"
+        },
+        {
+          "id": "C",
+          "text": "Jubilee"
+        },
+        {
+          "id": "D",
+          "text": "Laura"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Laura is also known as X-23.",
+      "sourceTitle": "Logan",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "x-men",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-01",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What is Mister Fantastic's civilian name?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Johnny Storm"
+        },
+        {
+          "id": "B",
+          "text": "Reed Richards"
+        },
+        {
+          "id": "C",
+          "text": "Ben Grimm"
+        },
+        {
+          "id": "D",
+          "text": "Victor von Doom"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Reed is the scientist and stretchy member of the team.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-02",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "Which member is also called the Invisible Woman?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frankie Raye"
+        },
+        {
+          "id": "B",
+          "text": "Sue Storm"
+        },
+        {
+          "id": "C",
+          "text": "Alicia Masters"
+        },
+        {
+          "id": "D",
+          "text": "Shalla-Bal"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sue can turn invisible and generate force fields.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-03",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "Which member is the Human Torch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ben Grimm"
+        },
+        {
+          "id": "B",
+          "text": "Reed Richards"
+        },
+        {
+          "id": "C",
+          "text": "Franklin Richards"
+        },
+        {
+          "id": "D",
+          "text": "Johnny Storm"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Johnny has flame-based powers.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-04",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "Which member is known as the Thing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Franklin Richards"
+        },
+        {
+          "id": "B",
+          "text": "Johnny Storm"
+        },
+        {
+          "id": "C",
+          "text": "Ben Grimm"
+        },
+        {
+          "id": "D",
+          "text": "Reed Richards"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Ben has a rocky exterior and great strength.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-05",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who plays Reed Richards in the 2025 film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "John Krasinski"
+        },
+        {
+          "id": "B",
+          "text": "Pedro Pascal"
+        },
+        {
+          "id": "C",
+          "text": "Ioan Gruffudd"
+        },
+        {
+          "id": "D",
+          "text": "Miles Teller"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pascal portrays this incarnation of Mister Fantastic.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-06",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which numbered universe is the team's home in First Steps?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Earth-616"
+        },
+        {
+          "id": "B",
+          "text": "Earth-10005"
+        },
+        {
+          "id": "C",
+          "text": "Earth-838"
+        },
+        {
+          "id": "D",
+          "text": "Earth-828"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The film takes place in an alternate universe designated Earth-828.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-07",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which cosmic being threatens their Earth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Galactus"
+        },
+        {
+          "id": "B",
+          "text": "Thanos"
+        },
+        {
+          "id": "C",
+          "text": "Arishem"
+        },
+        {
+          "id": "D",
+          "text": "Dormammu"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Galactus is a planet-consuming cosmic entity.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-08",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What is the civilian name of the Silver Surfer in this film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Norrin Radd"
+        },
+        {
+          "id": "B",
+          "text": "Shalla-Bal"
+        },
+        {
+          "id": "C",
+          "text": "Alicia Masters"
+        },
+        {
+          "id": "D",
+          "text": "Frankie Raye"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Julia Garner plays Shalla-Bal, the herald of Galactus.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-09",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What is the name of Reed and Sue's child?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nathaniel"
+        },
+        {
+          "id": "B",
+          "text": "Richard"
+        },
+        {
+          "id": "C",
+          "text": "Valeria"
+        },
+        {
+          "id": "D",
+          "text": "Franklin"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Their son Franklin is central to the film's story.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "fantastic-four-10",
+      "type": "single_select",
+      "pack": "fantastic-four",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which decade inspires the alternate world's retro-futuristic aesthetic?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1960s"
+        },
+        {
+          "id": "B",
+          "text": "1990s"
+        },
+        {
+          "id": "C",
+          "text": "1980s"
+        },
+        {
+          "id": "D",
+          "text": "1940s"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The production draws on 1960s futuristic design.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "fantastic-four",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-01",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What is the name of Natasha's adoptive sister?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ava Starr"
+        },
+        {
+          "id": "B",
+          "text": "Yelena Belova"
+        },
+        {
+          "id": "C",
+          "text": "Antonia Dreykov"
+        },
+        {
+          "id": "D",
+          "text": "Melina Vostokoff"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Yelena was raised alongside Natasha in an undercover family.",
+      "sourceTitle": "Black Widow",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-02",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What alias is used by Alexei Shostakov?",
+      "options": [
+        {
+          "id": "A",
+          "text": "U.S. Agent"
+        },
+        {
+          "id": "B",
+          "text": "Winter Soldier"
+        },
+        {
+          "id": "C",
+          "text": "Taskmaster"
+        },
+        {
+          "id": "D",
+          "text": "Red Guardian"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Alexei was the Soviet super-soldier Red Guardian.",
+      "sourceTitle": "Black Widow",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-03",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who is appointed Captain America by the US government early in the series?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bucky Barnes"
+        },
+        {
+          "id": "B",
+          "text": "Sam Wilson"
+        },
+        {
+          "id": "C",
+          "text": "John Walker"
+        },
+        {
+          "id": "D",
+          "text": "Isaiah Bradley"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Walker initially receives the government-backed Captain America role.",
+      "sourceTitle": "The Falcon and the Winter Soldier",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-04",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What is Ghost's real name?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ava Starr"
+        },
+        {
+          "id": "B",
+          "text": "Hope van Dyne"
+        },
+        {
+          "id": "C",
+          "text": "Janet van Dyne"
+        },
+        {
+          "id": "D",
+          "text": "Cassie Lang"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ava's quantum instability is central to the film.",
+      "sourceTitle": "Ant-Man and the Wasp",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-05",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What superhero name is associated with Bob Reynolds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blue Marvel"
+        },
+        {
+          "id": "B",
+          "text": "Wonder Man"
+        },
+        {
+          "id": "C",
+          "text": "Hyperion"
+        },
+        {
+          "id": "D",
+          "text": "Sentry"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Bob is connected to the powerful Sentry identity.",
+      "sourceTitle": "Thunderbolts*",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-06",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What team name is announced near the end of the movie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "West Coast Avengers"
+        },
+        {
+          "id": "B",
+          "text": "Young Avengers"
+        },
+        {
+          "id": "C",
+          "text": "Defenders"
+        },
+        {
+          "id": "D",
+          "text": "New Avengers"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Valentina publicly rebrands the group as the New Avengers.",
+      "sourceTitle": "Thunderbolts*",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-07",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who takes on the Black Panther mantle after T'Challa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Okoye"
+        },
+        {
+          "id": "B",
+          "text": "Shuri"
+        },
+        {
+          "id": "C",
+          "text": "Ramonda"
+        },
+        {
+          "id": "D",
+          "text": "Nakia"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Shuri recreates the heart-shaped herb and becomes Black Panther.",
+      "sourceTitle": "Black Panther: Wakanda Forever",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-08",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What underwater kingdom does Namor lead in the MCU?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Attilan"
+        },
+        {
+          "id": "B",
+          "text": "Talokan"
+        },
+        {
+          "id": "C",
+          "text": "Lemuria"
+        },
+        {
+          "id": "D",
+          "text": "Atlantis"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The film calls Namor's civilization Talokan.",
+      "sourceTitle": "Black Panther: Wakanda Forever",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-09",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which tribe is led by M'Baku?",
+      "options": [
+        {
+          "id": "A",
+          "text": "River"
+        },
+        {
+          "id": "B",
+          "text": "Jabari"
+        },
+        {
+          "id": "C",
+          "text": "Merchant"
+        },
+        {
+          "id": "D",
+          "text": "Border"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "M'Baku leads the mountain-dwelling Jabari.",
+      "sourceTitle": "Black Panther",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "new-avengers-and-wakanda-10",
+      "type": "single_select",
+      "pack": "new-avengers-and-wakanda",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "What is the civilian identity of the Red Hulk in the film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thaddeus Ross"
+        },
+        {
+          "id": "B",
+          "text": "Samuel Sterns"
+        },
+        {
+          "id": "C",
+          "text": "Emil Blonsky"
+        },
+        {
+          "id": "D",
+          "text": "Bruce Banner"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ross transforms into Red Hulk.",
+      "sourceTitle": "Captain America: Brave New World",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": "new-avengers-wakanda",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-01",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "easy",
+      "question": "What is Doctor Doom's full name in the comics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Otto Octavius"
+        },
+        {
+          "id": "B",
+          "text": "Victor Creed"
+        },
+        {
+          "id": "C",
+          "text": "Nathaniel Richards"
+        },
+        {
+          "id": "D",
+          "text": "Victor von Doom"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Victor von Doom is the ruler and scientist known as Doctor Doom.",
+      "sourceTitle": "Doctor Doom comics",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-02",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "easy",
+      "question": "Which fictional country does Doctor Doom traditionally rule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sokovia"
+        },
+        {
+          "id": "B",
+          "text": "Latveria"
+        },
+        {
+          "id": "C",
+          "text": "Wakanda"
+        },
+        {
+          "id": "D",
+          "text": "Genosha"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Latveria is Doom's homeland and kingdom.",
+      "sourceTitle": "Doctor Doom comics",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-03",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "medium",
+      "question": "Which scientist is Doom's longstanding rival?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reed Richards"
+        },
+        {
+          "id": "B",
+          "text": "Tony Stark"
+        },
+        {
+          "id": "C",
+          "text": "Bruce Banner"
+        },
+        {
+          "id": "D",
+          "text": "Hank Pym"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Reed and Doom have a longstanding intellectual and personal rivalry.",
+      "sourceTitle": "Fantastic Four comics",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-04",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "medium",
+      "question": "In which comic issue did Doctor Doom debut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Amazing Spider-Man #1"
+        },
+        {
+          "id": "B",
+          "text": "Fantastic Four #5"
+        },
+        {
+          "id": "C",
+          "text": "Avengers #1"
+        },
+        {
+          "id": "D",
+          "text": "Fantastic Four #1"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Doom first appeared in Fantastic Four #5 in 1962.",
+      "sourceTitle": "Fantastic Four #5 (1962)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-05",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "medium",
+      "question": "Which pair best describes Doom's classic expertise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Telepathy and shapeshifting"
+        },
+        {
+          "id": "B",
+          "text": "Weather control and teleportation"
+        },
+        {
+          "id": "C",
+          "text": "Science and sorcery"
+        },
+        {
+          "id": "D",
+          "text": "Archery and espionage"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Doom combines advanced technology with mystical study.",
+      "sourceTitle": "Doctor Doom comics",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-06",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "medium",
+      "question": "What patchwork world is central to the 2015 Secret Wars story?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Battleworld"
+        },
+        {
+          "id": "B",
+          "text": "Weirdworld"
+        },
+        {
+          "id": "C",
+          "text": "Mojoworld"
+        },
+        {
+          "id": "D",
+          "text": "Counter-Earth"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Battleworld contains domains made from remnants of different realities.",
+      "sourceTitle": "Secret Wars (2015)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-07",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "hard",
+      "question": "Who rules Battleworld as God Emperor in the 2015 comics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Beyonder"
+        },
+        {
+          "id": "B",
+          "text": "Kang"
+        },
+        {
+          "id": "C",
+          "text": "Doctor Doom"
+        },
+        {
+          "id": "D",
+          "text": "Galactus"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Doom rules the world assembled after the multiverse's destruction.",
+      "sourceTitle": "Secret Wars (2015)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-08",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "hard",
+      "question": "Who wrote the 2015 Secret Wars event?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jim Shooter"
+        },
+        {
+          "id": "B",
+          "text": "Mark Millar"
+        },
+        {
+          "id": "C",
+          "text": "Brian Michael Bendis"
+        },
+        {
+          "id": "D",
+          "text": "Jonathan Hickman"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Hickman wrote the 2015 event with art by Esad Ribic.",
+      "sourceTitle": "Secret Wars (2015)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-09",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "hard",
+      "question": "Which cosmic entity brings the heroes and villains to Battleworld in the 1984 event?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eternity"
+        },
+        {
+          "id": "B",
+          "text": "The Collector"
+        },
+        {
+          "id": "C",
+          "text": "The Beyonder"
+        },
+        {
+          "id": "D",
+          "text": "The Living Tribunal"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The Beyonder transports the characters to Battleworld.",
+      "sourceTitle": "Marvel Super Heroes Secret Wars (1984)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doctor-doom-comics-10",
+      "type": "single_select",
+      "pack": "doctor-doom-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "hard",
+      "question": "Which artist drew the main 2015 Secret Wars miniseries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Esad Ribic"
+        },
+        {
+          "id": "B",
+          "text": "Steve Ditko"
+        },
+        {
+          "id": "C",
+          "text": "Mike Zeck"
+        },
+        {
+          "id": "D",
+          "text": "John Romita Jr."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ribic illustrated the main series written by Jonathan Hickman.",
+      "sourceTitle": "Secret Wars (2015)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://share.marvel.com/comics/discover/508/secret-wars",
+        "https://www.theverge.com/2024/8/1/24207907/doctor-doom-infamous-iron-man-mcu-rdj",
+        "https://ew.com/avengers-doomsday-cover-story-exclusive-12274201"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-01",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "easy",
+      "question": "Who plays Victor von Doom in the announced cast?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Josh Brolin"
+        },
+        {
+          "id": "B",
+          "text": "Robert Downey Jr."
+        },
+        {
+          "id": "C",
+          "text": "Pedro Pascal"
+        },
+        {
+          "id": "D",
+          "text": "Chris Evans"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Disney officially identifies Robert Downey Jr. as Victor von Doom.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-02",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "easy",
+      "question": "Which directing duo returns for Doomsday?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anthony and Joe Russo"
+        },
+        {
+          "id": "B",
+          "text": "James and Dave Franco"
+        },
+        {
+          "id": "C",
+          "text": "Matt and Ross Duffer"
+        },
+        {
+          "id": "D",
+          "text": "Phil Lord and Christopher Miller"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Russo brothers direct the film.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-03",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "medium",
+      "question": "Who is officially announced as Steve Rogers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chris Evans"
+        },
+        {
+          "id": "B",
+          "text": "Wyatt Russell"
+        },
+        {
+          "id": "C",
+          "text": "Sebastian Stan"
+        },
+        {
+          "id": "D",
+          "text": "Anthony Mackie"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Disney lists Evans as Steve Rogers.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-04",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "medium",
+      "question": "Who is listed as Sam Wilson in the announced cast?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Danny Ramirez"
+        },
+        {
+          "id": "B",
+          "text": "Don Cheadle"
+        },
+        {
+          "id": "C",
+          "text": "Chiwetel Ejiofor"
+        },
+        {
+          "id": "D",
+          "text": "Anthony Mackie"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Mackie returns as Sam Wilson.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-05",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "medium",
+      "question": "Who returns as Scott Lang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paul Rudd"
+        },
+        {
+          "id": "B",
+          "text": "Paul Bettany"
+        },
+        {
+          "id": "C",
+          "text": "Chris Pratt"
+        },
+        {
+          "id": "D",
+          "text": "Michael Douglas"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rudd reprises Scott Lang.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-06",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "medium",
+      "question": "Which actor is announced as Gambit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Taylor Kitsch"
+        },
+        {
+          "id": "B",
+          "text": "Nicholas Hoult"
+        },
+        {
+          "id": "C",
+          "text": "James Marsden"
+        },
+        {
+          "id": "D",
+          "text": "Channing Tatum"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tatum is listed among the returning Marvel actors.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-07",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "medium",
+      "question": "Which actor returns as Cyclops in the announced cast?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Shawn Ashmore"
+        },
+        {
+          "id": "B",
+          "text": "Lucas Till"
+        },
+        {
+          "id": "C",
+          "text": "James Marsden"
+        },
+        {
+          "id": "D",
+          "text": "Tye Sheridan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Marsden reprises the classic Cyclops role.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-08",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "medium",
+      "question": "Which actor is announced as Beast?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ebon Moss-Bachrach"
+        },
+        {
+          "id": "B",
+          "text": "Kelsey Grammer"
+        },
+        {
+          "id": "C",
+          "text": "Nicholas Hoult"
+        },
+        {
+          "id": "D",
+          "text": "Alan Cumming"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Grammer returns as Hank McCoy, also called Beast.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-09",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "medium",
+      "question": "Which actress is announced as Mystique?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jennifer Lawrence"
+        },
+        {
+          "id": "B",
+          "text": "Famke Janssen"
+        },
+        {
+          "id": "C",
+          "text": "Rebecca Romijn"
+        },
+        {
+          "id": "D",
+          "text": "Halle Berry"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Romijn returns as Mystique.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "doomsday-confirmed-10",
+      "type": "single_select",
+      "pack": "doomsday-confirmed",
+      "continuity": "Official pre-release information",
+      "difficulty": "medium",
+      "question": "Which actor is announced as Joaquin Torres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anthony Mackie"
+        },
+        {
+          "id": "B",
+          "text": "Simu Liu"
+        },
+        {
+          "id": "C",
+          "text": "Lewis Pullman"
+        },
+        {
+          "id": "D",
+          "text": "Danny Ramirez"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ramirez plays Joaquin Torres, the new Falcon.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "https://movies.disney.com/avengers-doomsday"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "official-marketing-only",
+      "doomsdayReadinessTrack": "confirmed-cast",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-01",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "In what year was Iron Man first released theatrically?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2006"
+        },
+        {
+          "id": "B",
+          "text": "2008"
+        },
+        {
+          "id": "C",
+          "text": "2010"
+        },
+        {
+          "id": "D",
+          "text": "2012"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The first Iron Man was released in 2008.",
+      "sourceTitle": "Iron Man",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-02",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "In what year was the first Avengers film released?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2014"
+        },
+        {
+          "id": "B",
+          "text": "2012"
+        },
+        {
+          "id": "C",
+          "text": "2010"
+        },
+        {
+          "id": "D",
+          "text": "2015"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The Avengers arrived in 2012.",
+      "sourceTitle": "The Avengers",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-03",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which Avengers movie was released immediately before Endgame?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Avengers: Infinity War"
+        },
+        {
+          "id": "B",
+          "text": "The Avengers"
+        },
+        {
+          "id": "C",
+          "text": "Avengers: Age of Ultron"
+        },
+        {
+          "id": "D",
+          "text": "Captain America: Civil War"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Infinity War was the preceding Avengers-titled film.",
+      "sourceTitle": "Avengers: Infinity War",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-04",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which town is the setting of Wanda's sitcom reality?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sokovia"
+        },
+        {
+          "id": "B",
+          "text": "New Asgard"
+        },
+        {
+          "id": "C",
+          "text": "Eastview"
+        },
+        {
+          "id": "D",
+          "text": "Westview"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Wanda's Hex surrounds Westview in New Jersey.",
+      "sourceTitle": "WandaVision",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-05",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What is the identity of Wanda's neighbor Agnes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jennifer Kale"
+        },
+        {
+          "id": "B",
+          "text": "Morgan le Fay"
+        },
+        {
+          "id": "C",
+          "text": "Agatha Harkness"
+        },
+        {
+          "id": "D",
+          "text": "Clea"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Agnes is revealed to be the witch Agatha Harkness.",
+      "sourceTitle": "WandaVision",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-06",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which Egyptian god is associated with Marc Spector's Moon Knight identity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ammit"
+        },
+        {
+          "id": "B",
+          "text": "Osiris"
+        },
+        {
+          "id": "C",
+          "text": "Khonshu"
+        },
+        {
+          "id": "D",
+          "text": "Anubis"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Marc serves as the avatar of Khonshu.",
+      "sourceTitle": "Moon Knight",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-07",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What is Ms. Marvel's civilian name?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kate Bishop"
+        },
+        {
+          "id": "B",
+          "text": "Kamala Khan"
+        },
+        {
+          "id": "C",
+          "text": "Monica Rambeau"
+        },
+        {
+          "id": "D",
+          "text": "Carol Danvers"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kamala is the teenage hero from Jersey City.",
+      "sourceTitle": "Ms. Marvel",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-08",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who trains alongside Clint Barton during the series?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jessica Jones"
+        },
+        {
+          "id": "B",
+          "text": "Yelena Belova"
+        },
+        {
+          "id": "C",
+          "text": "Maya Lopez"
+        },
+        {
+          "id": "D",
+          "text": "Kate Bishop"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kate becomes Clint's partner and protégé.",
+      "sourceTitle": "Hawkeye",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-09",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What magical journey do Agatha and her coven attempt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Astral Plane"
+        },
+        {
+          "id": "B",
+          "text": "The Quantum Realm"
+        },
+        {
+          "id": "C",
+          "text": "The Witches' Road"
+        },
+        {
+          "id": "D",
+          "text": "The Dark Dimension"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The coven seeks to traverse the Witches' Road.",
+      "sourceTitle": "Agatha All Along",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "films-and-series-10",
+      "type": "single_select",
+      "pack": "films-and-series",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What is the civilian identity of Daredevil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Matt Murdock"
+        },
+        {
+          "id": "B",
+          "text": "Danny Rand"
+        },
+        {
+          "id": "C",
+          "text": "Frank Castle"
+        },
+        {
+          "id": "D",
+          "text": "Luke Cage"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Matt Murdock is a lawyer and masked vigilante.",
+      "sourceTitle": "Daredevil",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-01",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Legacy Marvel films",
+      "difficulty": "easy",
+      "question": "Who plays Peter Parker in Sam Raimi's first Spider-Man film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tobey Maguire"
+        },
+        {
+          "id": "B",
+          "text": "Tom Holland"
+        },
+        {
+          "id": "C",
+          "text": "Nicholas Hammond"
+        },
+        {
+          "id": "D",
+          "text": "Andrew Garfield"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Maguire leads Raimi's trilogy.",
+      "sourceTitle": "Spider-Man (2002)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-02",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Legacy Marvel films",
+      "difficulty": "medium",
+      "question": "Which actor portrays Peter Parker in the 2012 reboot?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tobey Maguire"
+        },
+        {
+          "id": "B",
+          "text": "Andrew Garfield"
+        },
+        {
+          "id": "C",
+          "text": "Tom Holland"
+        },
+        {
+          "id": "D",
+          "text": "Jake Johnson"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Garfield stars in the two Amazing Spider-Man films.",
+      "sourceTitle": "The Amazing Spider-Man (2012)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-03",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Sony animated",
+      "difficulty": "medium",
+      "question": "Who is the central young Spider-Man in the animated 2018 film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Peter Parker"
+        },
+        {
+          "id": "B",
+          "text": "Miguel O'Hara"
+        },
+        {
+          "id": "C",
+          "text": "Ben Reilly"
+        },
+        {
+          "id": "D",
+          "text": "Miles Morales"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Miles becomes Spider-Man in his own universe.",
+      "sourceTitle": "Spider-Man: Into the Spider-Verse",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-04",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Legacy Marvel films",
+      "difficulty": "medium",
+      "question": "Who plays Blade in the 1998 movie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Michael Jai White"
+        },
+        {
+          "id": "B",
+          "text": "Mahershala Ali"
+        },
+        {
+          "id": "C",
+          "text": "Wesley Snipes"
+        },
+        {
+          "id": "D",
+          "text": "Jamie Foxx"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Snipes stars as the vampire hunter.",
+      "sourceTitle": "Blade (1998)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-05",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Legacy Marvel films",
+      "difficulty": "medium",
+      "question": "Who plays Johnny Storm in the 2005 Fantastic Four movie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ioan Gruffudd"
+        },
+        {
+          "id": "B",
+          "text": "Michael B. Jordan"
+        },
+        {
+          "id": "C",
+          "text": "Joseph Quinn"
+        },
+        {
+          "id": "D",
+          "text": "Chris Evans"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Evans played the Human Torch before playing Captain America.",
+      "sourceTitle": "Fantastic Four (2005)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-06",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Legacy Marvel films",
+      "difficulty": "medium",
+      "question": "Who plays Reed Richards in the 2015 film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ioan Gruffudd"
+        },
+        {
+          "id": "B",
+          "text": "Miles Teller"
+        },
+        {
+          "id": "C",
+          "text": "John Krasinski"
+        },
+        {
+          "id": "D",
+          "text": "Pedro Pascal"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Teller plays Reed in the 2015 reboot.",
+      "sourceTitle": "Fantastic Four (2015)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-07",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Legacy Marvel films",
+      "difficulty": "medium",
+      "question": "What is Deadpool's civilian name?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Slade Wilson"
+        },
+        {
+          "id": "B",
+          "text": "Jack Russell"
+        },
+        {
+          "id": "C",
+          "text": "Wade Wilson"
+        },
+        {
+          "id": "D",
+          "text": "Marc Spector"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Wade Wilson becomes Deadpool.",
+      "sourceTitle": "Deadpool (2016)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-08",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "medium",
+      "question": "Which creative duo introduced the Fantastic Four in 1961?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Roy Thomas and Neal Adams"
+        },
+        {
+          "id": "B",
+          "text": "Chris Claremont and John Byrne"
+        },
+        {
+          "id": "C",
+          "text": "Stan Lee and Jack Kirby"
+        },
+        {
+          "id": "D",
+          "text": "Stan Lee and Steve Ditko"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Lee and Kirby created Marvel's First Family.",
+      "sourceTitle": "Fantastic Four #1 (1961)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-09",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "hard",
+      "question": "Which mutant team debuted in X-Men #1 in 1963?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alpha Flight"
+        },
+        {
+          "id": "B",
+          "text": "X-Men"
+        },
+        {
+          "id": "C",
+          "text": "New Mutants"
+        },
+        {
+          "id": "D",
+          "text": "X-Force"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The original X-Men team debuted in the 1963 first issue.",
+      "sourceTitle": "X-Men #1 (1963)",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "legacy-and-comics-10",
+      "type": "single_select",
+      "pack": "legacy-and-comics",
+      "continuity": "Marvel Comics",
+      "difficulty": "medium",
+      "question": "What is the usual designation for the main Marvel Comics universe?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Earth-199999"
+        },
+        {
+          "id": "B",
+          "text": "Earth-616"
+        },
+        {
+          "id": "C",
+          "text": "Earth-1610"
+        },
+        {
+          "id": "D",
+          "text": "Earth-65"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Earth-616 traditionally denotes Marvel's primary comics continuity.",
+      "sourceTitle": "Marvel Comics",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://guides.justwatch.com/us/x-men-movies-in-order",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-comics",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-01",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "What is the civilian name of Wonder Man in the 2026 series?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eric Williams"
+        },
+        {
+          "id": "B",
+          "text": "Marc Spector"
+        },
+        {
+          "id": "C",
+          "text": "Simon Williams"
+        },
+        {
+          "id": "D",
+          "text": "Robert Reynolds"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The series follows aspiring actor Simon Williams.",
+      "sourceTitle": "Wonder Man",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-02",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which actor portrays Simon Williams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "John Boyega"
+        },
+        {
+          "id": "B",
+          "text": "Yahya Abdul-Mateen II"
+        },
+        {
+          "id": "C",
+          "text": "Anthony Mackie"
+        },
+        {
+          "id": "D",
+          "text": "Aldis Hodge"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Yahya Abdul-Mateen II leads the series.",
+      "sourceTitle": "Wonder Man",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-03",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which returning MCU character befriends Simon while pursuing acting work?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luis"
+        },
+        {
+          "id": "B",
+          "text": "Trevor Slattery"
+        },
+        {
+          "id": "C",
+          "text": "Happy Hogan"
+        },
+        {
+          "id": "D",
+          "text": "Justin Hammer"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Trevor returns to acting and forms a friendship with Simon.",
+      "sourceTitle": "Wonder Man",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-04",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "What is the profession of Simon Williams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lawyer"
+        },
+        {
+          "id": "B",
+          "text": "Journalist"
+        },
+        {
+          "id": "C",
+          "text": "Physicist"
+        },
+        {
+          "id": "D",
+          "text": "Actor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Simon is seeking his breakthrough in Hollywood.",
+      "sourceTitle": "Wonder Man",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-05",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "easy",
+      "question": "Who plays Matt Murdock in the 2026 season?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wilson Bethel"
+        },
+        {
+          "id": "B",
+          "text": "Jon Bernthal"
+        },
+        {
+          "id": "C",
+          "text": "Ben Affleck"
+        },
+        {
+          "id": "D",
+          "text": "Charlie Cox"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Cox reprises his Marvel Television role.",
+      "sourceTitle": "Daredevil: Born Again Season 2",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/daredevil-born-again-cast-guide"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-06",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Who is the mayor of New York in this season?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wilson Fisk"
+        },
+        {
+          "id": "B",
+          "text": "Benjamin Poindexter"
+        },
+        {
+          "id": "C",
+          "text": "Matt Murdock"
+        },
+        {
+          "id": "D",
+          "text": "Frank Castle"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Fisk uses his position to pursue Daredevil.",
+      "sourceTitle": "Daredevil: Born Again Season 2",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/daredevil-born-again-cast-guide"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-07",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which mutant does Sadie Sink portray in the released film?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jubilee"
+        },
+        {
+          "id": "B",
+          "text": "Jean Grey"
+        },
+        {
+          "id": "C",
+          "text": "Rogue"
+        },
+        {
+          "id": "D",
+          "text": "Kitty Pryde"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sony identifies Sink's character as Jean Grey.",
+      "sourceTitle": "Spider-Man: Brand New Day",
+      "referenceUrls": [
+        "https://www.sonypictures.co.uk/index.php/movies/spider-man-brand-new-day/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-08",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "How many solo Spider-Man films featuring Tom Holland had been released including Brand New Day?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Four"
+        },
+        {
+          "id": "B",
+          "text": "Two"
+        },
+        {
+          "id": "C",
+          "text": "Three"
+        },
+        {
+          "id": "D",
+          "text": "Five"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Brand New Day is Holland's fourth solo Spider-Man movie.",
+      "sourceTitle": "Spider-Man: Brand New Day",
+      "referenceUrls": [
+        "https://www.sonypictures.co.uk/index.php/movies/spider-man-brand-new-day/"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-09",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "medium",
+      "question": "Which actor returns as Ultron in VisionQuest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paul Bettany"
+        },
+        {
+          "id": "B",
+          "text": "Jeff Bridges"
+        },
+        {
+          "id": "C",
+          "text": "Guy Pearce"
+        },
+        {
+          "id": "D",
+          "text": "James Spader"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Spader reprises the role of Ultron in the series.",
+      "sourceTitle": "VisionQuest",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-visionquest"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "marvel-2026-10",
+      "type": "single_select",
+      "pack": "marvel-2026",
+      "continuity": "MCU",
+      "difficulty": "hard",
+      "question": "Which Stark AI is portrayed by Emily Hampshire?",
+      "options": [
+        {
+          "id": "A",
+          "text": "F.R.I.D.A.Y."
+        },
+        {
+          "id": "B",
+          "text": "E.D.I.T.H."
+        },
+        {
+          "id": "C",
+          "text": "J.A.R.V.I.S."
+        },
+        {
+          "id": "D",
+          "text": "DUM-E"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Hampshire plays the human avatar of E.D.I.T.H.",
+      "sourceTitle": "VisionQuest",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-visionquest"
+      ],
+      "referenceScope": "direct or general background; review against source title before publication",
+      "spoilerPolicy": "released-story",
+      "doomsdayReadinessTrack": null,
+      "editorialStatus": "draft"
+    }
+  ],
+  "challengeExamples": [
+    {
+      "id": "order-01",
+      "type": "sequence",
+      "prompt": "Arrange the Avengers films by original theatrical release, earliest first.",
+      "items": [
+        "Avengers: Endgame",
+        "The Avengers",
+        "Avengers: Infinity War",
+        "Avengers: Age of Ultron"
+      ],
+      "correctOrder": [
+        "The Avengers",
+        "Avengers: Age of Ultron",
+        "Avengers: Infinity War",
+        "Avengers: Endgame"
+      ],
+      "explanation": "2012, 2015, 2018 and 2019.",
+      "sourceTitle": "Avengers films",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    },
+    {
+      "id": "order-02",
+      "type": "sequence",
+      "prompt": "Sort these X-Men films by original theatrical release, earliest first.",
+      "items": [
+        "Logan",
+        "X2",
+        "X-Men: Days of Future Past",
+        "X-Men"
+      ],
+      "correctOrder": [
+        "X-Men",
+        "X2",
+        "X-Men: Days of Future Past",
+        "Logan"
+      ],
+      "explanation": "2000, 2003, 2014 and 2017.",
+      "sourceTitle": "Fox X-Men films",
+      "referenceUrls": [
+        "https://guides.justwatch.com/us/x-men-movies-in-order"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    },
+    {
+      "id": "order-03",
+      "type": "sequence",
+      "prompt": "Put these MCU releases in original release order, earliest first.",
+      "items": [
+        "Thunderbolts*",
+        "Loki Season 1",
+        "WandaVision",
+        "The Fantastic Four: First Steps"
+      ],
+      "correctOrder": [
+        "WandaVision",
+        "Loki Season 1",
+        "Thunderbolts*",
+        "The Fantastic Four: First Steps"
+      ],
+      "explanation": "January 2021, June 2021, May 2025 and July 2025.",
+      "sourceTitle": "MCU releases",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    },
+    {
+      "id": "match-01",
+      "type": "matching",
+      "prompt": "Match each Fantastic Four hero to their civilian name.",
+      "pairs": [
+        {
+          "left": "Mister Fantastic",
+          "right": "Reed Richards"
+        },
+        {
+          "left": "Invisible Woman",
+          "right": "Sue Storm"
+        },
+        {
+          "left": "Human Torch",
+          "right": "Johnny Storm"
+        },
+        {
+          "left": "The Thing",
+          "right": "Ben Grimm"
+        }
+      ],
+      "explanation": "The four members of Marvel’s First Family.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    },
+    {
+      "id": "match-02",
+      "type": "matching",
+      "prompt": "Match the announced returning X-Men actor to the character.",
+      "pairs": [
+        {
+          "left": "Patrick Stewart",
+          "right": "Professor X"
+        },
+        {
+          "left": "Ian McKellen",
+          "right": "Magneto"
+        },
+        {
+          "left": "Alan Cumming",
+          "right": "Nightcrawler"
+        },
+        {
+          "left": "Kelsey Grammer",
+          "right": "Beast"
+        }
+      ],
+      "explanation": "All four are listed in the official Doomsday cast guide.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "official-marketing-only"
+    },
+    {
+      "id": "match-03",
+      "type": "matching",
+      "prompt": "Match the MCU Infinity Stone to its original story container or form.",
+      "pairs": [
+        {
+          "left": "Space Stone",
+          "right": "Tesseract"
+        },
+        {
+          "left": "Reality Stone",
+          "right": "Aether"
+        },
+        {
+          "left": "Power Stone",
+          "right": "Orb"
+        },
+        {
+          "left": "Time Stone",
+          "right": "Eye of Agamotto"
+        }
+      ],
+      "explanation": "These are the forms or containers seen in the Infinity Saga.",
+      "sourceTitle": "Infinity Saga",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    },
+    {
+      "id": "clue-01",
+      "type": "progressive_clues",
+      "prompt": "Identify the character.",
+      "clues": [
+        "I am a scientist.",
+        "I come from Earth-828 in First Steps.",
+        "My body can stretch."
+      ],
+      "acceptedAnswers": [
+        "Reed Richards",
+        "Mister Fantastic",
+        "Mr Fantastic"
+      ],
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    },
+    {
+      "id": "clue-02",
+      "type": "progressive_clues",
+      "prompt": "Identify the character.",
+      "clues": [
+        "I have appeared in multiple MCU stories.",
+        "I work with the TVA.",
+        "I am an analyst who befriends Loki."
+      ],
+      "acceptedAnswers": [
+        "Mobius",
+        "Mobius M Mobius",
+        "Mobius M. Mobius"
+      ],
+      "sourceTitle": "Loki",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    },
+    {
+      "id": "clue-03",
+      "type": "progressive_clues",
+      "prompt": "Identify the character.",
+      "clues": [
+        "My comics debut was in the 1960s.",
+        "I combine technology and sorcery.",
+        "I rule Latveria."
+      ],
+      "acceptedAnswers": [
+        "Doctor Doom",
+        "Dr Doom",
+        "Victor von Doom"
+      ],
+      "sourceTitle": "Doctor Doom comics",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    },
+    {
+      "id": "select-01",
+      "type": "multi_select",
+      "prompt": "Select all characters who belong to the Fantastic Four in First Steps.",
+      "options": [
+        "Reed Richards",
+        "Sue Storm",
+        "Scott Lang",
+        "Ben Grimm"
+      ],
+      "correctAnswers": [
+        "Reed Richards",
+        "Sue Storm",
+        "Ben Grimm"
+      ],
+      "explanation": "Scott Lang is Ant-Man, not a member of this lineup.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    },
+    {
+      "id": "select-02",
+      "type": "multi_select",
+      "prompt": "Select all characters on Disney’s announced Doomsday X-Men list.",
+      "options": [
+        "Cyclops",
+        "Beast",
+        "Gambit",
+        "Sentry"
+      ],
+      "correctAnswers": [
+        "Cyclops",
+        "Beast",
+        "Gambit"
+      ],
+      "explanation": "Sentry is listed under the New Avengers.",
+      "sourceTitle": "Avengers: Doomsday",
+      "referenceUrls": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "official-marketing-only"
+    },
+    {
+      "id": "tf-01",
+      "type": "true_false",
+      "prompt": "The main setting of The Fantastic Four: First Steps is Earth-616.",
+      "correctAnswer": false,
+      "explanation": "The film is set on Earth-828.",
+      "sourceTitle": "The Fantastic Four: First Steps",
+      "referenceUrls": [
+        "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"
+      ],
+      "editorialStatus": "draft",
+      "spoilerPolicy": "released-story"
+    }
+  ],
+  "predictionPolls": [
+    {
+      "id": "prediction-01",
+      "question": "Will the movie explicitly show Battleworld?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "prediction-02",
+      "question": "Will Doctor Doom and Reed Richards have a one-on-one confrontation?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "prediction-03",
+      "question": "Will the film end with a major unresolved multiverse crisis?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "prediction-04",
+      "question": "Will Loki and Thor share an on-screen scene?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "prediction-05",
+      "question": "Will a post-credit scene explicitly set up Avengers: Secret Wars?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "status": "unresolved"
+    }
+  ],
+  "readiness": {
+    "tracks": [
+      {
+        "id": "avengers",
+        "packId": "infinity-saga",
+        "sampleCount": 4
+      },
+      {
+        "id": "multiverse",
+        "packId": "multiverse",
+        "sampleCount": 4
+      },
+      {
+        "id": "x-men",
+        "packId": "x-men-legacy",
+        "sampleCount": 4
+      },
+      {
+        "id": "fantastic-four",
+        "packId": "fantastic-four",
+        "sampleCount": 4
+      },
+      {
+        "id": "new-avengers-wakanda",
+        "packId": "new-avengers-and-wakanda",
+        "sampleCount": 4
+      },
+      {
+        "id": "confirmed-cast",
+        "packId": "doomsday-confirmed",
+        "sampleCount": 4
+      }
+    ],
+    "totalQuestions": 24,
+    "optionalBonusPack": "doctor-doom-comics",
+    "scoreRule": "1 per correct answer; each track uses four questions; equal weighting. Report as trivia recall, not a prerequisite for enjoying the movie.",
+    "watchRecommendations": {
+      "avengers": [
+        "The Avengers",
+        "Avengers: Infinity War",
+        "Avengers: Endgame"
+      ],
+      "multiverse": [
+        "Loki",
+        "Doctor Strange in the Multiverse of Madness"
+      ],
+      "x-men": [
+        "X-Men (2000)",
+        "X2",
+        "X-Men: Days of Future Past"
+      ],
+      "fantastic-four": [
+        "The Fantastic Four: First Steps"
+      ],
+      "new-avengers-wakanda": [
+        "Thunderbolts*",
+        "Black Panther: Wakanda Forever",
+        "Captain America: Brave New World"
+      ],
+      "confirmed-cast": [
+        "Official Doomsday cast guide"
+      ]
+    }
+  }
+}
