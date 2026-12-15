@@ -37,6 +37,9 @@ export default function HomePage() {
             <p className="sub">What to watch, who&apos;s back, and what all the multiverse jargon means. Search anything:</p>
             <HeroSearch />
             <Countdown />
+            <p className="hero-news">
+              <Link href="/news#news-reviews">The reviews are in: critics are divided →</Link>
+            </p>
             <div className="facts">
               <div className="fact">
                 <Icon name="clapperboard" />

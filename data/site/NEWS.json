@@ -1,13 +1,66 @@
 [
  {
+  "id": "news-reviews",
+  "section": "latest",
+  "source": "Rotten Tomatoes / Metacritic",
+  "tag": "Report",
+  "big": true,
+  "title": "Reviews are in, and critics are divided",
+  "body": [
+   "Spoiler-free. No plot details here.",
+   "The full reviews are out, and the early verdict is split. As of Tuesday evening, December 15, the film sits at 47% on Rotten Tomatoes from 74 critic reviews, a “Rotten” score that is still moving as more reviews land. On Metacritic it is at 42 out of 100 from 35 critic reviews, in “Mixed or Average” territory.",
+   "The pattern is consistent even where the verdicts differ. The most common praise is for Robert Downey Jr.'s Doctor Doom, singled out again and again as the film's strongest element, along with the scale of the team-up. The most common complaints are that it is overstuffed and exposition-heavy, that it buckles under its huge ensemble, and that it does not reach the heights of Infinity War or Endgame.",
+   { "label": "Variety.", "text": "Messy but diverting fan service, with a strong central villain performance." },
+   { "label": "Deadline.", "text": "Mixed to positive. Exhausting but intriguing, with rich craft." },
+   { "label": "IGN.", "text": "6, “Okay.” A compelling antagonist, but hard to track." },
+   { "label": "The Hollywood Reporter.", "text": "Largely negative. Lumbering and battle-heavy, with too little character downtime." },
+   { "label": "The Guardian.", "text": "2 out of 5 stars." },
+   { "label": "IndieWire.", "text": "F+, the harshest of the major outlets." },
+   "Early scores move fast on embargo day, so treat these numbers as a first reading, not a final one. The film opens in US theaters on December 18."
+  ],
+  "links": [
+   {
+    "name": "Rotten Tomatoes",
+    "url": "https://www.rottentomatoes.com/m/avengers_doomsday"
+   },
+   {
+    "name": "Metacritic",
+    "url": "https://www.metacritic.com/movie/avengers-doomsday/"
+   },
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/"
+   },
+   {
+    "name": "Deadline",
+    "url": "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/"
+   },
+   {
+    "name": "IGN",
+    "url": "https://www.ign.com/articles/avengers-doomsday-review"
+   },
+   {
+    "name": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom"
+   },
+   {
+    "name": "IndieWire",
+    "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+   }
+  ]
+ },
+ {
   "id": "news-premiere",
   "section": "latest",
   "source": "Marvel.com",
   "tag": "Official",
-  "big": true,
-  "title": "The premiere streams Monday",
+  "title": "The premiere streamed Monday",
   "body": [
-   "The world premiere is Monday, December 14, at the Intuit Dome in Los Angeles. Marvel is rolling out a green carpet. The livestream starts at 6 p.m. PT / 9 p.m. ET on Disney+, YouTube, and TikTok.",
+   "The world premiere was Monday, December 14, at the Intuit Dome in Los Angeles, with a green carpet and a livestream on Disney+, YouTube, and TikTok.",
    "The movie still opens December 16 in many countries and December 18 in the US. The release card has the country split, including the UK's 6 a.m. shows."
   ],
   "links": [
@@ -225,15 +278,19 @@
  {
   "id": "news-runtime",
   "section": "release",
-  "source": "Report",
-  "tag": "Report",
-  "title": "Runtime: about 2½ hours",
+  "source": "Rotten Tomatoes",
+  "tag": "Confirmed",
+  "title": "Runtime: 2h 30m",
   "body": [
-   "Joe Russo has described the movie as roughly two and a half hours. Brazilian outlet Omelete reports a cut of 2h 29m 36s. Disney has not posted an official runtime, and the exact minute count can still change."
+   "Rotten Tomatoes now lists the runtime as 2 hours 30 minutes. That matches Joe Russo's “about two and a half hours” and Omelete's earlier report of a 2h 29m 36s cut. It is about half an hour shorter than Endgame's 181 minutes."
   ],
   "links": [
    {
-    "name": "Screen Rant",
+    "name": "Rotten Tomatoes",
+    "url": "https://www.rottentomatoes.com/m/avengers_doomsday"
+   },
+   {
+    "name": "Screen Rant (Omelete report)",
     "url": "https://screenrant.com/avengers-doomsday-runtime-confirmed-mcu-report/"
    }
   ]

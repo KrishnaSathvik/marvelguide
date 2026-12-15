@@ -146,6 +146,8 @@ section.alt{background:var(--white)}
   .hsearch kbd{display:none}
 }
 .count{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.hero-news{margin:12px 0 0;font-family:var(--label);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.hero-news a{text-decoration:underline;text-underline-offset:3px}
 .cbox{background:var(--ink);color:#fff;min-width:92px;padding:10px 14px 7px;text-align:center;box-shadow:5px 5px 0 var(--red)}
 .cbox b{font-family:var(--head);font-size:48px;line-height:1;display:block;font-variant-numeric:tabular-nums}
 .cbox b.flip{animation:flip .35s ease}

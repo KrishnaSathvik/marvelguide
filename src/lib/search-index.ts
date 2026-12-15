@@ -159,9 +159,10 @@ function build(): SearchItem[] {
     "zap",
   );
   news("The Variety quote on Strange is out of date", "Benedict Cumberbatch, Secret Wars, Brand New Day re-release", "news-strange", "zap");
-  news("Runtime: about 2½ hours (149 min reported)", "Omelete report, Infinity Vision edition extra scene, how long is Doomsday", "news-runtime", "clock");
+  news("Reviews are in: critics are divided", "Rotten Tomatoes score, Metacritic, Variety, IGN, Guardian, IndieWire, critic reviews, is Doomsday good", "news-reviews", "star");
+  news("Runtime: 2h 30m (150 min)", "Rotten Tomatoes listing, Omelete report, how long is Doomsday", "news-runtime", "clock");
   news("Release: Dec 16 in many countries, Dec 18 in the US", "UK 6am screenings, Japan December 18, some markets December 17, Marvel.com US date", "news-release", "calendar");
-  news("World premiere streams Monday, December 14", "Intuit Dome, green carpet, Disney+ YouTube TikTok, 6pm PT 9pm ET, Los Angeles", "news-premiere", "calendar");
+  news("World premiere streamed Monday, December 14", "Intuit Dome, green carpet, Disney+ YouTube TikTok, 6pm PT 9pm ET, Los Angeles", "news-premiere", "calendar");
   news("Doom and Sue Storm have a history", "Robert Downey Jr., Vanessa Kirby, Pedro Pascal, London press, Fantastic Four", "news-sue", "zap");
   news("Did you do this, Victor?", "official clip, Doom questioned by an old friend, unnamed", "news-victor", "zap");
   news("Thor's speech and Bucky's joke", "written the day before, New Avengers, Sebastian Stan, Chris Hemsworth", "news-tour", "users");

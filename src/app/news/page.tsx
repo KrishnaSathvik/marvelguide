@@ -30,12 +30,13 @@ export default function NewsPage() {
             Latest news
           </span>
           <h1 className="h2 rv">
-            Breaking: <span className="r">the final countdown</span>
+            Breaking: <span className="r">the reviews are in</span>
           </h1>
           <p className="lede rv">
-            The world premiere streams Monday, December 14. This week also brought a new clip, a Doom and Sue
-            tease, and Joe Russo's answer that there is one Victor. The trailer, the Magneto spot, and the Brand
-            New Day stinger are below. What those scenes mean is on the <Link href="/guide/doom">Doom</Link> step
+            Critics are split on Doomsday, and the scores are still moving. The premiere streamed Monday, and the
+            film opens December 18 in the US. Going this weekend? Test yourself with the{" "}
+            <Link href="/quizzes">Marvel quizzes</Link>, and check the <Link href="/guide/watch">watch guide</Link>{" "}
+            for what to catch up on. What the trailer scenes mean is on the <Link href="/guide/doom">Doom</Link> step
             of the guide.
           </p>
 
