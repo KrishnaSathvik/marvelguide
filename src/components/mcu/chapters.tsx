@@ -228,7 +228,7 @@ function Orders() {
         <Link href="/guide/watch" style={{ color: "var(--yellow)" }}>
           watch list
         </Link>{" "}
-        has the five-title sprint and Disney+&apos;s official 15, with progress tracking.
+        has the weekend sprint, which ends with Doomsday, and Disney+&apos;s official 15, with progress tracking.
       </Why>
     </>
   );
@@ -260,7 +260,7 @@ function Road() {
           </span>
           <h4 style={{ marginTop: 12 }}>Avengers: Doomsday</h4>
           <p>
-            <b>December 18, 2026.</b> The Avengers, the Fantastic Four and the X-Men against Doom.
+            <b>In theaters.</b> Opened December 18, 2026 in the US. The Avengers, the Fantastic Four and the X-Men against Doom.
           </p>
           <h4 style={{ marginTop: 18, fontSize: 30 }}>Avengers: Secret Wars</h4>
           <p>
@@ -272,16 +272,16 @@ function Road() {
               <small>Universes</small>
             </div>
             <div>
-              <b>32</b>
-              <small>Cast confirmed</small>
+              <b>45</b>
+              <small>On the roster</small>
             </div>
             <div>
-              <b>~149</b>
-              <small>Minutes*</small>
+              <b>2h 30m</b>
+              <small>Fandango*</small>
             </div>
           </div>
           <p style={{ fontSize: 12.5, marginTop: 8, color: "var(--mute)" }}>
-            *Reported by Omelete in November (2h 29m 36s). Disney hasn&apos;t confirmed it.
+            *Fandango lists 2 hr 30 min. Disney has not posted one official runtime. Other listings still print 165.
           </p>
         </div>
       </div>
@@ -302,7 +302,7 @@ function Road() {
             keeps returning to.
           </p>
           <p>
-            How Doom connects to Stark, if he does at all, is still a secret. <Tag t="theory" />
+            Doomsday shows Tony Stark&apos;s face under Doom&apos;s mask and does not explain it. Feige has said this is Victor von Doom, not a Tony variant. <Tag t="canon" />
           </p>
         </div>
         <Art artKey="feature-tony" alt="Tony Stark" label="Suit plate" icon="shield" color={C.red} />
@@ -396,7 +396,7 @@ export const CHAPTER_META: Record<string, { kick: string; title: string; lede?: 
   "e-road": {
     kick: "Your checklist",
     title: "Road to Doomsday",
-    lede: "Six recent developments the rest of the encyclopedia doesn't cover.",
+    lede: "Six developments that lead into Doomsday, updated for the movie.",
   },
 };
 

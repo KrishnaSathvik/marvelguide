@@ -9,7 +9,7 @@ export function WatchStep({ list }: { list?: string }) {
         kicker="Step 2 · What to watch"
         title="The"
         accent="watch list"
-        lede="Disney+'s official 15 are the Countdown collection. Deep cuts add Endgame: Encore and VisionQuest, which are not part of that 15. Mark titles as watched to track your progress."
+        lede="What to watch before Secret Wars. Doomsday is in theaters, so the weekend list ends with it. The other lists are the titles that lead into that film. Mark titles as watched to track your progress."
       />
       <WatchList list={list} />
     </>

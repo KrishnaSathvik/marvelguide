@@ -5,9 +5,10 @@
    "x2",
    "dw",
    "tb",
-   "ff"
+   "ff",
+   "doom"
   ],
-  "d": "Meet every team once: Endgame for where the Avengers left off, X2 for the legacy mutants, Deadpool & Wolverine for the bridge between universes, Thunderbolts* for the New Avengers, and First Steps for the Fantastic Four and Doom."
+  "d": "Meet every team once, then watch Doomsday: Endgame for where the Avengers left off, X2 for the legacy mutants, Deadpool & Wolverine for the bridge between universes, Thunderbolts* for the New Avengers, First Steps for the Fantastic Four and Doom, and Doomsday itself. Secret Wars continues that film. It is not out until December 17, 2027."
  },
  "official": {
   "ids": [
@@ -27,7 +28,7 @@
    "tb",
    "ff"
   ],
-  "d": "Disney+'s official “Countdown to Avengers: Doomsday” collection, in the order it was reported. Keep the two X-Men films together, Infinity War with Endgame, and both Loki seasons back to back."
+  "d": "Disney+'s official “Countdown to Avengers: Doomsday” collection, in the order it was reported. These are the titles to watch before Secret Wars, along with Doomsday. Keep the two X-Men films together, Infinity War with Endgame, and both Loki seasons back to back."
  },
  "deep": {
   "ids": [
@@ -39,6 +40,6 @@
    "quant",
    "marvels"
   ],
-  "d": "Not on Disney's official 15. Endgame: Encore and VisionQuest are the two direct bridges into the movie. The rest fill in confirmed characters. Brand New Day had its theatrical run this summer."
+  "d": "Not on Disney's official 15. Endgame: Encore and VisionQuest lead into Doomsday, and Doomsday leads into Secret Wars. The rest fill in characters from that film. Brand New Day had its theatrical run this summer."
  }
 }

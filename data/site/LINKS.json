@@ -7,6 +7,13 @@
   "u": "https://www.marvel.com/movies/avengers-doomsday"
  },
  {
+  "i": "crown",
+  "k": "Marvel.com",
+  "b": "Avengers: Secret Wars",
+  "s": "The official sequel page. Marvel still lists December 17, 2027.",
+  "u": "https://www.marvel.com/movies/avengers-secret-wars"
+ },
+ {
   "i": "play",
   "k": "YouTube",
   "b": "Official trailer",
@@ -17,7 +24,7 @@
   "i": "ticket",
   "k": "Fandango",
   "b": "Get tickets",
-  "s": "Showtimes and tickets for opening weekend.",
+  "s": "Showtimes and tickets while Doomsday is in theaters.",
   "u": "https://www.fandango.com/avengersdoomsday"
  },
  {

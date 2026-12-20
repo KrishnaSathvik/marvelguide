@@ -4,7 +4,7 @@ export const SITE = {
   name: "Marvel Guide",
   // Production host is www (marvelguide.app 308-redirects here in Vercel → Domains).
   url: "https://www.marvelguide.app",
-  tagline: "Avengers: Doomsday watch guide & MCU explained",
+  tagline: "The road to Avengers: Secret Wars",
 };
 
 const OG_IMAGE = { url: "/opengraph-image.png", width: 1200, height: 630, alt: `${SITE.name}: ${SITE.tagline}` };

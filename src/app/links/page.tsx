@@ -3,12 +3,11 @@ import { pageMeta } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 import { LINKS } from "@/content";
 import { Reveal } from "@/components/Reveal";
-import { Pager } from "@/components/ui";
 
 export const metadata: Metadata = pageMeta({
   title: "Official links",
   description:
-    "Official Avengers: Doomsday links: Marvel.com, the trailer, tickets, Disney+ and TMDB.",
+    "Official Marvel links: Doomsday and Secret Wars on Marvel.com, the trailer, tickets, Disney+ and TMDB.",
   path: "/links",
 });
 
@@ -26,7 +25,7 @@ export default function LinksPage() {
             Official <span className="r">links</span>
           </h1>
           <p className="lede rv">Everything you need, in one place.</p>
-          <div className="grid g5">
+          <div className="grid g3">
             {LINKS.map((l, i) => (
               <a key={l.u} className="lc rv" id={`link-${i}`} href={l.u} target="_blank" rel="noopener noreferrer">
                 <span className="ib">
@@ -42,7 +41,6 @@ export default function LinksPage() {
             ))}
           </div>
           <p className="disclaimer rv">Unofficial fan project. Not affiliated with Marvel or Disney.</p>
-          <Pager prev={{ href: "/faq", title: "FAQ" }} next={null} />
         </div>
       </section>
     </main>

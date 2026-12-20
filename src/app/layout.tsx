@@ -5,7 +5,7 @@ import { ArtProvider } from "@/components/ArtProvider";
 import { ChatLauncher } from "@/components/chat/ChatLauncher";
 import { HashRedirect } from "@/components/HashRedirect";
 import { Search } from "@/components/Search";
-import { SiteHeader } from "@/components/SiteHeader";
+import { SiteHeader, Subnav } from "@/components/SiteHeader";
 import { getArtMap } from "@/lib/art";
 import { chatAvailability } from "@/lib/chat/config";
 import { SITE } from "@/lib/seo";
@@ -24,11 +24,11 @@ const bangers = Bangers({ weight: "400", subsets: ["latin"], variable: "--font-b
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "What to Watch Before Avengers: Doomsday · Marvel Guide",
+    default: "The Road to Avengers: Secret Wars · Marvel Guide",
     template: "%s · Marvel Guide",
   },
   description:
-    "What to watch before Avengers: Doomsday, plus the MCU timeline, the cast, and how the multiverse fits together.",
+    "The road to Avengers: Secret Wars on December 17, 2027. What is known, what to watch, and the comics behind the movie.",
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
@@ -54,6 +54,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           }
         >
           <SiteHeader />
+        </Suspense>
+        <Suspense fallback={null}>
+          <Subnav />
         </Suspense>
         <ArtProvider map={art}>{children}</ArtProvider>
         <HashRedirect />

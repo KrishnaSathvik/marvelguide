@@ -36,11 +36,11 @@
  },
  {
   "id": "steven",
-  "n": "Steven Grant Rogers",
+  "n": "James Rogers",
   "a": "Wesley Holloway",
-  "s": "Steve and Peggy's son",
+  "s": "Steve and Peggy's son. The trailer addressed him as Steven Grant Rogers. The film names him James.",
   "tm": "avengers",
-  "meet": "the Doomsday trailer",
+  "meet": "Avengers: Doomsday",
   "l": "https://www.marvel.com/movies/avengers-doomsday"
  },
  {
@@ -147,6 +147,17 @@
   "tm": "avengers",
   "meet": "Quantumania",
   "l": "https://www.disneyplus.com/brand/marvel"
+ },
+ {
+  "id": "kamala",
+  "n": "Ms. Marvel",
+  "a": "Iman Vellani",
+  "s": "Kamala Khan",
+  "tm": "avengers",
+  "meet": "Ms. Marvel → The Marvels",
+  "l": "https://www.marvel.com/characters/ms-marvel-kamala-khan",
+  "lp": 1,
+  "inf": 1
  },
  {
   "id": "shangchi",
@@ -349,7 +360,7 @@
   "tm": "x",
   "meet": "Deadpool & Wolverine",
   "l": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1",
-  "rm": 1
+  "inf": 1
  },
  {
   "id": "deadpool",
@@ -359,7 +370,7 @@
   "tm": "x",
   "meet": "Deadpool & Wolverine",
   "l": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1",
-  "rm": 1
+  "inf": 1
  },
  {
   "id": "holland",
@@ -369,7 +380,7 @@
   "tm": "avengers",
   "meet": "No Way Home",
   "l": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984",
-  "rm": 1
+  "inf": 1
  },
  {
   "id": "tobey",
@@ -379,6 +390,6 @@
   "tm": "avengers",
   "meet": "No Way Home",
   "l": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984",
-  "rm": 1
+  "inf": 1
  }
 ]

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Art } from "@/components/Art";
 import { Icon } from "@/components/Icon";
 import { SectionHead } from "@/components/ui";
@@ -11,7 +12,12 @@ export function CharactersStep() {
         kicker="Step 4 · Characters"
         title="The"
         accent="players"
-        lede="The Doomsday roster. Each card says where to meet them first."
+        lede={
+          <>
+            The Doomsday roster. Each card says where to meet them first.{" "}
+            <Link href="/doomsday/fates">Where the film left them</Link> is on its own page.
+          </>
+        }
       />
       <div className="doom rv" id="char-doom">
         <Art artKey="char-doom" alt="Doctor Doom" label="Doctor Doom" />

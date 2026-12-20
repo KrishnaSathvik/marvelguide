@@ -1,15 +1,26 @@
 import GROUPS from "@data/site/GROUPS.json";
 
-/** Header tabs. `short` is used on tablets/phones so the header never wraps. */
+/** Header tabs. `short` is used on tablets and phones so the header never wraps. Posters, FAQ, and links sit under More. */
 export const TABS = [
-  { href: "/", label: "Home", homeOnly: true },
-  { href: "/guide/story", match: "/guide", label: "Doomsday Guide", short: "Guide" },
-  { href: "/mcu/basics/what-is-the-mcu", match: "/mcu", label: "MCU Explained", short: "MCU" },
-  { href: "/quizzes", label: "Quiz" },
+  { href: "/", label: "Home", short: "Home", homeOnly: true },
+  { href: "/guide/story", label: "Doomsday", short: "Doom" },
+  { href: "/secret-wars", label: "Secret Wars", short: "Wars" },
+  { href: "/mcu/basics/what-is-the-mcu", label: "MCU Explained", short: "MCU" },
+  { href: "/quizzes", label: "Quiz", short: "Quiz" },
+  { href: "/news", label: "News", short: "News" },
+] as const;
+
+export const MORE_LINKS = [
   { href: "/posters", label: "Posters" },
-  { href: "/news", label: "News" },
   { href: "/faq", label: "FAQ" },
   { href: "/links", label: "Links" },
+] as const;
+
+/** Pages that belong to Doomsday after the five guide steps. Credits live on Explained. */
+export const DOOMSDAY_EXTRA = [
+  { href: "/doomsday/explained", label: "Explained" },
+  { href: "/doomsday/fates", label: "Who's left" },
+  { href: "/doomsday/reviews", label: "Reviews" },
 ] as const;
 
 export const GUIDE_STEPS = [
@@ -17,8 +28,19 @@ export const GUIDE_STEPS = [
   { slug: "watch", legacyId: "watch", label: "Watch", title: "What to watch" },
   { slug: "universes", legacyId: "universes", label: "Universes", title: "The 3 universes" },
   { slug: "characters", legacyId: "roster", label: "Characters", title: "The players" },
-  { slug: "doom", legacyId: "doom", label: "Doom", title: "What does Doom want?" },
+  { slug: "doom", legacyId: "doom", label: "Motive", title: "What does Doom want?" },
 ] as const;
+
+/** Numbered Doomsday flow used by the sub-nav and step crumbs. */
+export const DOOMSDAY_FLOW = [
+  ...GUIDE_STEPS.map((step) => ({ href: `/guide/${step.slug}`, label: step.label })),
+  ...DOOMSDAY_EXTRA,
+] as const;
+
+export const doomsdayStepLabel = (href: string) => {
+  const i = DOOMSDAY_FLOW.findIndex((item) => item.href === href);
+  return i >= 0 ? `Step ${i + 1} of ${DOOMSDAY_FLOW.length}` : "Doomsday";
+};
 
 export type GuideStep = (typeof GUIDE_STEPS)[number];
 

@@ -1,67 +1,249 @@
 [
  {
-  "id": "news-reviews",
-  "section": "latest",
-  "source": "Rotten Tomatoes / Metacritic",
+  "id": "news-opening",
+  "section": "release",
+  "source": "December 19, 2026",
   "tag": "Report",
   "big": true,
-  "title": "Reviews are in, and critics are divided",
+  "title": "Opening day: a record, and a split",
   "body": [
-   "Spoiler-free. No plot details here.",
-   "The full reviews are out, and the early verdict is split. As of Tuesday evening, December 15, the film sits at 47% on Rotten Tomatoes from 74 critic reviews, a “Rotten” score that is still moving as more reviews land. On Metacritic it is at 42 out of 100 from 35 critic reviews, in “Mixed or Average” territory.",
-   "The pattern is consistent even where the verdicts differ. The most common praise is for Robert Downey Jr.'s Doctor Doom, singled out again and again as the film's strongest element, along with the scale of the team-up. The most common complaints are that it is overstuffed and exposition-heavy, that it buckles under its huge ensemble, and that it does not reach the heights of Infinity War or Endgame.",
-   { "label": "Variety.", "text": "Messy but diverting fan service, with a strong central villain performance." },
-   { "label": "Deadline.", "text": "Mixed to positive. Exhausting but intriguing, with rich craft." },
-   { "label": "IGN.", "text": "6, “Okay.” A compelling antagonist, but hard to track." },
-   { "label": "The Hollywood Reporter.", "text": "Largely negative. Lumbering and battle-heavy, with too little character downtime." },
-   { "label": "The Guardian.", "text": "2 out of 5 stars." },
-   { "label": "IndieWire.", "text": "F+, the harshest of the major outlets." },
-   "Early scores move fast on embargo day, so treat these numbers as a first reading, not a final one. The film opens in US theaters on December 18."
+   "Deadline says Avengers: Doomsday took $180 million on its domestic opening day, including $75 million in Thursday previews. That beats Spider-Man: Brand New Day's $169.8 million. TheWrap says Friday alone was $105 million from 4,020 theaters, the first opening Friday over $100 million.",
+   "By Saturday evening, Deadline still had $353 million overseas and $533 million worldwide. Saturday grosses were not in. Deadline's Saturday call is still a domestic weekend of $370 million or more, which would pass Brand New Day's $360 million. Later Saturday estimates moved higher: The New York Times about $380 million, The Numbers $388 million, Page Six $388 million. Those are estimates. Studio figures land Sunday.",
+   "Rotten Tomatoes had 40% of 303 reviews counted positive, and 84% from verified audiences. Metacritic was 38 out of 100. The Hollywood Reporter reports a B CinemaScore, the first Avengers film below an A. Deadline's PostTrak is 3 stars and 62% definite recommend. The Tomatometer is a share of positive reviews, not an average. Scores will move. The dated snapshot is on the reviews tracker."
   ],
   "links": [
    {
-    "name": "Rotten Tomatoes",
-    "url": "https://www.rottentomatoes.com/m/avengers_doomsday"
-   },
-   {
-    "name": "Metacritic",
-    "url": "https://www.metacritic.com/movie/avengers-doomsday/"
-   },
-   {
-    "name": "Variety",
-    "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/"
+    "name": "Reviews tracker",
+    "url": "/doomsday/reviews"
    },
    {
     "name": "Deadline",
-    "url": "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/"
+    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+   },
+   {
+    "name": "Deadline worldwide",
+    "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
+   },
+   {
+    "name": "TheWrap",
+    "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-100-million-plus-box-office-friday/"
+   },
+   {
+    "name": "The Numbers",
+    "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+   },
+   {
+    "name": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+   },
+   {
+    "name": "Page Six",
+    "url": "https://pagesix.com/2026/12/19/entertainment/avengers-doomsday-shatters-box-office-record-with-180m-opening-day"
+   },
+   {
+    "name": "Rotten Tomatoes",
+    "url": "https://www.rottentomatoes.com/m/avengers_doomsday"
+   }
+  ]
+ },
+ {
+  "id": "news-sw-date",
+  "section": "secretwars",
+  "source": "Seoul press / London fan event",
+  "tag": "Report",
+  "big": true,
+  "title": "Secret Wars stays on December 17, 2027",
+  "body": [
+   "Avengers: Secret Wars is still dated December 17, 2027. Marvel.com still lists that date. Kevin Feige told reporters in Seoul that Marvel has already started work and that the movie comes out next year. SuperHeroHype carried those comments.",
+   "At a London fan event, producer Louis D'Esposito said principal photography starts January 6, with crews already preparing at Pinewood in England. Feige later told New Rockstars that some Secret Wars shots were captured during Doomsday, and that full production starts at the top of the new year. Anthony Russo, asked whether December 2027 is realistic, said all options are on the table. Feige has said he is confident the movie makes the date. None of those comments move the posted date.",
+   "The same Seoul report has Feige mentioning what he is lining up after the Multiverse Saga: a Black Panther continuation with Ryan Coogler, and a new X-Men film with a young cast. That is a report, not a slate page on Marvel.com."
+  ],
+  "links": [
+   {
+    "name": "SuperHeroHype",
+    "url": "https://superherohype.com/news/713128-avengers-secret-wars-filming-release-date-january-2027"
+   },
+   {
+    "name": "Yahoo",
+    "url": "https://yahoo.com/entertainment/movies/articles/avengers-secret-wars-started-filming-105457070.html"
+   },
+   {
+    "name": "Secret Wars",
+    "url": "/secret-wars"
+   },
+   {
+    "name": "Marvel.com",
+    "url": "https://www.marvel.com/movies/avengers-secret-wars"
+   }
+  ]
+ },
+ {
+  "id": "news-sw-footage",
+  "section": "secretwars",
+  "source": "New Rockstars, via Collider",
+  "tag": "Report",
+  "title": "Some Secret Wars footage was shot during Doomsday",
+  "body": [
+   "Kevin Feige told New Rockstars that Marvel already captured some Avengers: Secret Wars shots during Doomsday production, through what he called crossboarding: shooting scenes for two films that share a location. He said full production starts at the top of the new year.",
+   "That lines up with the London report that cameras roll January 6. It does not move the December 17, 2027 date on Marvel.com."
+  ],
+  "links": [
+   {
+    "name": "Collider",
+    "url": "https://collider.com/marvel-avengers-secret-wars-production-update/"
+   },
+   {
+    "name": "Marvel.com",
+    "url": "https://www.marvel.com/movies/avengers-secret-wars"
+   }
+  ]
+ },
+ {
+  "id": "news-sw-options",
+  "section": "secretwars",
+  "source": "Vanity Fair, via 9to5Marvel",
+  "tag": "Report",
+  "title": "Russo: all options are on the table",
+  "body": [
+   "Asked whether Avengers: Secret Wars can be ready for December 2027, Anthony Russo told Vanity Fair, \"Listen, all options are on the table.\" He did not say the date will move.",
+   "Kevin Feige, told about that answer, said he is confident the movie makes its date, barring acts of God. Marvel.com still lists December 17, 2027."
+  ],
+  "links": [
+   {
+    "name": "9to5Marvel",
+    "url": "https://www.9to5marvel.com/can-avengers-secret-wars-still-release-december-2027/"
+   },
+   {
+    "name": "Yahoo",
+    "url": "https://yahoo.com/entertainment/movies/articles/could-avengers-secret-wars-delayed-214431328.html"
+   }
+  ]
+ },
+ {
+  "id": "news-fury",
+  "section": "secretwars",
+  "source": "Entertainment Weekly",
+  "tag": "Report",
+  "title": "Nick Fury missed Doomsday. Jackson expects the next one",
+  "body": [
+   "Samuel L. Jackson told Entertainment Weekly he is not in Avengers: Doomsday, and that he still does not know how Nick Fury missed Endgame and the Wakanda battle. Marvel has not put Fury on the Doomsday roster.",
+   "EW notes that Jackson recently said he will be in the movie after this one, which the magazine reads as Secret Wars. That is a report. Marvel.com's Secret Wars page currently lists only Robert Downey Jr."
+  ],
+  "links": [
+   {
+    "name": "Entertainment Weekly",
+    "url": "https://ew.com/samuel-l-jackson-confused-lack-of-nick-fury-avengers-films-12365329"
+   },
+   {
+    "name": "Variety",
+    "url": "https://yahoo.com/entertainment/movies/articles/samuel-l-jackson-grills-marvel-231135099.html"
+   }
+  ]
+ },
+ {
+  "id": "news-sw-card",
+  "section": "secretwars",
+  "source": "The film",
+  "tag": "Canon",
+  "big": true,
+  "title": "God Emperor Doom will return",
+  "body": [
+   "Doomsday is part one. The end card names the next film. What the movie leaves on the new world is the start of Secret Wars."
+  ],
+  "spoiler": [
+   "Doom wins. The last card says God Emperor Doom will return in Avengers: Secret Wars. The credits dedicate the film to Patrick Stewart, then the opening escape pod crash-lands. The hull says Stark Solutions. Tony Stark opens his eyes.",
+   "Who still remembers, who Doom collected, and how that lines up with the comics is on the Secret Wars page."
+  ],
+  "links": [
+   {
+    "name": "Secret Wars",
+    "url": "/secret-wars"
    },
    {
     "name": "IGN",
-    "url": "https://www.ign.com/articles/avengers-doomsday-review"
+    "url": "https://www.ign.com/articles/avengers-doomsday-final-scene-tony-stark-secret-wars"
+   }
+  ]
+ },
+ {
+  "id": "news-iv",
+  "section": "secretwars",
+  "source": "Disney, via IGN",
+  "tag": "Report",
+  "title": "One scene is Infinity Vision only",
+  "body": [
+   "Disney confirmed to IGN that the extra post-credits scene plays in Infinity Vision screenings only. A standard ticket does not include it.",
+   "Joe and Anthony Russo have said this weekend's reactions will not change the direction of Secret Wars. IGN reported that as well. The sequel is already the movie they planned, not a cut they will recut from the reviews."
+  ],
+  "spoiler": [
+   "The extra shot is an army of Red Hulks on dinosaurs. Reed's sermon has already named the Savage Land. The shot is the first look at that corner of the new world, not a second ending."
+  ],
+  "links": [
+   {
+    "name": "IGN",
+    "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only"
    },
    {
-    "name": "The Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/"
+    "name": "IGN, on Secret Wars",
+    "url": "https://www.ign.com/articles/avengers-doomsday-reactions-wont-change-secret-wars-because-directors-know-where-the-controversy-will-lie"
+   }
+  ]
+ },
+ {
+  "id": "news-james",
+  "section": "secretwars",
+  "source": "The film",
+  "tag": "Canon",
+  "title": "The film calls him James",
+  "body": [
+   "The final trailer addresses Steve and Peggy's son as Steven Grant Rogers, Steve's own full name. That is the trailer. In the movie they named him James, after Bucky. Wesley Holloway plays him. The roster on this site now uses James."
+  ],
+  "spoiler": [
+   "What Doom does with James is on the fates page. It is the piece of the ending that Secret Wars has to answer, and it does not belong in an untapped card."
+  ],
+  "links": [
+   {
+    "name": "Who's left",
+    "url": "/doomsday/fates"
    },
    {
-    "name": "The Guardian",
-    "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom"
+    "name": "Marvel Entertainment",
+    "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+   }
+  ]
+ },
+ {
+  "id": "news-odinforce",
+  "section": "secretwars",
+  "source": "The film",
+  "tag": "Canon",
+  "title": "The yellow lightning is the Odinforce",
+  "body": [
+   "The Shanghai billboard and the posters showed Thor with yellow lightning, and they never named the power. The movie does."
+  ],
+  "spoiler": [
+   "Before the fight in Latveria, Thor asks Odin for the strength to go home to Love. Odin answers that he is worthy. The film treats the gold lightning that follows as the Odinforce. He dies in that battle. Stormbreaker is left with Doom, unused."
+  ],
+  "links": [
+   {
+    "name": "Doomsday explained",
+    "url": "/doomsday/explained"
    },
    {
-    "name": "IndieWire",
-    "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+    "name": "IGN",
+    "url": "https://ign.com/articles/new-avengers-doomsday-posters-reveal-key-characters-and-tease-thors-odinforce"
    }
   ]
  },
  {
   "id": "news-premiere",
-  "section": "latest",
+  "section": "release",
   "source": "Marvel.com",
   "tag": "Official",
-  "title": "The premiere streamed Monday",
+  "title": "The premiere already happened",
   "body": [
-   "The world premiere was Monday, December 14, at the Intuit Dome in Los Angeles, with a green carpet and a livestream on Disney+, YouTube, and TikTok.",
-   "The movie still opens December 16 in many countries and December 18 in the US. The release card has the country split, including the UK's 6 a.m. shows."
+   "The world premiere was Monday, December 14, at the Intuit Dome in Los Angeles. Marvel ran a green carpet. The livestream was at 6 p.m. PT / 9 p.m. ET on Disney+, YouTube, and TikTok.",
+   "The movie then opened December 16 in many countries and December 18 in the US. That split, including the UK's 6 a.m. shows, is on the release card."
   ],
   "links": [
    {
@@ -130,12 +312,12 @@
  },
  {
   "id": "news-locked",
-  "section": "latest",
+  "section": "release",
   "source": "Anthony Russo",
   "tag": "Official",
-  "title": "They've stopped cutting it",
+  "title": "The cut was locked before release",
   "body": [
-   "Anthony Russo said they stopped touching Doomsday about a week and a half before the London press conference. Principal photography wrapped in September 2025. Additional photography happened this year. What is left is waiting for people to see it."
+   "Anthony Russo said they stopped touching Doomsday about a week and a half before the London press conference. Principal photography wrapped in September 2025. Additional photography happened this year. The movie in theaters is that cut. Reactions this weekend are not going back into it."
   ],
   "links": [
    {
@@ -180,7 +362,10 @@
   "body": [
    "Marvel posted a US TV spot built around the line “He is extinction.” Magneto tries to pull Doctor Doom's mask off. He says, “He is pain. He is extinction.” Doom answers, “I am Doom.”",
    "Under the mask the spot shows scarring and green light, not a clear face. Steve Rogers and Thor walk up to Doom in Latveria. Steve looks angry. Thor swings Stormbreaker, and Doom stops the axe with a finger.",
-   "The Latverian Witches are in the spot. Who is under the masks is still unconfirmed. Fans have guessed Sylvie, Clea, and Wanda. The footage does not name them."
+   "The Latverian Witches are in the spot. The spot does not name them. Guesses before release included Sylvie, Clea, and Wanda."
+  ],
+  "spoiler": [
+   "The movie plays them as gold-masked witches working for Doom. It does not unmask them as Sylvie, Clea, or Wanda. Wanda is in the story as herself, collected, not as one of those masks. Some write-ups call the witches the Haazareth. That name is from coverage. The film does not put it in a line this guide is treating as dialogue."
   ],
   "links": [
    {
@@ -201,10 +386,10 @@
   "big": true,
   "title": "The final trailer is here",
   "body": [
-   "Marvel Entertainment posted the last trailer, captioned “Team up and stand together.” It plays on the home page. Doomsday is in theaters December 18.",
+   "Marvel Entertainment posted the last trailer, captioned “Team up and stand together.” Doomsday is in theaters.",
    "It shows the life Steve Rogers built with Peggy Carter, and their teenage son. The Fantastic Four arrive at that house to bring Steve back. The boy walks in on them and asks, “Holy crap! Dad, were you a superhero?”",
    "Doom sends Sentinels at the heroes. Cyclops yells “To me, my X-Men.” Nightcrawler teleports in Gambit, Mystique, and Beast, and the fight fills out with Mister Fantastic, Shang-Chi, Thor, and Yelena.",
-   "The boy is addressed as Steven Grant Rogers, Steve's own full name. The trailer does not show him with powers or a suit. Screen Rant identifies the actor as Wesley Holloway. Doom says the heroes have lived stolen lives, and that they have to give them back. The Sentinels line up with the giant green armor on the posters."
+   "The boy is addressed as Steven Grant Rogers, Steve's own full name. That is the trailer. The film names him James. The trailer does not show him with powers or a suit. Screen Rant identifies the actor as Wesley Holloway. Doom says the heroes have lived stolen lives, and that they have to give them back. The Sentinels line up with the giant green armor on the posters."
   ],
   "links": [
    {
@@ -302,8 +487,8 @@
   "tag": "Official",
   "title": "Dec 16 in many countries, Dec 18 in the US",
   "body": [
-   "Doomsday opens on December 16 in many countries, including the UK, where some screenings start at 6 a.m. The US, Canada, and Japan open on December 18. A few markets list the 17th.",
-   "Marvel.com's US article prints December 18 as the date. The Los Angeles premiere is Monday, December 14, and it streams live that evening."
+   "Doomsday opened on December 16 in many countries, including the UK, where some screenings started at 6 a.m. The US, Canada, and Japan opened on December 18. A few markets listed the 17th.",
+   "Marvel.com's US article prints December 18 as the date. The Los Angeles premiere was Monday, December 14."
   ],
   "links": [
    {
@@ -346,7 +531,8 @@
    "The extended cut is now on Disney+, with its new scenes bridging into Doomsday. It also has a newly added post-credits scene."
   ],
   "spoiler": [
-   "The post-credits scene brings back Owen Wilson's Mobius from Loki. Wilson has since confirmed he's in Doomsday, though all he'll say is “You never know where Mobius is going to show up.”"
+   "The post-credits scene brings back Owen Wilson's Mobius from Loki. Wilson confirmed he's in Doomsday, and all he would say is “You never know where Mobius is going to show up.”",
+   "He is in the film. The man Thor meets at the ruined TVA is not the real Mobius. What happened to the TVA is a Secret Wars loose end."
   ],
   "links": [
    {
@@ -359,12 +545,17 @@
   "id": "news-boxoffice",
   "section": "release",
   "source": "Box office tracking",
-  "tag": "Unconfirmed",
-  "title": "Trackers expect a monster opening",
+  "tag": "Report",
+  "title": "The $1 billion opening was a forecast",
   "body": [
-   "Separate from Disney's $50 million advance-sales figure, tracking talk includes a $400 million domestic opening and a $1 billion worldwide one. Those are forecasts and fan models, not studio guarantees."
+   "Before release, tracking talk included a $400 million domestic opening and a $1 billion worldwide one. Those were forecasts. They are not a result.",
+   "The Hollywood Reporter says domestic pre-release ticket sales for this weekend reached $240 million, ahead of Brand New Day's $150 million and Endgame's $130 million. Friday's $180 million opening day is in. Deadline's Saturday call is still a domestic weekend of $370 million or more. Later Saturday estimates sit around $380 million to $388 million. The weekend actuals are not in yet."
   ],
   "links": [
+   {
+    "name": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/"
+   },
    {
     "name": "ComicBookMovie",
     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-eyes-1b-opening-weekend-as-anthony-mackie-walks-back-spoiler-bombshell-a231024"
@@ -382,7 +573,7 @@
   "spoiler": [
    "The scene replays Wanda bringing Mount Wundagore down on herself at the end of Multiverse of Madness, then keeps going. Robert Downey Jr.'s Doctor Doom lifts the rubble off her and says, roughly, “Scarlet Witch, awaken. Your power will be mine.” Wanda gasps and opens her eyes.",
    "Some outlets describe her eyes glowing Doom-green, which would suggest she's under his control. The press weren't shown the scene ahead of time.",
-   "Elizabeth Olsen's Wanda is effectively confirmed for Doomsday, and possibly under Doom's control. In the comics, Wiccan and Speed have to rescue Wanda from Doom (Avengers: The Children's Crusade). Fans think the masked Latverian witches in Doomsday's marketing could be connected."
+   "The scene is what got Wanda into Doomsday. She is in the film, collected, and the masked witches are a separate group. In the comics, Wiccan and Speed have to rescue Wanda from Doom (Avengers: The Children's Crusade). Billy and Tommy are not in this movie. That rescue, if it comes, is a Secret Wars question."
   ],
   "links": [
    {
@@ -426,12 +617,12 @@
  },
  {
   "id": "rumor-thor",
-  "section": "rumors",
-  "source": "",
-  "tag": "Rumor",
-  "title": "Thor's yellow lightning",
+  "section": "debunked",
+  "source": "The film",
+  "tag": "Debunked",
+  "title": "Yellow lightning was not just a poster color",
   "body": [
-   "The Shanghai billboard and the new posters show the same thing: Thor with yellow lightning, Steve Rogers holding Mjolnir with blue lightning, out of the suit. Fans still read the yellow as the Odinforce. The art shows the color. It doesn't name the power."
+   "The Shanghai billboard and the posters showed Thor with yellow lightning and never named it. Reading that as the Odinforce was a fan guess. The movie names the power. The open question was the name, and it is closed. What the power costs him is on the Secret Wars cards above."
   ],
   "links": [
    {
@@ -455,7 +646,7 @@
   "tag": "Rumor",
   "title": "Did Mackie spoil Vision?",
   "body": [
-   "Anthony Mackie said he “got to hang out with” Paul Bettany while filming Doomsday. On The Tonight Show he walked it back: he never said Bettany was in the film, and he was “next door” while Bettany shot his own show."
+   "Anthony Mackie said he “got to hang out with” Paul Bettany while filming Doomsday. On The Tonight Show he walked it back: he never said Bettany was in the film, and he was “next door” while Bettany shot his own show. Vision is not in the Doomsday cut this guide describes. A later Secret Wars role is still open. The walk-back stands."
   ],
   "links": [
    {
@@ -479,7 +670,7 @@
   "tag": "Rumor",
   "title": "Stitch toys tease more",
   "body": [
-   "A Hot Toys Stitch × Doomsday Cosbi line includes Scarlet Witch (set up in VisionQuest's finale), plus Thanos and Ghost Rider, neither of whom has been announced."
+   "A Hot Toys Stitch × Doomsday Cosbi line includes Scarlet Witch, Thanos, and Ghost Rider. Scarlet Witch is in the movie. Thanos and Ghost Rider are not in the cut this guide describes. A toy line is not a cast list."
   ],
   "links": [
    {
@@ -497,11 +688,11 @@
   "section": "trailer",
   "source": "Final trailer",
   "tag": "Official",
-  "title": "Steve Rogers has a son",
+  "title": "The trailer gives Steve a son",
   "body": [
-   "The trailer opens on the life Steve built with Peggy. They have a teenage son, and he is addressed as Steven Grant Rogers — Steve's own full name.",
+   "The trailer opens on the life Steve built with Peggy. They have a teenage son, and the trailer addresses him as Steven Grant Rogers, Steve's own full name.",
    "The boy asks if his dad was a superhero. Steve says there were six of them, and they were called the Avengers.",
-   "Nothing in the trailer shows the son with powers, a shield, or a suit. Screen Rant identifies the actor as Wesley Holloway."
+   "Nothing in the trailer shows the son with powers, a shield, or a suit. Screen Rant identifies the actor as Wesley Holloway. The released film uses a different name. That correction is on the Secret Wars cards."
   ],
   "links": [
    {
@@ -520,13 +711,15 @@
  },
  {
   "id": "news-f4-steve",
-  "section": "trailer",
-  "source": "Final trailer",
-  "tag": "Official",
-  "title": "The Fantastic Four come for Steve",
+  "section": "debunked",
+  "source": "The film",
+  "tag": "Debunked",
+  "title": "They did not go back in time for Steve",
   "body": [
-   "Steve is home. The Fantastic Four arrive at that house, and the quiet ending of Endgame is over.",
-   "What we don't know: why they need Steve specifically. Variety reads the trip as them going back in time to pull him into the main fight."
+   "The trailer shows the Fantastic Four arriving at the house Steve shares with Peggy. Variety read that trip as the Four going back along the main timeline to pull him into the fight. The movie does not do that."
+  ],
+  "spoiler": [
+   "Steve and Peggy are living on Earth-828, a universe Loki sent them to because no Steve Rogers or Peggy Carter existed there. The Fantastic Four are from that world. They find him with a scan, not with a time machine. Reed says their arrival did not start the incursions."
   ],
   "links": [
    {
@@ -541,14 +734,16 @@
  },
  {
   "id": "news-stolen",
-  "section": "trailer",
-  "source": "Marvel Guide theory",
-  "tag": "Theory",
-  "title": "“You have lived stolen lives”",
+  "section": "secretwars",
+  "source": "The film",
+  "tag": "Canon",
+  "title": "“Stolen lives” means Steve's",
   "body": [
-   { "label": "What Doom says.", "text": "“All of you have lived stolen lives.” Then they have to give them back. The line has shown up more than once in the marketing." },
-   { "label": "What it may mean.", "text": "Lives that exist because someone changed a timeline or crossed a universe: Steve and Peggy's son, Loki surviving 2012, Wanda trying to get a family back, Thor's daughter Love, maybe Franklin Richards." },
-   { "label": "What it does not prove.", "text": "Marvel has not defined the phrase. Steve staying with Peggy is part of the conversation. It is not established as the sole cause of the crisis." }
+   { "label": "What the marketing said.", "text": "“All of you have lived stolen lives.” Then they have to give them back. Before release, that could have meant Steve and Peggy's son, Loki, Wanda's family, Love, or Franklin." },
+   { "label": "What the film means.", "text": "The life Doom is charging is the one Steve took: staying with Peggy instead of going home. The wider list was a theory. The movie picks Steve." }
+  ],
+  "spoiler": [
+   "The moment Steve's foot touches Earth-828, a wave hits Victor's lab and kills Valeria and their son. Doom says Steve stole that life, and that Steve will help him end the multiverse that allowed it. Reed says the arrival did not cause the incursions. Doom wants the debt anyway."
   ],
   "links": [
    {
@@ -589,7 +784,7 @@
   "tag": "Confirmed",
   "title": "Kate Bishop is back",
   "body": [
-   "Hailee Steinfeld is returning as Kate Bishop. Kathryn Newton's Cassie Lang is already on the announced cast. Kamala Khan is still not on it."
+   "Hailee Steinfeld returns as Kate Bishop. Kathryn Newton's Cassie Lang was already on the announced cast. Before release, Kamala Khan was not. She is in the movie."
   ],
   "links": [
    {
@@ -691,7 +886,8 @@
   "body": [
    { "label": "On screen.", "text": "Earth-1127 is the universe entering an incursion with Earth-10005. Marvel has not named the world." },
    { "label": "Already named.", "text": "Earth-10005 is the Fox X-Men universe. The usual number for the Raimi Spider-Man films is Earth-96283." },
-   { "label": "Fan theories.", "text": "A Raimi-style New York, some other Spider-Man reality, or a universe Marvel has not used before. “1127 is Tobey's Earth” is a theory." }
+   { "label": "Fan theories.", "text": "A Raimi-style New York, some other Spider-Man reality, or a universe Marvel has not used before. “1127 is Tobey's Earth” is a theory." },
+   { "label": "What the film adds.", "text": "The opening distress call is reported as Earth-1438, and that number is hard to hear, so it stays a report. It is not 1127. Tobey's world is destroyed in the opening. The movie does not put the number 1127 on that world." }
   ],
   "links": [
    {
@@ -707,8 +903,8 @@
   "tag": "Theory",
   "title": "Why does Doom need Wanda?",
   "body": [
-   { "label": "On screen.", "text": "In the VisionQuest finale, Doom wakes Wanda and says her power will be his." },
-   { "label": "Marvel Guide theory.", "text": "The Secret Wars comics build a new reality with Molecule Man. The MCU has not set Owen Reece up. Wanda already rewrites reality. Doom may want her for that job. The show does not say so." }
+   { "label": "On screen.", "text": "In the VisionQuest finale, Doom wakes Wanda and says her power will be his. Doomsday follows that. He has been taking power from gods and sorcerers, and she gave him the most trouble." },
+   { "label": "Still a theory.", "text": "The 2015 Secret Wars comics build a new reality with Molecule Man. The MCU has not set Owen Reece up, and this movie does not name him. Wanda rewriting reality for Doom is a comics-shaped guess. The film's stated reason is the power he can take." }
   ],
   "links": [
    {
@@ -740,14 +936,18 @@
  {
   "id": "news-presales",
   "section": "release",
-  "source": "Disney finance",
-  "tag": "Confirmed",
-  "title": "Presales already past $50 million",
+  "source": "The Hollywood Reporter",
+  "tag": "Report",
+  "title": "Domestic presales reached $240 million",
   "body": [
-   "Disney CFO Hugh Johnston said advance sales had passed $50 million three months before release, most of them premium-format tickets. That figure comes from Disney.",
-   "A $400 million domestic opening, or a $1 billion worldwide opening, is tracking and fan talk. It is not a Disney guarantee."
+   "The Hollywood Reporter puts domestic pre-release ticket sales for the opening weekend at $240 million. That is the current figure.",
+   "Disney CFO Hugh Johnston's $50 million number was from three months before release, mostly premium formats. It was real. It is not where sales ended."
   ],
   "links": [
+   {
+    "name": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/"
+   },
    {
     "name": "TheWrap",
     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-presales-50-million-before-release/"
@@ -762,7 +962,7 @@
   "title": "There is one Victor von Doom",
   "body": [
    "Fans matched eyes in the trailers and guessed Cillian Murphy was a second Doom under another mask. Joe Russo told Italian broadcaster Tg1: “Robert Downey is the only Victor von Doom in the film.” Anthony Russo had just said he was not sure they could answer. Joe answered anyway.",
-   "Kevin Feige already said this Doom is Victor, not a Tony Stark variant. A second actor playing Victor is a separate claim, and the director has closed it."
+   "Kevin Feige already said this Doom is Victor, not a Tony Stark variant. A second actor playing Victor is closed. The face under the mask is a different question, and the film leaves it open."
   ],
   "links": [
    {
@@ -778,7 +978,8 @@
   "tag": "Debunked",
   "title": "Doom is not a Tony Stark variant",
   "body": [
-   "Kevin Feige has said Robert Downey Jr. is playing Victor von Doom. The Encore footage still rhymes Tony forging the armor with Victor forging the mask. People who knew Tony can flinch at the face. The identity is Victor's."
+   "Kevin Feige has said Robert Downey Jr. is playing Victor von Doom, not a Tony Stark variant. The Encore footage rhymes Tony forging the armor with Victor forging the mask. The identity Feige stated is Victor's.",
+   "The movie shows Tony Stark's face when the mask comes off, and Doom says he has buried thousands of Starks. That does not overturn Feige's line. It also does not explain the resemblance. Secret Wars still has that question."
   ],
   "links": [
    {
@@ -788,6 +989,23 @@
    {
     "name": "GamesRadar+",
     "url": "https://www.gamesradar.com/entertainment/marvel-movies/kevin-feige-confirms-doctor-doom-isnt-a-variant-of-tony-stark-which-makes-that-endgame-encore-post-credits-scene-even-more-confusing/"
+   }
+  ]
+ },
+ {
+  "id": "news-fake-apology",
+  "section": "debunked",
+  "source": "Lead Stories",
+  "tag": "Debunked",
+  "title": "Marvel did not apologize for releasing Doomsday",
+  "body": [
+   "A post on X claimed Marvel Studios released a statement apologizing for Avengers: Doomsday. Lead Stories checked it. No established outlet reported an apology, and the Deadline link attached to the post does not contain one.",
+   "The statement circulating with that post is fake."
+  ],
+  "links": [
+   {
+    "name": "Lead Stories",
+    "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-marvel-did-not-apologize-for-avengers-doomsday.html"
    }
   ]
  },
@@ -831,7 +1049,7 @@
   "tag": "Rumor",
   "title": "“Higher than Endgame” is not a score",
   "body": [
-   "Reports say Marvel has screened the movie and that reactions were strong. A separate claim says one screening beat Endgame. No score and no method have been published. Screenings are plausible. A ranking against Endgame is not."
+   "Before release, a claim said one screening scored higher than Endgame. No method was published. The public scores are in, and they are not that. The reviews tracker has the Tomatometer, the verified audience, and Metacritic."
   ],
   "links": [
    {

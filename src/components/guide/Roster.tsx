@@ -59,6 +59,8 @@ export function Roster() {
                   <span className="rmtag">Rumored</span>
                 ) : h.tz ? (
                   <span className="rmtag tz">Canon setup</span>
+                ) : h.inf ? (
+                  <span className="rmtag tz">In the film</span>
                 ) : null}
                 <b className="nm">{h.n}</b>
                 <div className="ac">

@@ -23,7 +23,8 @@ import { chatAvailability, costUsd, FALLBACK_MODEL, LIMITS, PRIMARY_MODEL } from
 import { isHuman, turnstileEnabled } from "@/lib/chat/human";
 import { contextBlock, SYSTEM_PROMPT } from "@/lib/chat/prompt";
 import { checkRateLimit } from "@/lib/chat/rate-limit";
-import { formatDocs, isNewsQuestion, newsDocs, pageDocs, searchSite } from "@/lib/chat/site-knowledge";
+import { formatDocs, isNewsQuestion, pageDocs, searchSite } from "@/lib/chat/site-knowledge";
+import { DEFAULT_PREFS, type SpoilerPrefs } from "@/lib/spoiler-prefs";
 import { sbRpc, sbSelect, sbUpsert } from "@/lib/chat/supabase";
 import { searchWeb } from "@/lib/chat/web";
 
@@ -34,6 +35,7 @@ const Body = z.object({
   page: z
     .object({ path: z.string().max(200), title: z.string().max(200).optional(), hash: z.string().max(120).optional() })
     .optional(),
+  spoilers: z.object({ doomsday: z.boolean(), comics: z.boolean() }).optional(),
 });
 
 const json = (status: number, error: string, extra: Record<string, string> = {}) =>
@@ -92,14 +94,22 @@ export async function POST(req: Request) {
     .slice(-4)
     .map(textOf)
     .join(" ");
-  const found = searchSite(recent, 6);
-  const siteHits = isNewsQuestion(question) ? [...newsDocs(), ...found.filter((d) => !newsDocs().includes(d))].slice(0, 14) : found;
-  const onPage = body.page ? pageDocs(body.page.path, body.page.hash) : [];
+  const spoilers: SpoilerPrefs = {
+    doomsday: body.spoilers?.doomsday ?? DEFAULT_PREFS.doomsday,
+    comics: body.spoilers?.comics ?? DEFAULT_PREFS.comics,
+    chosen: true,
+  };
+  const found = searchSite(recent, 8, spoilers);
+  const siteHits = isNewsQuestion(question)
+    ? [...searchSite(question, 6, spoilers).filter((d) => d.path === "/news"), ...found.filter((d) => d.path !== "/news")].slice(0, 10)
+    : found;
+  const onPage = body.page ? pageDocs(body.page.path, body.page.hash, 8, spoilers) : [];
   const system = `${SYSTEM_PROMPT}\n\n---\n\n${contextBlock({
     today,
     page: body.page,
-    pageDocs: formatDocs(onPage, 400),
+    pageDocs: formatDocs(onPage, 700),
     siteDocs: formatDocs(siteHits.filter((d) => !onPage.includes(d))),
+    spoilers,
   })}`;
 
   // What the model was given up front vs. what it went and looked up; links it cited are added at log time.
@@ -111,7 +121,7 @@ export async function POST(req: Request) {
         "Search this site's own guide and encyclopedia (films, series, characters, lore, FAQ, news). Use it when the provided site context doesn't cover the question.",
       inputSchema: z.object({ query: z.string().min(2).max(200).describe("What to look up") }),
       execute: async ({ query }) => {
-        const docs = searchSite(query, 5);
+        const docs = searchSite(query, 5, spoilers);
         docs.forEach((d) => searched.add(d.href));
         return docs.map((d) => ({ title: d.title, link: d.href, type: d.type, text: d.text.slice(0, 900) }));
       },

@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata: Metadata = pageMeta({
   title: "Avengers: Doomsday Predictions",
   description:
-    "Make yes-or-no predictions for Avengers: Doomsday before it opens. Saved on your device, with no public tally and no spoilers.",
+    "Yes-or-no guesses for Avengers: Doomsday, saved on your device. The movie is out. Nothing here is scored, and there is no public tally.",
   path: "/doomsday/predictions",
 });
 
@@ -21,10 +21,10 @@ export default function PredictionsPage() {
           <Crumb href="/quizzes" parent="Quizzes" label="Predictions" path="/doomsday/predictions" />
           <SectionHead
             icon="crown"
-            kicker="Before the movie"
+            kicker="Your guesses"
             title="Doomsday"
             accent="predictions"
-            lede="These are guesses, not trivia. Copy the card and check it after December 18. Nothing here is scored, and there is no public tally."
+            lede="The movie is out. Picks you already saved stay on this device, and you can still change them. Nothing here is scored, and the answers are not filled in for you."
           />
           <Predictions polls={PREDICTIONS} />
           <Pager {...quizNeighbors("/doomsday/predictions")} />

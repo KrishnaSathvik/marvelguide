@@ -22,7 +22,7 @@ export function Predictions({ polls }: { polls: Prediction[] }) {
     const text = ["Marvel Guide · Doomsday predictions", ...lines, `${SITE.url}/doomsday/predictions`].join("\n");
     try {
       await navigator.clipboard.writeText(text);
-      setNote("Copied. Bring it back after you see the movie.");
+      setNote("Copied.");
     } catch {
       setNote(text);
     }

@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { Art } from "@/components/Art";
+import { NowPlaying } from "@/components/guide/NowPlaying";
 import { Icon } from "@/components/Icon";
 import { Lead, Row, SectionHead } from "@/components/ui";
 import { C, COLLIDE, UNIS } from "@/content";
@@ -12,8 +13,9 @@ export function UniversesStep() {
         kicker="Step 3 · Three universes"
         title="Who's"
         accent="colliding"
-        lede="Marvel gives every universe a number so you can tell them apart. Doomsday pulls heroes from three of them. Here's what each one is, who comes from it, and how they ended up heading toward each other."
+        lede="Marvel gives every universe a number so you can tell them apart. Doomsday pulls heroes from three of them. This page is who they were on the way in. The aftermath is covered on the ending page."
       />
+      <NowPlaying />
       <div className="chaps">
         {UNIS.map((u, i) => (
           <Row

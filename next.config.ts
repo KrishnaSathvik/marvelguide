@@ -11,7 +11,10 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   poweredByHeader: false,
   async redirects() {
-    return [{ source: "/guide/theories", destination: "/guide/doom", permanent: true }];
+    return [
+      { source: "/guide/theories", destination: "/guide/doom", permanent: true },
+      { source: "/doomsday/credits", destination: "/doomsday/explained#credits", permanent: true },
+    ];
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

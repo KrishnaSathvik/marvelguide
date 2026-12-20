@@ -8,7 +8,7 @@ import { StoryStep } from "@/components/guide/StoryStep";
 import { UniversesStep } from "@/components/guide/UniversesStep";
 import { WatchStep } from "@/components/guide/WatchStep";
 import { Crumb, Pager } from "@/components/ui";
-import { findStep, GUIDE_STEPS, MCU_HOME } from "@/lib/routes";
+import { doomsdayStepLabel, findStep, GUIDE_STEPS } from "@/lib/routes";
 import { Reveal } from "@/components/Reveal";
 
 const STEP: Record<string, { Body: ComponentType; alt?: boolean; description: string }> = {
@@ -20,7 +20,7 @@ const STEP: Record<string, { Body: ComponentType; alt?: boolean; description: st
     Body: WatchStep,
     alt: true,
     description:
-      "What to watch before Avengers: Doomsday: a five-title weekend, Disney+'s official 15, and deep cuts that include Endgame: Encore and VisionQuest.",
+      "What to watch before Avengers: Secret Wars: the weekend list ending with Doomsday, Disney+'s official 15, and deep cuts that include Endgame: Encore and VisionQuest.",
   },
   universes: {
     Body: UniversesStep,
@@ -30,19 +30,19 @@ const STEP: Record<string, { Body: ComponentType; alt?: boolean; description: st
     Body: CharactersStep,
     alt: true,
     description:
-      "The Avengers: Doomsday roster, including Doctor Strange, Scarlet Witch, Captain Marvel, and Kate Bishop.",
+      "The Avengers: Doomsday roster, including Doctor Strange, Scarlet Witch, Captain Marvel, Kate Bishop, and Ms. Marvel.",
   },
   doom: {
     Body: DoomStep,
     description:
-      "What Avengers: Doomsday has shown about Doctor Doom's plan, what those facts may mean, and the claims that are not confirmed.",
+      "What the Avengers: Doomsday trailers established about Doctor Doom, and what the film itself answered.",
   },
 };
 
 /** Search titles. Visible headings stay the short step names. The layout template adds " · Marvel Guide". */
 const SEO_TITLE: Partial<Record<(typeof GUIDE_STEPS)[number]["slug"], string>> = {
   story: "The Story Before Avengers: Doomsday",
-  watch: "Watch Lists Before Avengers: Doomsday",
+  watch: "What to Watch Before Avengers: Secret Wars",
   universes: "The Universes in Avengers: Doomsday",
   characters: "Avengers: Doomsday Cast",
   doom: "What Does Doctor Doom Want?",
@@ -108,7 +108,7 @@ async function Step({
         <Crumb
           href="/guide/story"
           parent="Doomsday Guide"
-          label={`Step ${i + 1} of ${GUIDE_STEPS.length}`}
+          label={doomsdayStepLabel(`/guide/${step.slug}`)}
           path={`/guide/${step.slug}`}
         />
         {step.slug === "watch" ? <WatchStep list={list} /> : <Body />}
@@ -117,7 +117,7 @@ async function Step({
           next={
             next
               ? { href: `/guide/${next.slug}`, title: next.title }
-              : { href: MCU_HOME, title: "What is the MCU?" }
+              : { href: "/doomsday/explained", title: "Ending explained" }
           }
         />
       </div>

@@ -1,10 +1,23 @@
 import "server-only";
 import { POSTERS, type PosterFilm } from "@/content";
 import type { ArtMap } from "./art";
-import { DOOM_POSTERS, POSTER_PAGE_SIZE, postersNewestFirst, type PosterShot } from "./poster-pages";
+import { DOOM_POSTERS, POSTER_PAGE_SIZE, SECRET_WARS_POSTERS, postersNewestFirst, type PosterShot } from "./poster-pages";
 
 export { POSTER_PAGE_SIZE, posterPageHref } from "./poster-pages";
 export type { PosterShot } from "./poster-pages";
+
+/** Secret Wars comic and fan posters, ahead of the Doomsday one-sheets. */
+export function secretWarsPosterShots(): PosterShot[] {
+  return SECRET_WARS_POSTERS.map((poster) => ({
+    path: poster.file,
+    src: `/sw/${poster.file}`,
+    w: poster.w,
+    h: poster.h,
+    textless: "textless" in poster ? poster.textless : false,
+    title: poster.title,
+    year: poster.year,
+  }));
+}
 
 /** The Doomsday one-sheets, ahead of the movie posters. Skips a key the art table does not have. */
 export function doomPosterShots(art: ArtMap): PosterShot[] {

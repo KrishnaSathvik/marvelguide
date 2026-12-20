@@ -1,3 +1,5 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
 import { Spoiler } from "@/components/Spoiler";
 import type { NewsItem, NewsPara } from "@/content";
 
@@ -27,11 +29,20 @@ export function Sources({ links }: { links: NewsItem["links"] }) {
     <div className="src">
       Sources:{" "}
       {links.map((l) => (
-        <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer">
+        <SourceLink key={l.url} href={l.url}>
           {l.name}
-        </a>
+        </SourceLink>
       ))}
     </div>
+  );
+}
+
+function SourceLink({ href, children }: { href: string; children: ReactNode }) {
+  if (href.startsWith("/")) return <Link href={href}>{children}</Link>;
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer">
+      {children}
+    </a>
   );
 }
 

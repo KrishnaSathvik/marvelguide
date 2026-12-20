@@ -345,5 +345,21 @@
   ],
   "link": "https://www.disneyplus.com/browse/entity-28e07482-7213-4ce6-94ca-bd195963ca81",
   "lt": "Watch on Disney+"
+ },
+ {
+  "id": "doom",
+  "n": "Avengers: Doomsday",
+  "y": 2026,
+  "t": "Film",
+  "m": null,
+  "lane": "gold",
+  "why": "In theaters now. It opened December 16 internationally and December 18, 2026 in the US. This is the Avengers film Secret Wars continues. Marvel has not posted a Disney+ date.",
+  "ch": [
+   "Doctor Doom",
+   "In theaters"
+  ],
+  "link": "https://www.fandango.com/avengersdoomsday",
+  "lt": "Get tickets",
+  "when": "In theaters"
  }
 ]

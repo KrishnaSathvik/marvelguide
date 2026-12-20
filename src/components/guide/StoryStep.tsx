@@ -17,7 +17,7 @@ export function StoryStep() {
         kicker="Step 1 · The story so far"
         title="How we got to"
         accent="the end of worlds"
-        lede="From Endgame to the movie itself, in nine chapters. Each one is what happened on screen, why it mattered, and how it pushes the story toward Doomsday. What it may mean stays on the last step."
+        lede="From Endgame to Doomsday, in nine chapters. The movie is out. This page stops before the plot, so it can stay spoiler-free. The film itself is on the ending page."
       />
       <div className="chaps">
         {STORY.map((s, i) => (

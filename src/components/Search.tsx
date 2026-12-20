@@ -3,7 +3,9 @@
 import { usePathname, useRouter } from "next/navigation";
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { SearchItem } from "@/lib/search-index";
+import { maskSearchItem } from "@/lib/spoiler-prefs";
 import { requestReveal } from "@/lib/search-events";
+import { useSpoilerPrefs } from "./spoiler-store";
 import { Icon } from "./Icon";
 
 type Indexed = SearchItem & { _t: string; _x: string };
@@ -57,6 +59,7 @@ async function reveal(id: string): Promise<{ el: HTMLElement | null; revealed: b
 export function Search() {
   const router = useRouter();
   const pathname = usePathname();
+  const spoilers = useSpoilerPrefs();
   const [open, setOpen] = useState(false);
   const [mod, setMod] = useState<IndexModule | null>(null);
   const [q, setQ] = useState("");
@@ -261,26 +264,29 @@ export function Search() {
             </div>
           ) : (
             <>
-              {list.map((it, i) => (
-                <div
-                  key={`${it.path}#${it.target ?? ""}:${it.title}`}
-                  id={`sr-${i}`}
-                  className={i === sel ? "ri on" : "ri"}
-                  role="option"
-                  aria-selected={i === sel}
-                  onMouseMove={() => setSel(i)}
-                  onClick={() => go(it)}
-                >
-                  <span className="ti">
-                    <Icon name={it.icon || "search"} />
-                  </span>
-                  <div style={{ minWidth: 0, flex: 1 }}>
-                    <b>{highlight(it.title, words)}</b>
-                    {it.text && <small>{highlight(it.text, words)}</small>}
+              {list.map((it, i) => {
+                const shown = maskSearchItem(it, spoilers);
+                return (
+                  <div
+                    key={`${it.path}#${it.target ?? ""}:${it.title}`}
+                    id={`sr-${i}`}
+                    className={i === sel ? "ri on" : "ri"}
+                    role="option"
+                    aria-selected={i === sel}
+                    onMouseMove={() => setSel(i)}
+                    onClick={() => go(it)}
+                  >
+                    <span className="ti">
+                      <Icon name={it.icon || "search"} />
+                    </span>
+                    <div style={{ minWidth: 0, flex: 1 }}>
+                      <b>{highlight(shown.title, words)}</b>
+                      {shown.text && <small>{highlight(shown.text, words)}</small>}
+                    </div>
+                    <span className="ty">{label(it.type)}</span>
                   </div>
-                  <span className="ty">{label(it.type)}</span>
-                </div>
-              ))}
+                );
+              })}
               {total > list.length && (
                 <div className="more">
                   Showing {list.length} of {total}. Type more to narrow it down.

@@ -4,23 +4,22 @@ import { redirect } from "next/navigation";
 import { PosterGallery, PosterPager } from "@/components/PosterGallery";
 import { Icon } from "@/components/Icon";
 import { Reveal } from "@/components/Reveal";
-import { doomPosterShots, POSTER_PAGE_SIZE, posterPageCount, posterPageHref, posterShots } from "@/lib/posters";
+import { doomPosterShots, POSTER_PAGE_SIZE, posterPageCount, posterPageHref, posterShots, secretWarsPosterShots } from "@/lib/posters";
 import { getArtMap } from "@/lib/art";
 import { pageMeta } from "@/lib/seo";
-import { Pager } from "@/components/ui";
-import { MCU_END } from "@/lib/routes";
 import type { PosterShot } from "@/lib/poster-pages";
 
 const movieShots = posterShots();
+const secretWarsShots = secretWarsPosterShots();
 
 type Props = { searchParams: Promise<{ page?: string | string[] }> };
 
 export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
-  const total = doomPosterShots(await getArtMap()).length + movieShots.length;
+  const total = secretWarsShots.length + doomPosterShots(await getArtMap()).length + movieShots.length;
   const { page } = pageFrom((await searchParams).page, posterPageCount(total));
   return pageMeta({
     title: page > 1 ? `Posters, page ${page}` : "Posters",
-    description: `${total} HD Marvel movie posters. Tap one to open the full file, then download it.`,
+    description: `${total} posters. Secret Wars comic and fan art first, then the Doomsday one-sheets, then the movies.`,
     path: posterPageHref(page),
   });
 }
@@ -56,7 +55,7 @@ async function PosterRequest({ searchParams, shots, pages }: Props & { shots: re
 }
 
 export default async function PostersPage({ searchParams }: Props) {
-  const shots = [...doomPosterShots(await getArtMap()), ...movieShots];
+  const shots = [...secretWarsShots, ...doomPosterShots(await getArtMap()), ...movieShots];
   const pages = posterPageCount(shots.length);
   return (
     <main>
@@ -73,7 +72,6 @@ export default async function PostersPage({ searchParams }: Props) {
             <PosterRequest searchParams={searchParams} shots={shots} pages={pages} />
           </Suspense>
           <p className="disclaimer rv">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
-          <Pager prev={MCU_END} next={{ href: "/news", title: "News" }} />
         </div>
       </section>
     </main>

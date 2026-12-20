@@ -13,10 +13,10 @@ import { friendlyError, getChat, needsVerification, saveMessages } from "./chat-
 import { HumanCheck, humanVerified } from "./HumanCheck";
 
 const STARTERS: { icon: string; text: string }[] = [
-  { icon: "hourglass", text: "Why did Doctor Strange give Thanos the Time Stone?" },
-  { icon: "git-branch", text: "Explain the Sacred Timeline" },
-  { icon: "monitor-play", text: "What should I watch before Doomsday?" },
-  { icon: "crown", text: "Is Doctor Doom a variant of Tony Stark?" },
+  { icon: "book-open", text: "Explain Doomsday's ending" },
+  { icon: "monitor-play", text: "What should I watch before Secret Wars?" },
+  { icon: "orbit", text: "What is Battleworld?" },
+  { icon: "users", text: "Where are the Avengers now?" },
 ];
 const MAX_CHARS = 800;
 
@@ -126,7 +126,7 @@ function Working({ m }: { m?: UIMessage }) {
 function Empty({ onPick }: { onPick: (t: string) => void }) {
   return (
     <div className="cb-empty">
-      <p>Films, lore, comics and the road to Doomsday. Answers come from this guide first, then trusted sources.</p>
+      <p>Questions about Marvel? Let&apos;s talk.</p>
       <div className="cb-starters">
         {STARTERS.map((s) => (
           <button key={s.text} type="button" onClick={() => onPick(s.text)}>

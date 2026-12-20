@@ -39,7 +39,7 @@ const subscribe = (l: () => void) => {
 const useStored = (k: string) => useSyncExternalStore(subscribe, () => read(k), () => null);
 
 const TABS: { k: TrackKey; b: string; s: string }[] = [
-  { k: "weekend", b: "Weekend sprint", s: "5 titles · ~11.5 hrs" },
+  { k: "weekend", b: "Weekend sprint", s: "6 titles · includes Doomsday" },
   { k: "official", b: "Official Disney+ 15", s: "14 films + Loki · ~41 hrs" },
   { k: "deep", b: "Deep cuts", s: "7 extras, including Encore" },
 ];
@@ -53,6 +53,11 @@ const fmt = (m: number) => {
 
 function isTrack(value: string | undefined): value is TrackKey {
   return value === "weekend" || value === "official" || value === "deep";
+}
+
+function artKey(id: string) {
+  if (id === "doom") return "film-avengers-doomsday";
+  return `poster-${id}`;
 }
 
 export function WatchList({ list }: { list?: string }) {
@@ -148,14 +153,21 @@ export function WatchList({ list }: { list?: string }) {
         <div className="mstat" aria-live="polite">
           {n === ids.length ? (
             <>
-              <b>All {ids.length} done!</b> You&apos;re ready for Doom.
+              <b>All {ids.length} done!</b>{" "}
+              You&apos;re ready for Secret Wars.
             </>
           ) : (
             <>
               <b>
                 {n}/{ids.length}
               </b>{" "}
-              watched · <b>{fmt(left)}</b> to go of ~{fmt(total)}
+              watched
+              {total > 0 && (
+                <>
+                  {" "}
+                  · <b>{fmt(left)}</b> to go of ~{fmt(total)}
+                </>
+              )}
             </>
           )}
         </div>
@@ -169,7 +181,8 @@ export function WatchList({ list }: { list?: string }) {
           const c = C[x.lane];
           const off = OFFICIAL.includes(id);
           const series = x.t.startsWith("Series");
-          const cast = CAST["poster-" + id];
+          const cast = CAST["poster-" + id] ?? CAST[artKey(id)];
+          const external = !!x.link?.startsWith("http");
           return (
             <article
               key={id}
@@ -180,7 +193,7 @@ export function WatchList({ list }: { list?: string }) {
                 {id === "encore" ? (
                   <PosterFrame src={ENCORE_POSTER} alt="Avengers: Endgame: Encore poster" />
                 ) : (
-                  <Art artKey={`poster-${id}`} alt={`${x.n} poster`} label="Poster" icon="film" color={c} sizes="(max-width: 640px) 100vw, 25vw" />
+                  <Art artKey={artKey(id)} alt={`${x.n} poster`} label="Poster" icon="film" color={c} sizes="(max-width: 640px) 100vw, 25vw" />
                 )}
                 <span className="num">{String(i + 1).padStart(2, "0")}</span>
                 {off && track !== "official" && (
@@ -208,11 +221,13 @@ export function WatchList({ list }: { list?: string }) {
                   </span>
                   <span>
                     <Icon name="clock" />
-                    {x.m
-                      ? (series ? "~" : "") + fmt(x.m)
-                      : x.link?.includes("disneyplus.com")
-                        ? "Disney+"
-                        : "Theatrical"}
+                    {x.when
+                      ? x.when
+                      : x.m
+                        ? (series ? "~" : "") + fmt(x.m)
+                        : x.link?.includes("disneyplus.com")
+                          ? "Disney+"
+                          : "Theatrical"}
                   </span>
                 </div>
                 {cast && (
@@ -240,8 +255,12 @@ export function WatchList({ list }: { list?: string }) {
                     {done[id] ? "Watched" : "Mark watched"}
                   </button>
                   {x.link && (
-                    <a className="wbtn dplus" href={x.link} target="_blank" rel="noopener noreferrer">
-                      <Icon name="play" />
+                    <a
+                      className={x.link.includes("disneyplus.com") ? "wbtn dplus" : "wbtn"}
+                      href={x.link}
+                      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    >
+                      <Icon name={x.link.includes("fandango.com") ? "ticket" : x.link.startsWith("/") ? "crown" : "play"} />
                       {x.lt}
                     </a>
                   )}

@@ -2,6 +2,7 @@
 
 import { Chat } from "@ai-sdk/react";
 import { DefaultChatTransport, type UIMessage } from "ai";
+import { readPrefs } from "@/lib/spoiler-prefs";
 
 /**
  * One conversation shared by the floating panel and /ask, kept in sessionStorage (no accounts).
@@ -40,6 +41,7 @@ export function getChat(): Chat<UIMessage> {
         body: {
           messages: messages.slice(-MAX_SENT),
           page: { path: location.pathname, title: document.title.replace(/ · Marvel Guide$/, ""), hash: location.hash || undefined },
+          spoilers: { doomsday: readPrefs().doomsday, comics: readPrefs().comics },
         },
       }),
     }),

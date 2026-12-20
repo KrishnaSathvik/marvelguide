@@ -305,10 +305,10 @@
  },
  {
   "n": "Avengers: Doomsday",
-  "y": "Dec 2026",
+  "y": 2026,
   "ph": 6,
   "star": true,
-  "up": true,
+  "up": false,
   "id": "film-avengers-doomsday"
  },
  {

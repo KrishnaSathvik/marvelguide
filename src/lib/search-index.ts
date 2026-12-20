@@ -26,6 +26,9 @@ import {
   VROWS,
   WATCH,
 } from "@/content";
+import { CREDITS, DOOM_REVEALED, DOOM_TRAILERS, DOOM_UNANSWERED, EXPLAINED, FATES, FATE_LABEL, REVIEW_SNAPSHOT } from "@/content/release";
+import { AFTER_DOOMSDAY, COMICS_STORY, COMICS_VS_MOVIE } from "@/content/secret-wars-story";
+import type { SpoilerKind } from "@/lib/spoiler-prefs";
 import { faqPlain } from "./faq";
 import { DOOM_POSTERS, POSTER_PAGE_SIZE, posterPageHref, postersNewestFirst } from "./poster-pages";
 import { MCU_GROUPS, mcuGroupHref } from "./routes";
@@ -39,6 +42,10 @@ export type SearchItem = {
   /** Element id on that page (omit to land at the top). */
   target?: string;
   icon: string;
+  /** Set when the title or text gives away Doomsday or a comic plot. */
+  spoiler?: SpoilerKind;
+  /** Title to show while that spoiler is hidden. */
+  safeTitle?: string;
 };
 
 /** MCU chapter id → that chapter's own URL. */
@@ -63,8 +70,16 @@ const teamName = Object.fromEntries(TEAMS.map((t) => [t.k, t.n]));
 
 function build(): SearchItem[] {
   const out: SearchItem[] = [];
-  const add = (type: string, title: string, text: string, path: string, target: string | undefined, icon: string) =>
-    out.push({ type, title, text, path, target, icon });
+  const add = (
+    type: string,
+    title: string,
+    text: string,
+    path: string,
+    target: string | undefined,
+    icon: string,
+    spoiler?: SpoilerKind,
+    safeTitle?: string,
+  ) => out.push({ type, title, text, path, target, icon, spoiler, safeTitle });
 
   /* Guide */
   STORY.forEach((s, i) => add("Story", s.h, `${s.y} · ${s.w} — ${s.what}`, "/guide/story", `story-${i + 1}`, "book-open"));
@@ -72,26 +87,95 @@ function build(): SearchItem[] {
   UNIS.forEach((u) => add("Universe", `${u.code} — ${u.tag}`, u.what, "/guide/universes", `uni-${u.k}`, "orbit"));
   add("Universe", "How the universes collide", "Incursions, the open multiverse and who has crossed over", "/guide/universes", "collide-box", "orbit");
   add("Universe", "Earth-1127", "Unidentified universe in the Endgame Encore TVA incursion with Earth-10005. Not confirmed as Tobey's world", "/guide/universes", "earth-1127", "orbit");
-  add("Topic", "What does Doctor Doom want?", "Stolen lives, collecting Banner, Wanda's power, thousands of incursions", "/guide/doom", "stolen", "crown");
-  add("Topic", "What Doom's plan could mean", "Saving the multiverse, altered destinies, Wanda's power, Loki, Battleworld, Doom winning", "/guide/doom", "could-mean", "zap");
-  add("Topic", "Not confirmed about Doomsday", "Doom is not Tony Stark. Steve did not cause the collapse alone. Steve is not Loki. No verified test score", "/guide/doom", "not-confirmed", "zap");
+  add("Topic", "What does Doctor Doom want?", "Trailers: stolen lives, collecting Banner, Wanda's power, and a Brand New Day scene about Strange. The film answers why he does it.", "/guide/doom", "known", "crown");
+  DOOM_TRAILERS.forEach((card) =>
+    add("Topic", card.h, card.p, "/guide/doom", card.id, "crown"),
+  );
+  DOOM_REVEALED.forEach((card) =>
+    add("Topic", card.h, card.p, "/guide/doom", card.id, "crown", "doomsday", "What Doom wants"),
+  );
+  DOOM_UNANSWERED.forEach((card) =>
+    add("Topic", card.h, `${card.tag}. ${card.p}`, "/guide/doom", card.id, "crown", "doomsday", "What Doom wants"),
+  );
   add("Character", "Doctor Doom", "Robert Downey Jr. · Victor von Doom, the villain of Avengers: Doomsday", "/guide/characters", "char-doom", "crown");
   CH.forEach((h) =>
     add(
       "Character",
       h.n,
-      `${h.rm ? "Rumored · " : h.tz ? "Set up on screen · " : ""}${h.a}${h.s ? " · " + h.s : ""} · ${teamName[h.tm]} · Meet them in ${h.meet}`,
+      `${h.rm ? "Rumored · " : h.tz ? "Set up on screen · " : h.inf ? "In the film · " : ""}${h.a}${h.s ? " · " + h.s : ""} · ${teamName[h.tm]} · Meet them in ${h.meet}`,
       "/guide/characters",
       `char-${h.id}`,
       "users",
     ),
   );
-  add("Section", "The watch list", "Weekend sprint, official Disney+ 15, deep cuts", "/guide/watch", undefined, "monitor-play");
+  add("Section", "The watch list", "Weekend sprint ending with Doomsday, official Disney+ 15, deep cuts", "/guide/watch", undefined, "monitor-play");
   add("Section", "Who's colliding — three universes", "Earth-616, Earth-828, Earth-10005", "/guide/universes", undefined, "orbit");
   add("Section", "Doomsday roster", "Confirmed cast and rumored names", "/guide/characters", undefined, "users");
 
   /* FAQ & links */
-  FAQ.forEach((q, i) => add("FAQ", q.q, q.sp ? "Spoiler answer — open to reveal" : faqPlain(q.a), "/faq", `faq-${i + 1}`, "circle-help"));
+  FAQ.forEach((q, i) =>
+    add("FAQ", q.q, faqPlain(q.a), "/faq", `faq-${i + 1}`, "circle-help", q.sp ? "doomsday" : undefined, q.sp ? "Doomsday FAQ" : undefined),
+  );
+  EXPLAINED.forEach((ch) =>
+    add(
+      "Story",
+      ch.title,
+      `${ch.happened} ${ch.matters} ${ch.open} ${ch.next}`,
+      "/doomsday/explained",
+      ch.id,
+      "book-open",
+      "doomsday",
+      "Doomsday explained",
+    ),
+  );
+  FATES.forEach((f) =>
+    add(
+      "Character",
+      `${f.name} after Doomsday`,
+      `${FATE_LABEL[f.status]} · ${f.where} · ${f.summary} Secret Wars: ${f.sequel === "named-on-screen" ? "named on screen" : "not confirmed"}`,
+      "/doomsday/fates",
+      `fate-${f.id}`,
+      "users",
+      "doomsday",
+      "Where is everyone now?",
+    ),
+  );
+  add(
+    "Topic",
+    "Doomsday reviews and box office",
+    `Retrieved ${REVIEW_SNAPSHOT.retrieved}. Tomatometer ${REVIEW_SNAPSHOT.critics.value} is the share of positive reviews, not an average out of 100. Verified audience ${REVIEW_SNAPSHOT.audience.value}. Metacritic ${REVIEW_SNAPSHOT.metacritic.value}. CinemaScore ${REVIEW_SNAPSHOT.cinemascore.value}. Opening day ${REVIEW_SNAPSHOT.openingDay.value}. Worldwide ${REVIEW_SNAPSHOT.worldwide.value}, Saturday evening, not a finished opening weekend.`,
+    "/doomsday/reviews",
+    undefined,
+    "gauge",
+  );
+  AFTER_DOOMSDAY.forEach((ch) =>
+    add("Story", ch.title, ch.paras.join(" "), "/secret-wars", ch.id, "crown", "doomsday", "After Doomsday"),
+  );
+  add(
+    "Story",
+    "Comics and the movie",
+    COMICS_VS_MOVIE.join(" "),
+    "/secret-wars",
+    "compare",
+    "crown",
+    "comics",
+    "Secret Wars comics",
+  );
+  COMICS_STORY.forEach((ch) =>
+    add("Story", ch.title, ch.paras.join(" "), "/secret-wars", ch.id, "crown", "comics", "Secret Wars comics"),
+  );
+  CREDITS.forEach((scene) =>
+    add(
+      "Topic",
+      `Doomsday credits: ${scene.title}`,
+      `${scene.who}. ${scene.body} ${scene.note}`,
+      "/doomsday/explained",
+      scene.id,
+      "film",
+      "doomsday",
+      "Credits scenes",
+    ),
+  );
   LINKS.forEach((l, i) => add("Official link", l.b, `${l.k} — ${l.s}`, "/links", `link-${i}`, "external-link"));
 
   /* MCU Explained */
@@ -150,6 +234,56 @@ function build(): SearchItem[] {
   /* News (hand-written keywords, as in legacy) */
   const news = (title: string, text: string, target: string, icon: string, type = "Latest") =>
     add(type, title, text, "/news", target, icon);
+  news(
+    "Opening day: a record, and a split",
+    "Opening day $180 million, worldwide $533 million Saturday evening, Tomatometer 40 percent, audience 84 percent, CinemaScore B, Metacritic 38, weekend estimates $370 million to $388 million",
+    "news-opening",
+    "gauge",
+  );
+  news(
+    "Secret Wars stays on December 17, 2027",
+    "Kevin Feige, Louis D'Esposito, cameras January 6, Pinewood, Black Panther, young X-Men, Russo all options",
+    "news-sw-date",
+    "crown",
+  );
+  news(
+    "Some Secret Wars footage was shot during Doomsday",
+    "Kevin Feige, New Rockstars, crossboarding, full production new year",
+    "news-sw-footage",
+    "crown",
+  );
+  news(
+    "Russo: all options are on the table",
+    "Anthony Russo, Vanity Fair, Secret Wars date, Feige confident",
+    "news-sw-options",
+    "crown",
+  );
+  news(
+    "Nick Fury missed Doomsday. Jackson expects the next one",
+    "Samuel L. Jackson, Nick Fury, Entertainment Weekly, Secret Wars",
+    "news-fury",
+    "users",
+  );
+  news(
+    "God Emperor Doom will return",
+    "End card, Secret Wars, Stark Solutions, Infinity Vision, Battleworld setup",
+    "news-sw-card",
+    "crown",
+  );
+  news(
+    "One scene is Infinity Vision only",
+    "Disney confirmed to IGN, post-credits, Russo says reviews will not change Secret Wars",
+    "news-iv",
+    "eye",
+  );
+  news(
+    "The film calls him James",
+    "Steve and Peggy's son, trailer said Steven Grant Rogers, Wesley Holloway",
+    "news-james",
+    "users",
+  );
+  news("The yellow lightning is the Odinforce", "Thor, posters, the film names the power", "news-odinforce", "zap");
+  news("Stolen lives means Steve's", "Doom, Peggy, Earth-828, the marketing line", "news-stolen", "crown");
   news("Eleven Doomsday posters, one fight", "Marvel Studios poster set, Nightcrawler, Sentinels, Doombots, Thor yellow lightning, Steve Mjolnir, team-up pairs", "news-posters", "zap");
   news("Magneto goes for Doom's mask", "TV spot, He is extinction, Latveria, Stormbreaker, Latverian Witches", "news-spot", "zap");
   news(
@@ -159,19 +293,19 @@ function build(): SearchItem[] {
     "zap",
   );
   news("The Variety quote on Strange is out of date", "Benedict Cumberbatch, Secret Wars, Brand New Day re-release", "news-strange", "zap");
-  news("Reviews are in: critics are divided", "Rotten Tomatoes score, Metacritic, Variety, IGN, Guardian, IndieWire, critic reviews, is Doomsday good", "news-reviews", "star");
+  news("Marvel did not apologize for releasing Doomsday", "fake apology, Lead Stories, X post, Debunked", "news-fake-apology", "zap");
   news("Runtime: 2h 30m (150 min)", "Rotten Tomatoes listing, Omelete report, how long is Doomsday", "news-runtime", "clock");
   news("Release: Dec 16 in many countries, Dec 18 in the US", "UK 6am screenings, Japan December 18, some markets December 17, Marvel.com US date", "news-release", "calendar");
-  news("World premiere streamed Monday, December 14", "Intuit Dome, green carpet, Disney+ YouTube TikTok, 6pm PT 9pm ET, Los Angeles", "news-premiere", "calendar");
+  news("The premiere already happened", "Intuit Dome, December 14, green carpet, Disney+ YouTube TikTok", "news-premiere", "calendar");
   news("Doom and Sue Storm have a history", "Robert Downey Jr., Vanessa Kirby, Pedro Pascal, London press, Fantastic Four", "news-sue", "zap");
   news("Did you do this, Victor?", "official clip, Doom questioned by an old friend, unnamed", "news-victor", "zap");
   news("Thor's speech and Bucky's joke", "written the day before, New Avengers, Sebastian Stan, Chris Hemsworth", "news-tour", "users");
-  news("They've stopped cutting Doomsday", "Anthony Russo, picture locked, additional photography, September 2025 wrap", "news-locked", "clock");
+  news("The cut was locked before release", "Anthony Russo, picture locked, additional photography, September 2025 wrap", "news-locked", "clock");
   news("There is one Victor von Doom", "Joe Russo, Cillian Murphy theory, Robert Downey Jr. is the only Doom", "news-one-doom", "crown");
   news("Feige: the Avengers are back together", "Empire interview, Sam Wilson leads the team, Captain America", "news-feige", "users");
   news("The Hulk is in Doomsday", "Mark Ruffalo, Bruce Banner, Hollywood Reporter", "news-hulk", "zap");
   news("Endgame: Encore now on Disney+", "new scenes, post-credits scene, Loki, Owen Wilson", "news-encore", "tv");
-  news("Box office: eyeing a $1B+ opening", "presales, tracking, record opening weekend", "news-boxoffice", "zap");
+  news("The $1 billion opening was a forecast", "presales $240 million, opening day $180 million, weekend projection $370 million, Brand New Day $360 million", "news-boxoffice", "zap");
   news(
     "VisionQuest finale post-credits scene (spoiler)",
     "Episode 8 “Forever” — the scene that sets up Avengers: Doomsday. Wanda, Doctor Doom, Scarlet Witch",
@@ -179,12 +313,12 @@ function build(): SearchItem[] {
     "zap",
   );
   news("How VisionQuest ended (recap)", "Ultron, Jocasta, The Client, Tommy, Billy, Vision revived, Ultron post-credits", "news-finale", "tv");
-  news("Thor yellow lightning / Odinforce", "Shanghai billboard and the new posters; Steve holds Mjolnir", "rumor-thor", "zap", "Rumor");
+  news("Yellow lightning was the Odinforce", "Shanghai billboard and the posters; the film names the power", "rumor-thor", "zap", "Debunked");
   news("Anthony Mackie name-drops Paul Bettany", "Vision in Doomsday?", "rumor-vision", "zap", "Rumor");
   news("Stitch Cosbi toys: Scarlet Witch, Thanos, Ghost Rider", "Hot Toys Doomsday collectibles", "rumor-stitch", "zap", "Rumor");
-  news("Kate Bishop is back", "Hailee Steinfeld confirmed, Cassie Lang, Kamala Khan not confirmed", "news-kate", "users");
+  news("Kate Bishop is back", "Hailee Steinfeld, Cassie Lang, Kamala Khan is in the movie", "news-kate", "users");
   news("PG-13 with bloody images", "MPA rating, violence, language", "news-rating", "zap");
-  news("Presales past $50 million", "Disney CFO Hugh Johnston, advance sales, premium formats", "news-presales", "zap");
+  news("Domestic presales reached $240 million", "Hollywood Reporter, Hugh Johnston $50 million was three months out", "news-presales", "zap");
   news("Endgame Encore: Loki, Banner, incursions", "Earth-1127, 3000 incursions, Doom collects Banner", "news-encore-tva", "tv");
   news("Doom is not a Tony Stark variant", "Kevin Feige, Victor von Doom", "news-doom-tony", "crown");
 

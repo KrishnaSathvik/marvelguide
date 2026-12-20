@@ -9,6 +9,7 @@ const TAGS: Record<string, [string, string]> = {
   canon: ["canon", "Canon"],
   soft: ["soft", "Soft canon"],
   theory: ["theory", "Theory"],
+  report: ["report", "Report"],
   edit: ["edit", "Editorial"],
   rumor: ["rumor", "Rumor"],
   connected: ["soft", "Connected"],

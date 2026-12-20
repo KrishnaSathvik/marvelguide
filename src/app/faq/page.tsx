@@ -7,12 +7,11 @@ import { Spoiler } from "@/components/Spoiler";
 import { FAQ } from "@/content";
 import { faqParts, faqPlain, isFaqLink, type FaqPart } from "@/lib/faq";
 import { Reveal } from "@/components/Reveal";
-import { Pager } from "@/components/ui";
 
 export const metadata: Metadata = pageMeta({
   title: "Avengers: Doomsday FAQ",
   description:
-    "Answers fans ask before Avengers: Doomsday, including what to watch and whether Doctor Doom is a Tony Stark variant.",
+    "Answers about Avengers: Doomsday and the road to Secret Wars.",
   path: "/faq",
 });
 
@@ -21,7 +20,7 @@ const groups = [...new Set(FAQ.map((q) => q.g))];
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: FAQ.map((q) => ({
+  mainEntity: FAQ.filter((q) => !q.sp).map((q) => ({
     "@type": "Question",
     name: q.q,
     acceptedAnswer: { "@type": "Answer", text: faqPlain(q.a) },
@@ -71,13 +70,11 @@ export default function FaqPage() {
             Your questions, <span className="r">answered</span>
           </h1>
           <p className="lede rv">
-            The things fans keep asking on Reddit and social media before Doomsday, answered with what Marvel has
-            actually said.
+            Doomsday is out. These are the questions people are asking now, including what the film left for Secret Wars.
           </p>
           <div id="qas">
             <FaqAnswers />
           </div>
-          <Pager prev={{ href: "/news", title: "News" }} next={{ href: "/links", title: "Official links" }} />
         </div>
       </section>
     </main>
@@ -122,7 +119,7 @@ function Answer({ q, seen }: { q: (typeof FAQ)[number]; seen: Set<string> }) {
   const links = parts.filter(isFaqLink).filter((part) => firstTime(seen, part.href));
   return (
     <>
-      <Spoiler style={{ margin: "14px 18px 16px" }}>
+      <Spoiler kind="doomsday" style={{ margin: "14px 18px 16px" }}>
         <p style={{ padding: 0 }}>{faqPlain(q.a)}</p>
       </Spoiler>
       {links.length > 0 && (

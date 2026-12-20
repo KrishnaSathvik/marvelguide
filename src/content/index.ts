@@ -44,6 +44,8 @@ export type WatchItem = {
   ch: string[];
   link?: string;
   lt?: string;
+  /** Shown in place of a runtime, for a film that is in theaters or not out yet. */
+  when?: string;
 };
 export const WATCH = WATCH_ as WatchItem[];
 export const OFFICIAL = OFFICIAL_ as string[];
@@ -80,6 +82,8 @@ export type RosterCard = {
   rm?: number;
   /** Set up on screen (canon tease) but not on Marvel's official cast list. */
   tz?: number;
+  /** In the film. Used for names that were rumored before release. No fate. */
+  inf?: number;
 };
 export const CH = CH_ as RosterCard[];
 
@@ -169,7 +173,7 @@ import NEWS_ from "@data/site/NEWS.json";
 export type NewsPara = string | { label: string; text: string; tag?: string };
 export type NewsItem = {
   id: string;
-  section: "latest" | "trailer" | "visionquest" | "encore" | "crisis" | "rumors" | "debunked" | "release";
+  section: "latest" | "secretwars" | "trailer" | "visionquest" | "encore" | "crisis" | "rumors" | "debunked" | "release";
   /** Dateline label, e.g. "The Hollywood Reporter" or "Release plan". Cards carry no dates (owner's call). */
   source: string;
   tag: "Official" | "Canon" | "Confirmed" | "Report" | "Unconfirmed" | "Rumor" | "Theory" | "Debunked";

@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test": "node --experimental-strip-types --import ./scripts/register-ts.mjs --test src/lib/spoiler-prefs.test.ts src/lib/chat/retrieve.test.ts",
     "import-images": "node --env-file=.env.local scripts/import-images.mjs"
   },
   "dependencies": {
