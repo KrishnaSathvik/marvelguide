@@ -49,7 +49,7 @@ export default function ExplainedPage() {
           <h2 className="h3" id="credits">
             Credits scenes
           </h2>
-          <p className="lede">A dedication, then two scenes. The dinosaur shot only played in some theaters.</p>
+          <p className="lede">A dedication, then two scenes. Opening weekend kept the dinosaur shot on Infinity Vision. On December 21 Disney told theaters it can play on standard screens too.</p>
           <div className="grid g2">
             {CREDITS.map((scene) => (
               <article key={scene.id} id={scene.id} className="box">

@@ -130,7 +130,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "He tears the mask off, sees Stark's face, hesitates, and Doom puts a hole through his chest. He dissolves into gold sparks. The film treats that as death, with a glimpse of Love as he goes. Another Thor, or this one, can still be in Secret Wars. The film does not say.",
+      "He tears the mask off, sees Stark's face, hesitates, and Doom puts a hole through his chest. He dissolves into gold sparks. The film treats that as death, with a glimpse of Love as he goes. Marvel's Thor Instagram account lists Valhalla. That is official marketing, not a resurrection in the film. Another Thor, or this one, can still be in Secret Wars. The film does not say.",
   },
   {
     id: "loki",
@@ -141,7 +141,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Dead before Steve and Thor arrive. The World Heart, the thing holding the branches of the World Tree in place, has been ripped out of his chest. The TVA around the tree is already wrecked.",
+      "Dead before Steve and Thor arrive. The World Heart, the thing holding the branches of the World Tree in place, has been ripped out of his chest. The TVA around the tree is already wrecked. Marvel's Loki Instagram account lists Valhalla. That is official marketing, not a resurrection in the film.",
   },
   {
     id: "scott",
@@ -151,7 +151,8 @@ export const FATES: Fate[] = [
     status: "deceased",
     sequel: "unconfirmed",
     certainty: "mcu-canon",
-    summary: "He shrinks into the cannon, pulls the plug as it fires, and dies in the blast. Cassie hears the goodbye.",
+    summary:
+      "He shrinks into the cannon, pulls the plug as it fires, and dies in the blast. Cassie hears the goodbye. Marvel's Ant-Man Instagram account carries “Always eat your cake, don't put it off.” That is official marketing, not a hint that he survived.",
   },
   {
     id: "beast",
@@ -481,7 +482,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "The Ten Rings give out while he, Magneto, and Namor try to hold the planets apart. Nobody shows them dying. Outlets have guessed the collision kills them. The film does not.",
+      "The Ten Rings give out while he, Magneto, and Namor try to hold the planets apart. Nobody shows them dying. Outlets have guessed the collision kills them. The film does not. Marvel's Shang-Chi Instagram account lists Battleworld. That is official marketing, not a movie confirmation that he is there.",
   },
   {
     id: "magneto",
@@ -531,7 +532,8 @@ export const FATES: Fate[] = [
     status: "unknown",
     sequel: "unconfirmed",
     certainty: "mcu-canon",
-    summary: "She is with Kate and Cassie when Scott calls. She is not shown again before the collision. Missing is not the same as dead.",
+    summary:
+      "She is with Kate and Cassie when Scott calls. She is not shown again before the collision. Missing is not the same as dead. Marvel's Ms. Marvel Instagram account lists Battleworld. That is official marketing, not a movie confirmation that she is there.",
   },
   {
     id: "love",
@@ -562,6 +564,26 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary: "In the film with Attuma. Not shown after the cannon is destroyed.",
+  },
+  {
+    id: "hawkeye",
+    name: "Hawkeye",
+    where: "Not shown in Doomsday",
+    status: "unknown",
+    sequel: "unconfirmed",
+    certainty: "official",
+    summary:
+      "Clint Barton is not in the film. Marvel's Hawkeye Instagram account lists Battleworld. That is official marketing, not a movie appearance.",
+  },
+  {
+    id: "natasha",
+    name: "Black Widow",
+    where: "Natasha Romanoff brand account",
+    status: "unknown",
+    sequel: "unconfirmed",
+    certainty: "official",
+    summary:
+      "This is Natasha Romanoff's brand account, not Yelena. Natasha died on Vormir in Endgame. The Instagram location says Battleworld. That is official marketing, not a sign she is alive, and not a Doomsday appearance.",
   },
 ];
 
@@ -658,10 +680,10 @@ export const EXPLAINED: ExplainedChapter[] = [
     id: "setup",
     title: "The setup for Secret Wars",
     happened:
-      "The credits dedicate the film to Patrick Stewart, then bring the opening pod down in a rocky valley. The hull says Stark Solutions. Tony Stark opens his eyes. Infinity Vision screenings add a further scene: a Red Hulk with a mohawk on a tyrannosaur, and an army of Red Hulks on dinosaurs. The last card says God Emperor Doom will return in Avengers: Secret Wars.",
+      "The credits dedicate the film to Patrick Stewart, then bring the opening pod down in a rocky valley. The hull says Stark Solutions. Tony Stark opens his eyes. A further scene shows a Red Hulk with a mohawk on a tyrannosaur, and an army of Red Hulks on dinosaurs. Opening weekend kept that shot on Infinity Vision screens. On December 21 Disney told theaters it can play on standard screens too. The last card says God Emperor Doom will return in Avengers: Secret Wars.",
     matters:
       "The sequel's two new pieces are a Stark who was not in the war, and a Hulk territory the comics-reading audience will recognize. Neither is explained.",
-    who: "The Stark variant, Doom, and the Red Hulks in the exclusive scene.",
+    who: "The Stark variant, Doom, and the Red Hulks in the extra credits scene.",
     open: "Whether that Tony knows he is a variant. Whether any of those Hulks is Thaddeus Ross. Whether the multiverse comes back. Kevin Feige has called Secret Wars a transition into a new era of Marvel films in 2028. That is not a promise of a reboot, and it is not a plot.",
     next: "December 17, 2027. Until then, those questions are what's left.",
   },
@@ -695,37 +717,37 @@ export const CREDITS: CreditScene[] = [
     title: "The Infinity Vision scene",
     who: "Red Hulks in a jungle",
     body: "Some premium screens add one more shot: a tyrannosaur's eye, then a Red Hulk with a mohawk riding it, then more Red Hulks on dinosaurs. Reed has already named the Savage Land. The 2015 Planet Hulk tie-in puts a gladiator story next to a land of Hulks and dinosaurs. The resemblance is strong. It does not mean that tie-in will be adapted, and it does not identify Ross.",
-    note: "Reported as an Infinity Vision exclusive, so a lot of audiences did not get this scene.",
+    note: "Opened as an Infinity Vision exclusive. On December 21 Disney told theaters the scene can play on standard screens too.",
   },
 ];
 
 export const REVIEW_SNAPSHOT = {
-  retrieved: "December 19, 2026",
-  asOf: "Saturday evening. Saturday grosses are not in, and the opening weekend is not finished",
+  retrieved: "December 21, 2026",
+  asOf: "Monday evening. Opening weekend is in",
   critics: {
     label: "Tomatometer",
-    value: "40%",
-    detail: "303 reviews. This is the share of reviews counted positive, not an average score out of 100.",
+    value: "39%",
+    detail: "348 reviews. This is the share of reviews counted positive, not an average score out of 100.",
     href: "https://www.rottentomatoes.com/m/avengers_doomsday",
     source: "Rotten Tomatoes",
   },
   audience: {
     label: "Verified audience",
-    value: "84%",
-    detail: "10,000+ ratings on Rotten Tomatoes.",
+    value: "82%",
+    detail: "25,000+ ratings on Rotten Tomatoes.",
     href: "https://www.rottentomatoes.com/m/avengers_doomsday",
     source: "Rotten Tomatoes",
   },
   metacritic: {
     label: "Metacritic",
     value: "38",
-    detail: "Out of 100, from 57 critics.",
+    detail: "Out of 100, from 58 critics.",
     href: "https://www.metacritic.com/movie/avengers-doomsday/",
     source: "Metacritic",
   },
   gap: {
     label: "Critics vs audience",
-    value: "44",
+    value: "43",
     detail: "Points between the Tomatometer and the verified audience score.",
   },
   cinemascore: {
@@ -767,23 +789,24 @@ export const REVIEW_SNAPSHOT = {
   },
   international: {
     label: "International",
-    value: "$353 million",
-    detail: "Running overseas total before Saturday is counted. Already inside the top 10 international openings.",
+    value: "$612.2 million",
+    detail: "Disney's Monday figure, after an extra $2.2 million overseas. Sunday's estimate was $610 million.",
     href: "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
     source: "Deadline",
   },
   worldwide: {
     label: "Worldwide",
-    value: "$533 million",
-    detail: "Saturday evening: $180 million domestic and $353 million overseas. Saturday and Sunday actuals are not in yet.",
+    value: "$977.2 million",
+    detail:
+      "Second-biggest global opening ever, behind Endgame's $1.22 billion and ahead of Brand New Day's $932 million. Deadline expected the film to pass $1 billion by the end of Monday.",
     href: "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
     source: "Deadline",
   },
   weekend: {
-    label: "Weekend projection",
-    value: "$370 million+",
+    label: "Opening weekend",
+    value: "$365 million",
     detail:
-      "Deadline's Saturday call is still $370 million or more, a record domestic opening ahead of Brand New Day's $360 million. Later Saturday estimates moved higher: The New York Times about $380 million, The Numbers $388 million, Page Six $388 million. Those are estimates. Studio figures land Sunday.",
+      "Biggest domestic opening ever, ahead of Brand New Day's $360 million. Sunday was $85 million. Dune: Part Three opened to $78 million the same weekend.",
     href: "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
     source: "Deadline",
   },

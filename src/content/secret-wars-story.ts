@@ -52,14 +52,14 @@ export const AFTER_DOOMSDAY: StoryChapter[] = [
     title: "What the credits add",
     paras: [
       "The credits open with a dedication to Patrick Stewart. Then the ship from the first scene crash-lands on the new world. The side says Stark Solutions. Tony Stark opens his eyes. This is not the Tony who died in Endgame. One report says the distress call came from Earth-1438. That number is hard to hear, so treat it as a report.",
-      "Some Infinity Vision screens get one more shot: Red Hulks riding dinosaurs. Standard showings do not include it. Reed already named the Savage Land. The extra scene is the first look at that corner of the planet.",
+      "The extra credits shot is Red Hulks riding dinosaurs. Opening weekend kept it on Infinity Vision screens. On December 21 Disney told theaters it can play on standard screens too. Reed already named the Savage Land. The extra scene is the first look at that corner of the planet.",
     ],
   },
   {
     id: "leads",
     title: "How this leads to Secret Wars",
     paras: [
-      "Doomsday is the collapse. Secret Wars is the movie set on what Doom built from the wreckage. The date is still December 17, 2027. Kevin Feige has said the studio has already started work and that the movie comes out next year. He also told New Rockstars that some Secret Wars shots were captured during Doomsday, and that full production starts at the top of the new year. Producer Louis D'Esposito, at a London fan event, put the camera start at January 6, with prep already underway at Pinewood. That January date is a report, not a Marvel.com posting. Anthony Russo, asked whether December 2027 is realistic, said all options are on the table. Feige has said he is confident the movie makes the date.",
+      "Doomsday is the collapse. Secret Wars is the movie set on what Doom built from the wreckage. The date is still December 17, 2027. Kevin Feige has said the studio has already started work and that the movie comes out next year. He also told New Rockstars that some Secret Wars shots were captured during Doomsday, and that full production starts at the top of the new year. After opening weekend, Variety reported Joe Russo saying they have not shot a frame of Secret Wars, and that production is set to begin in London in the new year. Those two comments do not match. Producer Louis D'Esposito, at a London fan event, put the camera start at January 6, with prep already underway at Pinewood. That January date is a report, not a Marvel.com posting. Anthony Russo, asked whether December 2027 is realistic, said all options are on the table. Feige has said he is confident the movie makes the date.",
       "The open questions are the story. Who still remembers the old worlds? Steve is shown remembering. The Tony who lands in the credits is the other obvious candidate, and the movie does not say what he knows. Can the rewritten memories break? Where did the collected heroes go? What are Avalon, the Savage Land, and Helios once the camera stays there?",
       "Fans are already tying Steve's arena and the Red Hulks to the 2015 Planet Hulk comic, where a Captain America fights for the Red King. That is a theory. Marvel has not said Secret Wars will follow that comic.",
     ],

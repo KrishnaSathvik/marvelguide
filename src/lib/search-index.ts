@@ -143,7 +143,7 @@ function build(): SearchItem[] {
   add(
     "Topic",
     "Doomsday reviews and box office",
-    `Retrieved ${REVIEW_SNAPSHOT.retrieved}. Tomatometer ${REVIEW_SNAPSHOT.critics.value} is the share of positive reviews, not an average out of 100. Verified audience ${REVIEW_SNAPSHOT.audience.value}. Metacritic ${REVIEW_SNAPSHOT.metacritic.value}. CinemaScore ${REVIEW_SNAPSHOT.cinemascore.value}. Opening day ${REVIEW_SNAPSHOT.openingDay.value}. Worldwide ${REVIEW_SNAPSHOT.worldwide.value}, Saturday evening, not a finished opening weekend.`,
+    `Retrieved ${REVIEW_SNAPSHOT.retrieved}. Tomatometer ${REVIEW_SNAPSHOT.critics.value} is the share of positive reviews, not an average out of 100. Verified audience ${REVIEW_SNAPSHOT.audience.value}. Metacritic ${REVIEW_SNAPSHOT.metacritic.value}. CinemaScore ${REVIEW_SNAPSHOT.cinemascore.value}. Opening weekend ${REVIEW_SNAPSHOT.weekend.value} domestic. Worldwide ${REVIEW_SNAPSHOT.worldwide.value}.`,
     "/doomsday/reviews",
     undefined,
     "gauge",
@@ -235,10 +235,16 @@ function build(): SearchItem[] {
   const news = (title: string, text: string, target: string, icon: string, type = "Latest") =>
     add(type, title, text, "/news", target, icon);
   news(
-    "Opening day: a record, and a split",
-    "Opening day $180 million, worldwide $533 million Saturday evening, Tomatometer 40 percent, audience 84 percent, CinemaScore B, Metacritic 38, weekend estimates $370 million to $388 million",
+    "Opening weekend: a record, and a split",
+    "Opening weekend $365 million domestic, $977.2 million worldwide, Tomatometer 39 percent, audience 82 percent, CinemaScore B, Metacritic 38",
     "news-opening",
     "gauge",
+  );
+  news(
+    "Feige thanked the theaters. The Russos thanked the crowd",
+    "Kevin Feige, Russo brothers, exhibition, theater workers, Dune Part Three",
+    "news-thanks",
+    "users",
   );
   news(
     "Secret Wars stays on December 17, 2027",
@@ -271,8 +277,14 @@ function build(): SearchItem[] {
     "crown",
   );
   news(
-    "One scene is Infinity Vision only",
-    "Disney confirmed to IGN, post-credits, Russo says reviews will not change Secret Wars",
+    "Marvel's accounts moved to Battleworld",
+    "Instagram, ALL HAIL GOD EMPEROR DOOM, Battleworld, Valhalla, Thor, Loki, Ant-Man, Hawkeye, Black Widow, Natasha, Shang-Chi, Ms. Marvel",
+    "news-ig",
+    "crown",
+  );
+  news(
+    "The extra scene is now on every screen",
+    "Infinity Vision exclusive, Disney heard the fans, post-credits, Red Hulks, standard screens",
     "news-iv",
     "eye",
   );
@@ -305,7 +317,7 @@ function build(): SearchItem[] {
   news("Feige: the Avengers are back together", "Empire interview, Sam Wilson leads the team, Captain America", "news-feige", "users");
   news("The Hulk is in Doomsday", "Mark Ruffalo, Bruce Banner, Hollywood Reporter", "news-hulk", "zap");
   news("Endgame: Encore now on Disney+", "new scenes, post-credits scene, Loki, Owen Wilson", "news-encore", "tv");
-  news("The $1 billion opening was a forecast", "presales $240 million, opening day $180 million, weekend projection $370 million, Brand New Day $360 million", "news-boxoffice", "zap");
+  news("The $400 million weekend did not happen", "forecast $400 million domestic, actual $365 million, $977.2 million worldwide, Brand New Day $360 million", "news-boxoffice", "zap");
   news(
     "VisionQuest finale post-credits scene (spoiler)",
     "Episode 8 “Forever” — the scene that sets up Avengers: Doomsday. Wanda, Doctor Doom, Scarlet Witch",

@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata: Metadata = pageMeta({
   title: "Avengers: Doomsday Reviews and Box Office",
   description:
-    "Saturday evening snapshot of Avengers: Doomsday reviews and box office: Tomatometer, audience, CinemaScore, opening day, and the unfinished weekend. Dated December 19, 2026.",
+    "December 21 snapshot of Avengers: Doomsday reviews and box office: Tomatometer, audience, CinemaScore, and the finished opening weekend.",
   path: "/doomsday/reviews",
 });
 
@@ -40,7 +40,7 @@ export default function ReviewsPage() {
             kicker={SNAP.retrieved}
             title="Reviews and"
             accent="box office"
-            lede={`${SNAP.asOf}. These numbers will change as the weekend fills in.`}
+            lede={`${SNAP.asOf}. Review scores still move.`}
           />
           <div className="statgrid">
             {cards.map((card) => (

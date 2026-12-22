@@ -9,7 +9,7 @@ import { NEWS, type NewsItem } from "@/content";
 export const metadata: Metadata = pageMeta({
   title: "News",
   description:
-    "Sourced reports on opening weekend, what Doomsday left for Secret Wars, and the claims that did not hold.",
+    "Sourced reports on the finished opening weekend, what Doomsday left for Secret Wars, and the claims that did not hold.",
   path: "/news",
 });
 
@@ -18,6 +18,7 @@ const section = (s: NewsItem["section"]) => NEWS.filter((n) => n.section === s);
 const RELEASE_ORDER = [
   "news-opening",
   "news-boxoffice",
+  "news-thanks",
   "news-presales",
   "news-runtime",
   "news-release",

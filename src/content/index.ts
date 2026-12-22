@@ -181,6 +181,8 @@ export type NewsItem = {
   body: NewsPara[];
   spoiler?: NewsPara[];
   spoilerList?: string[];
+  /** Cropped profile headers, shown with the spoiler text. */
+  images?: { src: string; alt: string; w: number; h: number }[];
   big?: boolean;
   links: { name: string; url: string }[];
 };

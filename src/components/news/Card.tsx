@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Spoiler } from "@/components/Spoiler";
@@ -57,11 +58,20 @@ export function Card({ n }: { n: NewsItem }) {
       {n.body.map((p, i) => (
         <Para key={i} p={p} />
       ))}
-      {n.spoiler && (
+      {(n.spoiler || n.images) && (
         <Spoiler>
-          {n.spoiler.map((p, i) => (
+          {n.spoiler?.map((p, i) => (
             <Para key={i} p={p} />
           ))}
+          {n.images && (
+            <div className="ig-grid">
+              {n.images.map((img) => (
+                <figure key={img.src}>
+                  <Image src={img.src} alt={img.alt} width={img.w} height={img.h} sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" />
+                </figure>
+              ))}
+            </div>
+          )}
         </Spoiler>
       )}
       {n.spoilerList && (

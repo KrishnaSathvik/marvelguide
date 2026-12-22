@@ -2,14 +2,14 @@
  {
   "id": "news-opening",
   "section": "release",
-  "source": "December 19, 2026",
+  "source": "December 21, 2026",
   "tag": "Report",
   "big": true,
-  "title": "Opening day: a record, and a split",
+  "title": "Opening weekend: a record, and a split",
   "body": [
-   "Deadline says Avengers: Doomsday took $180 million on its domestic opening day, including $75 million in Thursday previews. That beats Spider-Man: Brand New Day's $169.8 million. TheWrap says Friday alone was $105 million from 4,020 theaters, the first opening Friday over $100 million.",
-   "By Saturday evening, Deadline still had $353 million overseas and $533 million worldwide. Saturday grosses were not in. Deadline's Saturday call is still a domestic weekend of $370 million or more, which would pass Brand New Day's $360 million. Later Saturday estimates moved higher: The New York Times about $380 million, The Numbers $388 million, Page Six $388 million. Those are estimates. Studio figures land Sunday.",
-   "Rotten Tomatoes had 40% of 303 reviews counted positive, and 84% from verified audiences. Metacritic was 38 out of 100. The Hollywood Reporter reports a B CinemaScore, the first Avengers film below an A. Deadline's PostTrak is 3 stars and 62% definite recommend. The Tomatometer is a share of positive reviews, not an average. Scores will move. The dated snapshot is on the reviews tracker."
+   "Disney says Avengers: Doomsday opened to $365 million in North America, the biggest domestic opening ever, ahead of Spider-Man: Brand New Day's $360 million. Sunday was $85 million. Opening day was still $180 million, including $75 million in Thursday previews.",
+   "On Monday morning Disney raised the worldwide opening to $977.2 million, with $612.2 million overseas. That is the second-biggest global opening ever, behind Endgame's $1.22 billion and ahead of Brand New Day's $932 million. Deadline expected the film to pass $1 billion by the end of Monday.",
+   "Rotten Tomatoes had 39% of 348 reviews counted positive, and 82% from verified audiences. Metacritic was 38 out of 100 from 58 critics. The Hollywood Reporter reports a B CinemaScore, the first Avengers film below an A. Deadline's PostTrak is 3 stars and 62% definite recommend. The Tomatometer is a share of positive reviews, not an average. Scores will move. The dated snapshot is on the reviews tracker."
   ],
   "links": [
    {
@@ -25,24 +25,33 @@
     "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
    },
    {
-    "name": "TheWrap",
-    "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-100-million-plus-box-office-friday/"
-   },
-   {
-    "name": "The Numbers",
-    "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
-   },
-   {
-    "name": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
-   },
-   {
-    "name": "Page Six",
-    "url": "https://pagesix.com/2026/12/19/entertainment/avengers-doomsday-shatters-box-office-record-with-180m-opening-day"
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/"
    },
    {
     "name": "Rotten Tomatoes",
     "url": "https://www.rottentomatoes.com/m/avengers_doomsday"
+   },
+   {
+    "name": "Metacritic",
+    "url": "https://www.metacritic.com/movie/avengers-doomsday/"
+   }
+  ]
+ },
+ {
+  "id": "news-thanks",
+  "section": "release",
+  "source": "Deadline",
+  "tag": "Report",
+  "title": "Feige thanked the theaters. The Russos thanked the crowd",
+  "body": [
+   "After the weekend, Kevin Feige thanked the people who bought tickets, the exhibition partners, and the theater staff. He called those workers “the heroes behind the scenes,” and he congratulated Dune: Part Three. Deadline carried the statement.",
+   "Joe and Anthony Russo said the weekend belonged to the audience. They thanked Marvel, Disney, and the theaters, and they said they were grateful to hold the opening record again “for a little while.”"
+  ],
+  "links": [
+   {
+    "name": "Deadline",
+    "url": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/"
    }
   ]
  },
@@ -55,7 +64,7 @@
   "title": "Secret Wars stays on December 17, 2027",
   "body": [
    "Avengers: Secret Wars is still dated December 17, 2027. Marvel.com still lists that date. Kevin Feige told reporters in Seoul that Marvel has already started work and that the movie comes out next year. SuperHeroHype carried those comments.",
-   "At a London fan event, producer Louis D'Esposito said principal photography starts January 6, with crews already preparing at Pinewood in England. Feige later told New Rockstars that some Secret Wars shots were captured during Doomsday, and that full production starts at the top of the new year. Anthony Russo, asked whether December 2027 is realistic, said all options are on the table. Feige has said he is confident the movie makes the date. None of those comments move the posted date.",
+   "At a London fan event, producer Louis D'Esposito said principal photography starts January 6, with crews already preparing at Pinewood in England. Feige later told New Rockstars that some Secret Wars shots were captured during Doomsday, and that full production starts at the top of the new year. After opening weekend, Variety reported Joe Russo saying they have not shot a frame of Secret Wars, and that production is set to begin in London in the new year. Those two comments do not match. Anthony Russo, asked whether December 2027 is realistic, said all options are on the table. Feige has said he is confident the movie makes the date. None of those comments move the posted date.",
    "The same Seoul report has Feige mentioning what he is lining up after the Multiverse Saga: a Black Panther continuation with Ryan Coogler, and a new X-Men film with a young cast. That is a report, not a slate page on Marvel.com."
   ],
   "links": [
@@ -74,6 +83,10 @@
    {
     "name": "Marvel.com",
     "url": "https://www.marvel.com/movies/avengers-secret-wars"
+   },
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/"
    }
   ]
  },
@@ -166,13 +179,66 @@
   ]
  },
  {
+  "id": "news-ig",
+  "section": "secretwars",
+  "source": "Marvel Instagram",
+  "tag": "Official",
+  "big": true,
+  "title": "Marvel's accounts moved to Battleworld",
+  "body": [
+   "On December 21 a set of official Marvel Instagram accounts wiped their posts. The bios now say “ALL HAIL GOD EMPEROR DOOM.” That is Marvel's own campaign for Secret Wars, not a leak."
+  ],
+  "spoiler": [
+   "Most of those accounts list the location as Battleworld. Gizmodo and USA Today name Captain America, Black Widow, Deadpool, Wolverine, Shang-Chi, Captain Marvel, Ms. Marvel, Black Panther, Hawkeye, Doctor Strange, the Fantastic Four, the X-Men, and WandaVision among them.",
+   "The Black Widow account is Natasha Romanoff's brand page. That Battleworld pin is not a sign she is alive, and it is separate from Yelena.",
+   "Thor and Loki list Valhalla. Ant-Man has no location, and the account carries “Always eat your cake, don't put it off.” The Avengers, Spider-Man, Guardians of the Galaxy, and Eternals accounts were still unchanged when those write-ups went up. A marketing change is not a cast list, and it does not by itself confirm a death or a return."
+  ],
+  "images": [
+   { "src": "/ig/officialcaptainamerica.png", "alt": "Captain America Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 899, "h": 337 },
+   { "src": "/ig/black.widow.png", "alt": "Black Widow Instagram profile, Natasha Romanoff brand account: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 766, "h": 337 },
+   { "src": "/ig/deadpool.png", "alt": "Deadpool Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 766, "h": 337 },
+   { "src": "/ig/officialwolverine.png", "alt": "Wolverine Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 766, "h": 337 },
+   { "src": "/ig/shangchi.png", "alt": "Shang-Chi Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 782, "h": 337 },
+   { "src": "/ig/captainmarvelofficial.png", "alt": "Captain Marvel Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 872, "h": 337 },
+   { "src": "/ig/msmarvelofficial.png", "alt": "Ms. Marvel Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 782, "h": 337 },
+   { "src": "/ig/blackpanther.png", "alt": "Black Panther Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 761, "h": 337 },
+   { "src": "/ig/hawkeyeofficial.png", "alt": "Hawkeye Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 782, "h": 337 },
+   { "src": "/ig/doctorstrangeofficial.png", "alt": "Doctor Strange Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 872, "h": 348 },
+   { "src": "/ig/fantasticfour.png", "alt": "Fantastic Four Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 766, "h": 337 },
+   { "src": "/ig/xmenofficial.png", "alt": "X-Men Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 777, "h": 337 },
+   { "src": "/ig/wandavision.png", "alt": "WandaVision Instagram profile: ALL HAIL GOD EMPEROR DOOM, Battleworld", "w": 766, "h": 337 },
+   { "src": "/ig/thorofficial.png", "alt": "Thor Instagram profile: Valhalla", "w": 765, "h": 310 },
+   { "src": "/ig/officialloki.png", "alt": "Loki Instagram profile: Valhalla", "w": 775, "h": 300 },
+   { "src": "/ig/antmanofficial.png", "alt": "Ant-Man Instagram profile: Always eat your cake, don't put it off.", "w": 765, "h": 300 }
+  ],
+  "links": [
+   {
+    "name": "Gizmodo",
+    "url": "https://gizmodo.com/avengers-secret-wars-has-invaded-marvels-instagram-accounts-2000854898"
+   },
+   {
+    "name": "USA Today",
+    "url": "https://ftw.usatoday.com/story/entertainment/pop-culture/2026/12/21/avengers-instagram-doomsday-battleworld-valhalla/93336784007"
+   },
+   {
+    "name": "ComicBook.com",
+    "url": "https://comicbook.com/movies/news/marvel-officially-drops-major-secret-wars-reveal-with-5-terrifying-words"
+   },
+   {
+    "name": "Captain America on Instagram",
+    "url": "https://www.instagram.com/officialcaptainamerica/"
+   }
+  ]
+ },
+ {
   "id": "news-iv",
   "section": "secretwars",
-  "source": "Disney, via IGN",
+  "source": "Disney, via The Hollywood Reporter",
   "tag": "Report",
-  "title": "One scene is Infinity Vision only",
+  "title": "The extra scene is now on every screen",
   "body": [
-   "Disney confirmed to IGN that the extra post-credits scene plays in Infinity Vision screenings only. A standard ticket does not include it.",
+   "Opening weekend kept the extra post-credits scene on Infinity Vision screens. A standard ticket did not include it. After fans pushed back, Disney told theaters on December 21 that the scene can play on standard screens too.",
+   "Disney's Andrew Cripps told The Hollywood Reporter, “We've heard the fans.” Deadline saw the exhibitor note: the scene would go out unencrypted, and theaters should put it on as soon as it arrived. Some houses may still be waiting on that file.",
    "Joe and Anthony Russo have said this weekend's reactions will not change the direction of Secret Wars. IGN reported that as well. The sequel is already the movie they planned, not a cut they will recut from the reviews."
   ],
   "spoiler": [
@@ -180,12 +246,20 @@
   ],
   "links": [
    {
-    "name": "IGN",
-    "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only"
+    "name": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/"
    },
    {
-    "name": "IGN, on Secret Wars",
-    "url": "https://www.ign.com/articles/avengers-doomsday-reactions-wont-change-secret-wars-because-directors-know-where-the-controversy-will-lie"
+    "name": "Deadline",
+    "url": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/"
+   },
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/"
+   },
+   {
+    "name": "IGN, original exclusive",
+    "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only"
    }
   ]
  },
@@ -546,19 +620,23 @@
   "section": "release",
   "source": "Box office tracking",
   "tag": "Report",
-  "title": "The $1 billion opening was a forecast",
+  "title": "The $400 million weekend did not happen",
   "body": [
    "Before release, tracking talk included a $400 million domestic opening and a $1 billion worldwide one. Those were forecasts. They are not a result.",
-   "The Hollywood Reporter says domestic pre-release ticket sales for this weekend reached $240 million, ahead of Brand New Day's $150 million and Endgame's $130 million. Friday's $180 million opening day is in. Deadline's Saturday call is still a domestic weekend of $370 million or more. Later Saturday estimates sit around $380 million to $388 million. The weekend actuals are not in yet."
+   "The Hollywood Reporter said domestic pre-release ticket sales reached $240 million, ahead of Brand New Day's $150 million and Endgame's $130 million. The finished weekend is $365 million domestic and $977.2 million worldwide. That is a record at home, and short of both of those forecasts."
   ],
-  "links": [
+   "links": [
    {
     "name": "The Hollywood Reporter",
     "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/"
    },
    {
-    "name": "ComicBookMovie",
-    "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-eyes-1b-opening-weekend-as-anthony-mackie-walks-back-spoiler-bombshell-a231024"
+    "name": "Deadline",
+    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+   },
+   {
+    "name": "Deadline worldwide",
+    "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
    }
   ]
  },
