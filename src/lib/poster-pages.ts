@@ -51,8 +51,19 @@ export const SECRET_WARS_POSTERS = [
   { file: "molecule.jpg", title: "Molecule Man", year: 2015, w: 630, h: 419, textless: true },
 ] as const;
 
-export function posterPageHref(page: number): string {
-  return page <= 1 ? "/posters" : `/posters?page=${page}`;
+/** Movie ids that also hold posters from outside POSTERS.json. */
+export const SECRET_WARS_ID = "film-avengers-secret-wars";
+export const DOOMSDAY_ID = "film-avengers-doomsday";
+
+/** "film-iron-man" becomes "iron-man", the name used in the address. */
+export function posterMovieSlug(id: string): string {
+  return id.replace(/^(film|poster)-/, "");
+}
+
+/** The address of one page of posters: every movie, or only the one picked. */
+export function posterPageHref(page: number, movie?: string): string {
+  const query = [movie && `movie=${movie}`, page > 1 && `page=${page}`].filter(Boolean).join("&");
+  return query ? `/posters?${query}` : "/posters";
 }
 
 /** Newest movies first. Same year keeps the later release ahead of the earlier one. */

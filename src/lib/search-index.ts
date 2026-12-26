@@ -30,7 +30,7 @@ import { CREDITS, DOOM_REVEALED, DOOM_UNANSWERED, EXPLAINED, FATES, FATE_LABEL, 
 import { AFTER_DOOMSDAY, COMICS_STORY, COMICS_VS_MOVIE, KNOWN } from "@/content/secret-wars-story";
 import type { SpoilerKind } from "@/lib/spoiler-prefs";
 import { faqPlain } from "./faq";
-import { DOOM_POSTERS, POSTER_PAGE_SIZE, posterPageHref, postersNewestFirst } from "./poster-pages";
+import { DOOM_POSTERS, DOOMSDAY_ID, posterMovieSlug, posterPageHref, postersNewestFirst, SECRET_WARS_ID, SECRET_WARS_POSTERS } from "./poster-pages";
 import { MCU_GROUPS, mcuGroupHref } from "./routes";
 
 export type SearchItem = {
@@ -183,19 +183,14 @@ function build(): SearchItem[] {
   VROWS.forEach((r) => add("Villain", r.title, `${r.sub} — ${r.blocks.map((b) => b[1]).join(" ")}`, mcu("e-villains"), r.id, "skull"));
   DIR.forEach((c) => add("Character", c.n, `${c.r} · ${c.a} · ${DIRT[c.t]} — ${c.d}`, mcu("e-heroes"), `dir-${slug(c.n)}`, "users"));
   MCU_GROUPS.forEach((g) => add("Encyclopedia part", `MCU Explained: ${g.title}`, g.description, mcuGroupHref(g), undefined, g.icon));
-  add(
-    "Poster",
-    "Doomsday posters",
-    "Solo posters: Steve Rogers, Thor, Doctor Doom, Yelena Belova, Bucky Barnes, Professor X, Magneto. Pairs: Reed and Xavier, Bucky and Shang-Chi, M'Baku and Nightcrawler, Thor and Steve, Magneto and Shuri, Sam and Cyclops, Sue and Namor, Gambit and Yelena, Red Guardian and Ant-Man, Loki and Mystique",
-    "/posters",
-    DOOM_POSTERS[0].id,
-    "film",
-  );
-  let posterAt = DOOM_POSTERS.length;
+  const ownArt: Record<string, { count: number; text: string }> = {
+    [SECRET_WARS_ID]: { count: SECRET_WARS_POSTERS.length, text: SECRET_WARS_POSTERS.map((p) => p.title).join(", ") },
+    [DOOMSDAY_ID]: { count: DOOM_POSTERS.length, text: DOOM_POSTERS.map((p) => p.title.replace(" & ", " and ")).join(", ") },
+  };
   postersNewestFirst(POSTERS).forEach((p) => {
-    const page = Math.floor(posterAt / POSTER_PAGE_SIZE) + 1;
-    posterAt += p.posters.length;
-    add("Poster", `${p.title} posters`, `${p.year} · ${p.posters.length} posters`, posterPageHref(page), p.id, "film");
+    const own = ownArt[p.id];
+    const count = p.posters.length + (own?.count ?? 0);
+    add("Poster", `${p.title} posters`, `${p.year} · ${count} posters${own ? `: ${own.text}` : ""}`, posterPageHref(1, posterMovieSlug(p.id)), undefined, "film");
   });
   FILMS.forEach((f) =>
     add(

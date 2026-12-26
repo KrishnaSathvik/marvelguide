@@ -169,10 +169,10 @@ function pagerItems(page: number, pages: number): (number | "gap")[] {
 }
 
 /** Previous, a short page list, and next. Twenty posters sit above this. */
-export function PosterPager({ page, pages }: { page: number; pages: number }) {
+export function PosterPager({ page, pages, movie }: { page: number; pages: number; movie?: string }) {
   const step = (label: string, target: number, enabled: boolean, dir: -1 | 1) =>
     enabled ? (
-      <Link className={dir < 0 ? "poster-prev" : undefined} href={posterPageHref(target)} aria-label={label}>
+      <Link className={dir < 0 ? "poster-prev" : undefined} href={posterPageHref(target, movie)} aria-label={label}>
         <Icon name="arrow-right" />
       </Link>
     ) : (
@@ -194,7 +194,7 @@ export function PosterPager({ page, pages }: { page: number; pages: number }) {
             {item}
           </span>
         ) : (
-          <Link key={item} className="n" href={posterPageHref(item)}>
+          <Link key={item} className="n" href={posterPageHref(item, movie)}>
             {item}
           </Link>
         ),

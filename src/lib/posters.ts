@@ -1,7 +1,16 @@
 import "server-only";
 import { POSTERS, type PosterFilm } from "@/content";
 import type { ArtMap } from "./art";
-import { DOOM_POSTERS, POSTER_PAGE_SIZE, SECRET_WARS_POSTERS, postersNewestFirst, type PosterShot } from "./poster-pages";
+import {
+  DOOM_POSTERS,
+  DOOMSDAY_ID,
+  POSTER_PAGE_SIZE,
+  posterMovieSlug,
+  postersNewestFirst,
+  SECRET_WARS_ID,
+  SECRET_WARS_POSTERS,
+  type PosterShot,
+} from "./poster-pages";
 
 export { POSTER_PAGE_SIZE, posterPageHref } from "./poster-pages";
 export type { PosterShot } from "./poster-pages";
@@ -38,6 +47,18 @@ export function posterShots(films: readonly PosterFilm[] = POSTERS): PosterShot[
       mark: index === 0 ? film.id : undefined,
     })),
   );
+}
+
+export type PosterMovie = { slug: string; title: string; shots: PosterShot[] };
+
+/** The posters of each movie, newest movie first. Secret Wars and Doomsday start with their own art. */
+export function posterMovies(art: ArtMap): PosterMovie[] {
+  const extra: Record<string, PosterShot[]> = { [SECRET_WARS_ID]: secretWarsPosterShots(), [DOOMSDAY_ID]: doomPosterShots(art) };
+  return postersNewestFirst(POSTERS).map((film) => ({
+    slug: posterMovieSlug(film.id),
+    title: film.title,
+    shots: [...(extra[film.id] ?? []), ...posterShots([film])],
+  }));
 }
 
 export function posterPageCount(total = posterShots().length): number {
