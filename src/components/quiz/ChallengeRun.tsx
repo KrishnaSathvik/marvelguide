@@ -11,8 +11,18 @@ export function ChallengeRun({ challenges }: { challenges: Challenge[] }) {
   const [index, setIndex] = useState(0);
   const [results, setResults] = useState<RoundResult[]>([]);
   const challenge = challenges[index];
-  if (!challenge)
-    return <ChallengeScore challenges={challenges} results={results} />;
+  if (!challenge) {
+    return (
+      <ChallengeScore
+        challenges={challenges}
+        results={results}
+        onRetake={() => {
+          setResults([]);
+          setIndex(0);
+        }}
+      />
+    );
+  }
 
   function finish(correct: boolean) {
     const next = [...results, { id: challenge.id, correct }];
@@ -53,13 +63,7 @@ function labelFor(type: Challenge["type"]): string {
   }
 }
 
-function Round({
-  challenge,
-  onDone,
-}: {
-  challenge: Challenge;
-  onDone: (correct: boolean) => void;
-}) {
+function Round({ challenge, onDone }: { challenge: Challenge; onDone: (correct: boolean) => void }) {
   switch (challenge.type) {
     case "sequence":
       return <Sequence challenge={challenge} onDone={onDone} />;
@@ -87,10 +91,7 @@ function Sequence({
 }) {
   const [pool, setPool] = useState(() => {
     const mixed = shuffle(challenge.items, challenge.id);
-    if (
-      mixed.join("|") === challenge.correctOrder.join("|") &&
-      mixed.length > 1
-    ) {
+    if (mixed.join("|") === challenge.correctOrder.join("|") && mixed.length > 1) {
       const swap = mixed[0];
       mixed[0] = mixed[1];
       mixed[1] = swap;
@@ -104,14 +105,13 @@ function Sequence({
   return (
     <>
       <ol className="q-order">
-        {order.length === 0 && (
-          <li className="q-empty">Tap a title to place it first.</li>
-        )}
+        {order.length === 0 && <li className="q-empty">Tap a title to place it first.</li>}
+        {order.length > 0 && !checked && <li className="q-empty">Tap a title in the list to take it back.</li>}
         {order.map((item, i) => (
           <li key={item}>
             <button
               type="button"
-              className="q-opt"
+              className={`q-opt${checked ? (item === challenge.correctOrder[i] ? " good" : " bad") : ""}`}
               disabled={checked}
               onClick={() => undo(item)}
             >
@@ -123,13 +123,7 @@ function Sequence({
       </ol>
       <div className="q-opts">
         {pool.map((item) => (
-          <button
-            key={item}
-            type="button"
-            className="q-opt"
-            disabled={checked}
-            onClick={() => place(item)}
-          >
+          <button key={item} type="button" className="q-opt" disabled={checked} onClick={() => place(item)}>
             <span>{item}</span>
           </button>
         ))}
@@ -138,15 +132,11 @@ function Sequence({
         <Done
           correct={right}
           explanation={challenge.explanation}
+          answer={{ title: "The right order", lines: challenge.correctOrder, ordered: true }}
           onDone={() => onDone(right)}
         />
       ) : (
-        <button
-          type="button"
-          className="btn red"
-          disabled={pool.length > 0}
-          onClick={() => setChecked(true)}
-        >
+        <button type="button" className="btn red" disabled={pool.length > 0} onClick={() => setChecked(true)}>
           Check
         </button>
       )}
@@ -177,47 +167,64 @@ function Matching({
     challenge.pairs.map((pair) => pair.right),
     `${challenge.id}:right`,
   );
-  const complete = Object.keys(pairs).length === challenge.pairs.length;
-  const right = challenge.pairs.every(
-    (pair) => pairs[pair.left] === pair.right,
-  );
+  const made = Object.keys(pairs).length;
+  const complete = made === challenge.pairs.length;
+  const right = challenge.pairs.every((pair) => pairs[pair.left] === pair.right);
+  /** Both halves of a match carry the same number, so it is clear what goes with what. */
+  const numberOf = (name: string) => challenge.pairs.findIndex((pair) => pair.left === name) + 1;
+  const isRight = (name: string) => challenge.pairs.some((pair) => pair.left === name && pairs[name] === pair.right);
+  const undo = (name: string) => {
+    setPairs((current) => Object.fromEntries(Object.entries(current).filter(([key]) => key !== name)));
+    setLeft(null);
+  };
+  const look = (name: string | undefined, picked = false) => {
+    if (checked && name) return isRight(name) ? "q-opt good" : "q-opt bad";
+    return name || picked ? "q-opt on" : "q-opt";
+  };
 
   return (
     <>
       <p className="src">
         {left
           ? `Now tap the match for ${left}.`
-          : "Tap a name, then tap its match."}
+          : `Tap a name, then tap its match.${made > 0 && !checked ? " Tap a match to undo it." : ""}`}
       </p>
       <div className="q-match">
         <div className="q-opts">
-          {challenge.pairs.map((pair) => (
-            <button
-              key={pair.left}
-              type="button"
-              className={`q-opt${pairs[pair.left] ? " on" : ""}${left === pair.left ? " on" : ""}`}
-              disabled={checked || Boolean(pairs[pair.left])}
-              onClick={() => setLeft(pair.left)}
-            >
-              <span>{pair.left}</span>
-            </button>
-          ))}
+          {challenge.pairs.map((pair) => {
+            const done = pairs[pair.left] !== undefined;
+            return (
+              <button
+                key={pair.left}
+                type="button"
+                className={look(done ? pair.left : undefined, left === pair.left)}
+                aria-pressed={left === pair.left}
+                disabled={checked}
+                onClick={() => (done ? undo(pair.left) : setLeft(left === pair.left ? null : pair.left))}
+              >
+                {done && <b>{numberOf(pair.left)}</b>}
+                <span>{pair.left}</span>
+              </button>
+            );
+          })}
         </div>
         <div className="q-opts">
           {rights.map((name) => {
-            const used = Object.values(pairs).includes(name);
+            const owner = Object.keys(pairs).find((key) => pairs[key] === name);
             return (
               <button
                 key={name}
                 type="button"
-                className={`q-opt${used ? " on" : ""}`}
-                disabled={checked || used || !left}
+                className={look(owner)}
+                disabled={checked || (!owner && !left)}
                 onClick={() => {
+                  if (owner) return undo(owner);
                   if (!left) return;
                   setPairs((current) => ({ ...current, [left]: name }));
                   setLeft(null);
                 }}
               >
+                {owner && <b>{numberOf(owner)}</b>}
                 <span>{name}</span>
               </button>
             );
@@ -228,15 +235,11 @@ function Matching({
         <Done
           correct={right}
           explanation={challenge.explanation}
+          answer={{ title: "The right matches", lines: challenge.pairs.map((pair) => `${pair.left}: ${pair.right}`) }}
           onDone={() => onDone(right)}
         />
       ) : (
-        <button
-          type="button"
-          className="btn red"
-          disabled={!complete}
-          onClick={() => setChecked(true)}
-        >
+        <button type="button" className="btn red" disabled={!complete} onClick={() => setChecked(true)}>
           Check matches
         </button>
       )}
@@ -254,10 +257,8 @@ function Clues({
   const [shown, setShown] = useState(1);
   const [guess, setGuess] = useState("");
   const [note, setNote] = useState("");
-  const [solved, setSolved] = useState(false);
-  const hit = challenge.acceptedAnswers.some(
-    (answer) => normAnswer(answer) === normAnswer(guess),
-  );
+  const [solved, setSolved] = useState<boolean | null>(null);
+  const hit = challenge.acceptedAnswers.some((answer) => normAnswer(answer) === normAnswer(guess));
 
   return (
     <>
@@ -266,21 +267,21 @@ function Clues({
           <li key={clue}>{clue}</li>
         ))}
       </ol>
-      {solved ? (
+      {solved !== null ? (
         <Done
-          correct
-          explanation={`You had it on clue ${shown} of ${challenge.clues.length}.`}
-          onDone={() => onDone(true)}
+          correct={solved}
+          explanation={
+            solved
+              ? `You got it on clue ${shown} of ${challenge.clues.length}.`
+              : `I'm ${challenge.acceptedAnswers[0]}.`
+          }
+          onDone={() => onDone(solved)}
         />
       ) : (
         <>
           <label className="q-guess">
             <span className="src">Your guess</span>
-            <input
-              value={guess}
-              onChange={(event) => setGuess(event.target.value)}
-              autoComplete="off"
-            />
+            <input value={guess} onChange={(event) => setGuess(event.target.value)} autoComplete="off" />
           </label>
           <div className="q-actions">
             <button
@@ -289,10 +290,7 @@ function Clues({
               disabled={!guess.trim()}
               onClick={() => {
                 if (hit) setSolved(true);
-                else
-                  setNote(
-                    "Not yet. Take another clue, or try a different name.",
-                  );
+                else setNote("Not yet. Take another clue, or try a different name.");
               }}
             >
               That&apos;s my guess
@@ -310,11 +308,7 @@ function Clues({
               </button>
             )}
             {shown === challenge.clues.length && !hit && (
-              <button
-                type="button"
-                className="btn"
-                onClick={() => onDone(false)}
-              >
+              <button type="button" className="btn" onClick={() => setSolved(false)}>
                 Skip
               </button>
             )}
@@ -345,8 +339,7 @@ function Multi({
         {challenge.options.map((option) => {
           const on = picked.includes(option);
           const good = checked && challenge.correctAnswers.includes(option);
-          const bad =
-            checked && on && !challenge.correctAnswers.includes(option);
+          const bad = checked && on && !challenge.correctAnswers.includes(option);
           return (
             <button
               key={option}
@@ -356,9 +349,7 @@ function Multi({
               disabled={checked}
               onClick={() =>
                 setPicked((current) =>
-                  current.includes(option)
-                    ? current.filter((name) => name !== option)
-                    : [...current, option],
+                  current.includes(option) ? current.filter((name) => name !== option) : [...current, option],
                 )
               }
             >
@@ -368,18 +359,9 @@ function Multi({
         })}
       </div>
       {checked ? (
-        <Done
-          correct={right}
-          explanation={challenge.explanation}
-          onDone={() => onDone(right)}
-        />
+        <Done correct={right} explanation={challenge.explanation} onDone={() => onDone(right)} />
       ) : (
-        <button
-          type="button"
-          className="btn red"
-          disabled={picked.length === 0}
-          onClick={() => setChecked(true)}
-        >
+        <button type="button" className="btn red" disabled={picked.length === 0} onClick={() => setChecked(true)}>
           Check
         </button>
       )}
@@ -407,27 +389,37 @@ function TrueFalse({
       </button>
     </div>
   ) : (
-    <Done
-      correct={right}
-      explanation={challenge.explanation}
-      onDone={() => onDone(right)}
-    />
+    <Done correct={right} explanation={challenge.explanation} onDone={() => onDone(right)} />
   );
 }
 
 function Done({
   correct,
   explanation,
+  answer,
   onDone,
 }: {
   correct: boolean;
   explanation: string;
+  /** The right answer, shown after a wrong one. */
+  answer?: { title: string; lines: string[]; ordered?: boolean };
   onDone: () => void;
 }) {
+  const List = answer?.ordered ? "ol" : "ul";
   return (
     <>
-      <p className="q-mark">{correct ? "That's the one." : "Not that one."}</p>
-      <p>{explanation}</p>
+      <p className="q-mark">{correct ? "That's right." : "Not quite."}</p>
+      {!correct && answer && (
+        <div className="q-answer">
+          <b>{answer.title}</b>
+          <List>
+            {answer.lines.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </List>
+        </div>
+      )}
+      {explanation && <p>{explanation}</p>}
       <button type="button" className="btn red" onClick={onDone}>
         Next
       </button>
@@ -438,9 +430,11 @@ function Done({
 function ChallengeScore({
   challenges,
   results,
+  onRetake,
 }: {
   challenges: Challenge[];
   results: RoundResult[];
+  onRetake: () => void;
 }) {
   const correct = results.filter((row) => row.correct).length;
   const rank = rankFor(correct, challenges.length);
@@ -453,14 +447,17 @@ function ChallengeScore({
     <div className="q-results">
       <article className="nc">
         <small className="d">Your score</small>
-        <h2 className="q-ask">
-          {rank.title}
-          <span className="r">
-            {" "}
-            {correct} of {challenges.length}
-          </span>
-        </h2>
+        <h2 className="q-ask">{rank.title}</h2>
+        <p className="q-num">
+          <b>{correct}</b>
+          <span>of {challenges.length}</span>
+        </p>
         <p>{rank.line}</p>
+        <div className="q-actions">
+          <button type="button" className="btn red" onClick={onRetake}>
+            Play again
+          </button>
+        </div>
       </article>
     </div>
   );

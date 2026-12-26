@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Art } from "@/components/Art";
 import { BestMark } from "@/components/quiz/BestMark";
 import { SectionHead } from "@/components/ui";
 import { QUIZ_PAGES, type QuizKind, type QuizPageInfo } from "@/lib/quiz/bank";
@@ -16,7 +17,8 @@ const of = (...kinds: QuizKind[]) => QUIZ_PAGES.filter((page) => kinds.includes(
 
 function QuizCard({ page }: { page: QuizPageInfo }) {
   return (
-    <Link href={`/quizzes/${page.slug}`} className="go" id={`quiz-${page.slug}`}>
+    <Link href={`/quizzes/${page.slug}`} className={page.pic ? "go pic" : "go"} id={`quiz-${page.slug}`}>
+      {page.pic && <Art artKey={page.pic.art} alt={page.pic.alt} sizes="(max-width: 1039px) 50vw, 390px" />}
       <b>{page.title}</b>
       <span>{page.lede}</span>
       <BestMark id={page.slug} />

@@ -46,6 +46,8 @@ export type QuizPageInfo = {
   kind: QuizKind;
   packId?: string;
   comics?: boolean;
+  /** Picture on the Quiz page: a key from the art map. */
+  pic?: { art: string; alt: string };
 };
 
 type Bank = {
@@ -122,6 +124,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Infinity Saga Quiz",
     seoDescription: "Test yourself on Iron Man through Avengers: Endgame, from the first team to the last snap.",
     lede: "Iron Man through Endgame.",
+    pic: { art: "teamimg-the-avengers", alt: "The first Avengers team in New York" },
     kind: "pack",
     packId: "infinity-saga",
   },
@@ -131,6 +134,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Marvel Heroes and Villains Quiz",
     seoDescription: "How well do you know Marvel's heroes, villains and rivals? Ten quick questions.",
     lede: "Names, powers and rivals.",
+    pic: { art: "enc-villain-row-thanos", alt: "Thanos in Avengers: Infinity War" },
     kind: "pack",
     packId: "heroes-and-villains",
   },
@@ -140,6 +144,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Infinity Stones and Marvel Places Quiz",
     seoDescription: "Where were the Infinity Stones hidden, and what held them? Ten questions on Marvel's famous objects and places.",
     lede: "The Infinity Stones, magic objects and famous places.",
+    pic: { art: "enc-stones-origin", alt: "The Infinity Stones" },
     kind: "pack",
     packId: "artifacts-and-locations",
   },
@@ -149,6 +154,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Spider-Man and Guardians of the Galaxy Quiz",
     seoDescription: "Ten questions on Spider-Man, the Guardians and Marvel's stories in space.",
     lede: "Spider-Man, the Guardians and life in space.",
+    pic: { art: "enc-phase-3", alt: "Spider-Man, Iron Man, Drax and Star-Lord on Titan" },
     kind: "pack",
     packId: "cosmic-and-spider-man",
   },
@@ -158,6 +164,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "MCU Multiverse Quiz",
     seoDescription: "The TVA, timelines and crashing universes. Ten questions on how the multiverse works.",
     lede: "The TVA, timelines and other universes.",
+    pic: { art: "enc-mv-cross", alt: "America Chavez opens a star-shaped portal" },
     kind: "pack",
     packId: "multiverse",
   },
@@ -167,6 +174,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "X-Men Movie Quiz",
     seoDescription: "Ten questions on the X-Men films, from Professor X and Magneto to Wolverine.",
     lede: "The X-Men films.",
+    pic: { art: "teamimg-the-x-men", alt: "Wolverine and the X-Men" },
     kind: "pack",
     packId: "x-men-legacy",
   },
@@ -176,6 +184,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Fantastic Four Quiz",
     seoDescription: "Ten questions on Reed, Sue, Johnny and Ben, and the world of First Steps.",
     lede: "Reed, Sue, Johnny, Ben and their world.",
+    pic: { art: "teamimg-the-fantastic-four", alt: "The Fantastic Four fly over New York" },
     kind: "pack",
     packId: "fantastic-four",
   },
@@ -185,6 +194,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "New Avengers and Wakanda Quiz",
     seoDescription: "Ten questions on Thunderbolts*, the New Avengers, Wakanda and Talokan.",
     lede: "Yelena's team, Shuri and Namor.",
+    pic: { art: "teamimg-the-new-avengers", alt: "The New Avengers in Thunderbolts*" },
     kind: "pack",
     packId: "new-avengers-and-wakanda",
   },
@@ -194,6 +204,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Doctor Doom Quiz",
     seoDescription: "How well do you know Doctor Doom from the comics? Ten questions on Latveria, his rivals and Secret Wars.",
     lede: "Latveria, old rivals and Secret Wars.",
+    pic: { art: "quiz-doom", alt: "Doctor Doom in the comics" },
     kind: "pack",
     packId: "doctor-doom-comics",
     comics: true,
@@ -204,6 +215,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Avengers: Doomsday Cast Quiz",
     seoDescription: "Match the actor to the character. Ten quick questions on the cast of Avengers: Doomsday.",
     lede: "The actors in Doomsday.",
+    pic: { art: "story-7", alt: "The heroes of Avengers: Doomsday" },
     kind: "pack",
     packId: "doomsday-confirmed",
   },
@@ -213,6 +225,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "MCU Movies and Series Quiz",
     seoDescription: "Which movie or show is it? Ten questions across the whole MCU.",
     lede: "Which movie or show is it?",
+    pic: { art: "enc-mcu-disney", alt: "Wanda and Vision in WandaVision" },
     kind: "pack",
     packId: "films-and-series",
   },
@@ -222,6 +235,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Marvel Comics Quiz",
     seoDescription: "Ten questions on the comics behind the movies.",
     lede: "The stories behind the movies.",
+    pic: { art: "quiz-comics", alt: "Marvel heroes in the first Secret Wars comic" },
     kind: "pack",
     packId: "legacy-and-comics",
     comics: true,
@@ -232,6 +246,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Marvel 2026 Quiz",
     seoDescription: "Ten questions on Wonder Man, Daredevil: Born Again, Spider-Man: Brand New Day and VisionQuest.",
     lede: "Wonder Man, Daredevil, Brand New Day and VisionQuest.",
+    pic: { art: "quiz-2026", alt: "Spider-Man swings over New York in Brand New Day" },
     kind: "pack",
     packId: "marvel-2026",
   },
@@ -241,6 +256,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "MCU Trivia Quiz",
     seoDescription: "Ten mixed questions from across the MCU movies and shows.",
     lede: "Ten mixed questions.",
+    pic: { art: "enc-mcu-one", alt: "Tony Stark in his Iron Man armor" },
     kind: "mix",
   },
   {
@@ -277,10 +293,10 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
   },
   {
     slug: "review",
-    title: "Try again",
+    title: "Missed questions",
     seoTitle: "Marvel Quiz: Try Your Missed Questions",
     seoDescription: "Another go at the Marvel questions you missed.",
-    lede: "The questions you missed. Get one right and it goes away.",
+    lede: "Have another go. Get one right and it goes away.",
     kind: "review",
   },
 ];

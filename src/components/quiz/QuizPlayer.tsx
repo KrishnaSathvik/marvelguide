@@ -143,7 +143,7 @@ export function QuizPlayer({
     const nextChoices = { ...(phase === "bonus" ? bonusChoices : choices), [question.id]: picked };
     if (phase === "bonus") setBonusChoices(nextChoices);
     else setChoices(nextChoices);
-    // Saved now, so Try again has it even if the score screen is never reached.
+    // Saved now, so Missed questions has it even if the score screen is never reached.
     recordAnswer(question.id, picked === question.correctOptionId);
     setLocked(true);
   }
@@ -342,7 +342,7 @@ function Results({
         {missed > 0 && (
           <p>
             {missed === 1 ? "Your miss is" : `Your ${missed} misses are`} saved in{" "}
-            <Link href="/quizzes/review">Try again</Link>.
+            <Link href="/quizzes/review">Missed questions</Link>.
           </p>
         )}
         {trackRows.length > 0 && (

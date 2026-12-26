@@ -779,7 +779,8 @@ main {
   margin-bottom: 10px;
 }
 .go.pic > b,
-.go.pic > span {
+.go.pic > span,
+.go.pic > small {
   padding: 0 18px;
 }
 .home-news {
@@ -1681,8 +1682,33 @@ a.quiz-flag {
 .q-results {
   margin-top: 24px;
 }
-.q-card p + .btn {
+.q-card p + .btn,
+.q-card .q-answer + .btn {
   margin-top: 16px;
+}
+.q-answer {
+  margin: 12px 0;
+  padding: 14px 16px;
+  background: var(--paper);
+  font-size: 16px;
+}
+.q-answer b {
+  font-family: var(--label);
+}
+.q-answer ol,
+.q-answer ul {
+  display: grid;
+  gap: 4px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.q-answer ol {
+  padding-left: 1.3em;
+  list-style: decimal;
+}
+.q-answer li {
+  margin: 0;
 }
 .q-polls {
   max-width: 860px;
@@ -1820,6 +1846,15 @@ a.quiz-flag {
   }
   .quizgrid .go {
     padding: 14px;
+  }
+  .quizgrid .go.pic {
+    padding: 0 0 14px;
+  }
+  .quizgrid .go.pic > .art {
+    margin-bottom: 6px;
+  }
+  .quizgrid .go.pic > :not(.art) {
+    padding: 0 12px;
   }
   .quizgrid .go b {
     font-size: 21px;

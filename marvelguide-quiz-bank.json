@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.1",
-  "preparedDate": "2026-12-11",
+  "preparedDate": "2026-12-26",
   "editorialNote": "Original wording, not copied quiz collections. Film/show/issue titles are primary work references; web links are direct or general background, not individual verification for every item. Review source-specific facts, spoiler labels and catalog IDs before publishing. No unreleased movie plot answers. Predictions are separate, unscored until reviewed.",
   "questionCount": 130,
   "challengeCount": 12,
@@ -79,7 +79,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "Which film began the MCU theatrical release sequence?",
+      "question": "Which movie started the MCU?",
       "options": [
         {
           "id": "A",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Iron Man opened the MCU in 2008.",
+      "explanation": "Iron Man came first, in 2008.",
       "sourceTitle": "Iron Man",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -116,7 +116,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What powers Tony Stark's first armored suit in the cave?",
+      "question": "What powers the first suit Tony Stark builds in the cave?",
       "options": [
         {
           "id": "A",
@@ -136,7 +136,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Tony builds a miniature arc reactor to power his armor and keep shrapnel away from his heart.",
+      "explanation": "He builds a small arc reactor. It also keeps shrapnel away from his heart.",
       "sourceTitle": "Iron Man",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -153,7 +153,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "Which alien force attacks New York under Loki's command?",
+      "question": "Which alien army attacks New York with Loki?",
       "options": [
         {
           "id": "A",
@@ -173,7 +173,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Loki leads the Chitauri invasion in the 2012 film.",
+      "explanation": "Loki leads the Chitauri in The Avengers.",
       "sourceTitle": "The Avengers",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -190,7 +190,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who is revealed as the Winter Soldier?",
+      "question": "Who turns out to be the Winter Soldier?",
       "options": [
         {
           "id": "A",
@@ -210,7 +210,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Steve recognizes his old friend Bucky beneath the assassin's mask.",
+      "explanation": "Steve sees that the masked assassin is his old friend Bucky.",
       "sourceTitle": "Captain America: The Winter Soldier",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -227,7 +227,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In Avengers: Age of Ultron, in which fictional country does Ultron lift a city into the sky?",
+      "question": "In Avengers: Age of Ultron, which country does Ultron lift a city out of?",
       "options": [
         {
           "id": "A",
@@ -247,7 +247,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "The final battle centers on the airborne city of Novi Grad in Sokovia.",
+      "explanation": "The city is Novi Grad, in Sokovia.",
       "sourceTitle": "Avengers: Age of Ultron",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -264,7 +264,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What agreement divides the Avengers over oversight?",
+      "question": "Which agreement splits the Avengers in Captain America: Civil War?",
       "options": [
         {
           "id": "A",
@@ -284,7 +284,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "The Accords seek international oversight of enhanced individuals.",
+      "explanation": "The Sokovia Accords would put the Avengers under the United Nations.",
       "sourceTitle": "Captain America: Civil War",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -301,7 +301,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In Avengers: Infinity War, on which planet does Thanos obtain the Soul Stone?",
+      "question": "Where does Thanos get the Soul Stone in Avengers: Infinity War?",
       "options": [
         {
           "id": "A",
@@ -321,7 +321,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "The Soul Stone is hidden on Vormir.",
+      "explanation": "The Soul Stone is on the planet Vormir.",
       "sourceTitle": "Avengers: Infinity War",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -338,7 +338,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "Which version of Nebula helps the Avengers in the final battle?",
+      "question": "Which Nebula helps the Avengers in the last battle of Endgame?",
       "options": [
         {
           "id": "A",
@@ -358,7 +358,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "The main-timeline Nebula opposes her earlier counterpart and Thanos.",
+      "explanation": "The Nebula from the present fights Thanos. Her past self is on his side.",
       "sourceTitle": "Avengers: Endgame",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -375,7 +375,7 @@
       "pack": "infinity-saga",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which Avenger returns the Infinity Stones after the battle in Avengers: Endgame?",
+      "question": "Who takes the Infinity Stones back at the end of Avengers: Endgame?",
       "options": [
         {
           "id": "A",
@@ -395,7 +395,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Steve travels into the past to return the borrowed stones.",
+      "explanation": "Steve goes back in time to return each one.",
       "sourceTitle": "Avengers: Endgame",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -432,7 +432,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "An elderly Steve passes the shield to Sam.",
+      "explanation": "An old Steve gives the shield to Sam.",
       "sourceTitle": "Avengers: Endgame",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -449,7 +449,7 @@
       "pack": "heroes-and-villains",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What is T'Challa's homeland?",
+      "question": "Which country is T'Challa from?",
       "options": [
         {
           "id": "A",
@@ -469,7 +469,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "T'Challa is a prince and later king of Wakanda.",
+      "explanation": "T'Challa is the prince, and then the king, of Wakanda.",
       "sourceTitle": "Black Panther",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -505,7 +505,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Odin and Frigga raise Loki alongside Thor.",
+      "explanation": "Odin and Frigga raised Loki and Thor as brothers.",
       "sourceTitle": "Thor",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -521,7 +521,7 @@
       "pack": "heroes-and-villains",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What was Stephen Strange's profession before studying magic?",
+      "question": "What was Stephen Strange's job before he learned magic?",
       "options": [
         {
           "id": "A",
@@ -541,7 +541,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Strange seeks healing after a car crash damages his hands.",
+      "explanation": "He was a surgeon until a car crash hurt his hands.",
       "sourceTitle": "Doctor Strange",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -557,7 +557,7 @@
       "pack": "heroes-and-villains",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What is Star-Lord's birth name?",
+      "question": "What is Star-Lord's real name?",
       "options": [
         {
           "id": "A",
@@ -577,7 +577,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Peter Quill takes the name Star-Lord.",
+      "explanation": "Star-Lord is Peter Quill.",
       "sourceTitle": "Guardians of the Galaxy",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -593,7 +593,7 @@
       "pack": "heroes-and-villains",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What name does Erik Stevens use as a mercenary?",
+      "question": "What nickname does Erik Stevens go by?",
       "options": [
         {
           "id": "A",
@@ -613,7 +613,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Erik Stevens is also known as N'Jadaka and Killmonger.",
+      "explanation": "Erik is called Killmonger. His Wakandan name is N'Jadaka.",
       "sourceTitle": "Black Panther",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -629,7 +629,7 @@
       "pack": "heroes-and-villains",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who is the actor hired to impersonate the Mandarin?",
+      "question": "Which actor is hired to play the Mandarin in Iron Man 3?",
       "options": [
         {
           "id": "A",
@@ -649,7 +649,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Trevor plays a fabricated terrorist persona.",
+      "explanation": "Trevor Slattery only pretends to be a terrorist.",
       "sourceTitle": "Iron Man 3",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -665,7 +665,7 @@
       "pack": "heroes-and-villains",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who becomes the antagonist Yellowjacket?",
+      "question": "Who becomes Yellowjacket in Ant-Man?",
       "options": [
         {
           "id": "A",
@@ -685,7 +685,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Cross develops his own shrinking technology and suit.",
+      "explanation": "Darren Cross builds his own shrinking suit.",
       "sourceTitle": "Ant-Man",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -701,7 +701,7 @@
       "pack": "heroes-and-villains",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "What kind of being is Peter Quill's father Ego described as?",
+      "question": "What does Peter Quill's father, Ego, say he is?",
       "options": [
         {
           "id": "A",
@@ -721,7 +721,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Ego describes himself as a Celestial.",
+      "explanation": "Ego says he is a Celestial.",
       "sourceTitle": "Guardians of the Galaxy Vol. 2",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -737,7 +737,7 @@
       "pack": "heroes-and-villains",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who rules Sakaar when Thor arrives?",
+      "question": "Who rules Sakaar in Thor: Ragnarok?",
       "options": [
         {
           "id": "A",
@@ -757,7 +757,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "The Grandmaster runs Sakaar's gladiatorial contests.",
+      "explanation": "The Grandmaster runs the arena fights there.",
       "sourceTitle": "Thor: Ragnarok",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -773,7 +773,7 @@
       "pack": "heroes-and-villains",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "What is the name of Carol Danvers' Kree mentor?",
+      "question": "Who trains Carol Danvers on Hala?",
       "options": [
         {
           "id": "A",
@@ -793,7 +793,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Yon-Rogg leads the Starforce team and trains Carol.",
+      "explanation": "Yon-Rogg leads Starforce, her Kree team.",
       "sourceTitle": "Captain Marvel",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -809,7 +809,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What is the name of Thor's original enchanted hammer?",
+      "question": "What is Thor's first hammer called?",
       "options": [
         {
           "id": "A",
@@ -829,7 +829,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Mjolnir is Thor's signature hammer in his early films.",
+      "explanation": "Mjolnir is the hammer Thor uses in his early movies.",
       "sourceTitle": "Thor",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -845,7 +845,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "In Black Panther, what metal is central to Wakanda's technology?",
+      "question": "Which metal is Wakanda known for?",
       "options": [
         {
           "id": "A",
@@ -865,7 +865,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Wakanda's technology is built around vibranium.",
+      "explanation": "Wakanda builds its technology with vibranium.",
       "sourceTitle": "Black Panther",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -901,7 +901,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "The Tesseract is the container for the Space Stone.",
+      "explanation": "The Tesseract holds the Space Stone.",
       "sourceTitle": "The Avengers",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -917,7 +917,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "The Aether is a form of which Infinity Stone?",
+      "question": "Which Infinity Stone is the Aether?",
       "options": [
         {
           "id": "A",
@@ -937,7 +937,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "The Aether is the Reality Stone in a fluid form.",
+      "explanation": "The Aether is the Reality Stone in liquid form.",
       "sourceTitle": "Thor: The Dark World",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -953,7 +953,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which stone is housed in the Eye of Agamotto in the 2016 film?",
+      "question": "Which stone is inside the Eye of Agamotto?",
       "options": [
         {
           "id": "A",
@@ -973,7 +973,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Strange uses the Time Stone to manipulate time.",
+      "explanation": "Doctor Strange uses the Time Stone.",
       "sourceTitle": "Doctor Strange",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -989,7 +989,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which Infinity Stone is hidden inside the Orb?",
+      "question": "Which Infinity Stone is hidden in the Orb?",
       "options": [
         {
           "id": "A",
@@ -1009,7 +1009,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "The Orb contains the Power Stone sought by Ronan.",
+      "explanation": "The Orb holds the Power Stone, which Ronan wants.",
       "sourceTitle": "Guardians of the Galaxy",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1025,7 +1025,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which stone is placed in Vision's forehead?",
+      "question": "Which stone is in Vision's forehead?",
       "options": [
         {
           "id": "A",
@@ -1045,7 +1045,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "The Mind Stone powers Vision's creation.",
+      "explanation": "The Mind Stone helped bring Vision to life.",
       "sourceTitle": "Avengers: Age of Ultron",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1061,7 +1061,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "In Avengers: Infinity War, what forge does Thor visit to create Stormbreaker?",
+      "question": "Where does Thor go to make Stormbreaker?",
       "options": [
         {
           "id": "A",
@@ -1081,7 +1081,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Eitri helps Thor forge Stormbreaker at Nidavellir.",
+      "explanation": "Eitri helps Thor make it at Nidavellir.",
       "sourceTitle": "Avengers: Infinity War",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1097,7 +1097,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Knowhere is located inside the remains of what?",
+      "question": "What is Knowhere built inside?",
       "options": [
         {
           "id": "A",
@@ -1117,7 +1117,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "The settlement occupies the severed head of an ancient Celestial.",
+      "explanation": "It's the head of a dead Celestial.",
       "sourceTitle": "Guardians of the Galaxy",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1133,7 +1133,7 @@
       "pack": "artifacts-and-locations",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "Where does Strange first train under the Ancient One?",
+      "question": "Where does Doctor Strange learn magic from the Ancient One?",
       "options": [
         {
           "id": "A",
@@ -1153,7 +1153,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Kamar-Taj is the sorcerers' training center.",
+      "explanation": "Kamar-Taj is where the sorcerers train.",
       "sourceTitle": "Doctor Strange",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1169,7 +1169,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "Who is the main villain known as the Vulture?",
+      "question": "Who is the Vulture in Spider-Man: Homecoming?",
       "options": [
         {
           "id": "A",
@@ -1189,7 +1189,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Toomes uses salvaged alien technology to build his equipment.",
+      "explanation": "Adrian Toomes builds his wings from stolen alien technology.",
       "sourceTitle": "Spider-Man: Homecoming",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1205,7 +1205,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What name does Quentin Beck use as a supposed superhero?",
+      "question": "What hero name does Quentin Beck use?",
       "options": [
         {
           "id": "A",
@@ -1225,7 +1225,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Beck stages illusions under the identity Mysterio.",
+      "explanation": "Beck fakes his battles as Mysterio.",
       "sourceTitle": "Spider-Man: Far From Home",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1241,7 +1241,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who casts the spell intended to make people forget Peter is Spider-Man?",
+      "question": "Who casts the spell to make people forget Peter is Spider-Man?",
       "options": [
         {
           "id": "A",
@@ -1261,7 +1261,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Peter asks Strange to change what people remember about him.",
+      "explanation": "Peter asks Doctor Strange for help.",
       "sourceTitle": "Spider-Man: No Way Home",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1297,7 +1297,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Molina reprises Otto Octavius from Spider-Man 2.",
+      "explanation": "Molina also played Doctor Octopus in Spider-Man 2.",
       "sourceTitle": "Spider-Man: No Way Home",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1313,7 +1313,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What is the tree-like Guardian called?",
+      "question": "Which Guardian looks like a tree?",
       "options": [
         {
           "id": "A",
@@ -1333,7 +1333,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Groot is the team's tree-like alien.",
+      "explanation": "Groot is the walking tree of the team.",
       "sourceTitle": "Guardians of the Galaxy",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1349,7 +1349,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In Guardians of the Galaxy Vol. 2, which Ravager remains loyal to Yondu and later inherits his arrow?",
+      "question": "Which Ravager gets Yondu's arrow after he dies?",
       "options": [
         {
           "id": "A",
@@ -1369,7 +1369,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Kraglin remains loyal to Yondu and later inherits his arrow.",
+      "explanation": "Kraglin stays loyal to Yondu and learns to use the arrow.",
       "sourceTitle": "Guardians of the Galaxy Vol. 2",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1385,7 +1385,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In Guardians of the Galaxy Vol. 3, who experimented on Rocket when he was young?",
+      "question": "Who experimented on Rocket when he was young?",
       "options": [
         {
           "id": "A",
@@ -1405,7 +1405,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Rocket's backstory involves experiments by the High Evolutionary.",
+      "explanation": "The High Evolutionary did, as we see in Guardians of the Galaxy Vol. 3.",
       "sourceTitle": "Guardians of the Galaxy Vol. 3",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1421,7 +1421,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which Eternal can communicate with and control minds?",
+      "question": "Which Eternal can control minds?",
       "options": [
         {
           "id": "A",
@@ -1441,7 +1441,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Druig uses his mental abilities to influence people.",
+      "explanation": "Druig can make people do what he wants.",
       "sourceTitle": "Eternals",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1457,7 +1457,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "Which Kree antagonist seeks to restore Hala?",
+      "question": "Who is the villain trying to save Hala in The Marvels?",
       "options": [
         {
           "id": "A",
@@ -1477,7 +1477,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Dar-Benn uses a Quantum Band in her effort to restore Hala.",
+      "explanation": "Dar-Benn uses a Quantum Band to try to save her planet.",
       "sourceTitle": "The Marvels",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1493,7 +1493,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What is the name of Shang-Chi's father?",
+      "question": "Who is Shang-Chi's father?",
       "options": [
         {
           "id": "A",
@@ -1513,7 +1513,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Wenwu leads the Ten Rings organization.",
+      "explanation": "Wenwu leads the Ten Rings.",
       "sourceTitle": "Shang-Chi and the Legend of the Ten Rings",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -1549,7 +1549,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "The TVA monitors and manages timelines.",
+      "explanation": "The TVA watches over the timelines.",
       "sourceTitle": "Loki",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1566,7 +1566,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who is the TVA analyst that befriends Loki?",
+      "question": "Which TVA agent becomes Loki's friend?",
       "options": [
         {
           "id": "A",
@@ -1586,7 +1586,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Mobius recruits Loki to investigate a variant.",
+      "explanation": "Mobius asks Loki to help him catch a variant.",
       "sourceTitle": "Loki",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1603,7 +1603,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What name does the female Loki variant use?",
+      "question": "What is the female Loki called?",
       "options": [
         {
           "id": "A",
@@ -1623,7 +1623,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Sylvie is the variant pursued by the TVA.",
+      "explanation": "Sylvie is the variant the TVA is hunting.",
       "sourceTitle": "Loki",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1640,7 +1640,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who lives at the Citadel at the End of Time in Season 1?",
+      "question": "Who lives in the Citadel at the End of Time in Loki season 1?",
       "options": [
         {
           "id": "A",
@@ -1660,7 +1660,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "He Who Remains explains the origin of the TVA.",
+      "explanation": "He Who Remains tells Loki and Sylvie how the TVA began.",
       "sourceTitle": "Loki",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1677,7 +1677,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What creature guards the Void in Season 1?",
+      "question": "What creature guards the Void in Loki season 1?",
       "options": [
         {
           "id": "A",
@@ -1697,7 +1697,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Alioth consumes matter in the Void.",
+      "explanation": "Alioth eats everything sent to the Void.",
       "sourceTitle": "Loki",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1714,7 +1714,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "What is the nickname of TVA technician Ouroboros?",
+      "question": "What is Ouroboros of the TVA called for short?",
       "options": [
         {
           "id": "A",
@@ -1734,7 +1734,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Ouroboros is commonly called O.B.",
+      "explanation": "Everyone calls him O.B.",
       "sourceTitle": "Loki",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1771,7 +1771,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "America has an innate ability to travel between universes.",
+      "explanation": "America Chavez was born with the power to open them.",
       "sourceTitle": "Doctor Strange in the Multiverse of Madness",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1788,7 +1788,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In Doctor Strange in the Multiverse of Madness, what number identifies the universe where the Illuminati are based?",
+      "question": "Which Earth do the Illuminati live on in Doctor Strange in the Multiverse of Madness?",
       "options": [
         {
           "id": "A",
@@ -1808,7 +1808,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Strange and America encounter the Illuminati on Earth-838.",
+      "explanation": "Strange and America meet them on Earth-838.",
       "sourceTitle": "Doctor Strange in the Multiverse of Madness",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1825,7 +1825,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "What term describes a collision of universes that can destroy one or both?",
+      "question": "What is it called when two universes crash into each other?",
       "options": [
         {
           "id": "A",
@@ -1845,7 +1845,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Reed Richards explains the danger of incursions.",
+      "explanation": "An incursion can destroy one universe or both.",
       "sourceTitle": "Doctor Strange in the Multiverse of Madness",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1862,7 +1862,7 @@
       "pack": "multiverse",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In Deadpool & Wolverine, what TVA official recruits Wade Wilson near the beginning?",
+      "question": "Which TVA agent comes for Wade at the start of Deadpool & Wolverine?",
       "options": [
         {
           "id": "A",
@@ -1882,7 +1882,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Paradox informs Wade about the fate of his timeline.",
+      "explanation": "Mr. Paradox tells Wade that his timeline is dying.",
       "sourceTitle": "Deadpool & Wolverine",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -1899,7 +1899,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "easy",
-      "question": "Who plays Charles Xavier in the original X-Men film?",
+      "question": "Who plays Charles Xavier in the first X-Men movie?",
       "options": [
         {
           "id": "A",
@@ -1919,7 +1919,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Stewart plays the older Professor X in the original film.",
+      "explanation": "James McAvoy plays him as a young man in the later movies.",
       "sourceTitle": "X-Men (2000)",
       "referenceUrls": [
         "https://guides.justwatch.com/us/x-men-movies-in-order"
@@ -1935,7 +1935,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "easy",
-      "question": "What name is used by the mutant Erik Lehnsherr?",
+      "question": "What name does Erik Lehnsherr use?",
       "options": [
         {
           "id": "A",
@@ -1955,7 +1955,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Erik uses the identity Magneto.",
+      "explanation": "Magneto can move anything made of metal.",
       "sourceTitle": "X-Men (2000)",
       "referenceUrls": [
         "https://guides.justwatch.com/us/x-men-movies-in-order"
@@ -1971,7 +1971,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "In X-Men (2000), which young mutant absorbs powers through skin contact?",
+      "question": "In X-Men (2000), who takes people's powers by touching them?",
       "options": [
         {
           "id": "A",
@@ -1991,7 +1991,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Rogue's touch can absorb memories and abilities.",
+      "explanation": "Rogue's touch can take memories and powers.",
       "sourceTitle": "X-Men (2000)",
       "referenceUrls": [
         "https://guides.justwatch.com/us/x-men-movies-in-order"
@@ -2007,7 +2007,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "Which teleporting mutant is introduced in X2?",
+      "question": "Which teleporting mutant first shows up in X2?",
       "options": [
         {
           "id": "A",
@@ -2043,7 +2043,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "In X2, who is the military antagonist with a history involving Wolverine?",
+      "question": "Who is the Army man hunting mutants in X2?",
       "options": [
         {
           "id": "A",
@@ -2063,7 +2063,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Stryker is tied to Wolverine's past and the Weapon X program.",
+      "explanation": "William Stryker is part of Wolverine's past.",
       "sourceTitle": "X2",
       "referenceUrls": [
         "https://guides.justwatch.com/us/x-men-movies-in-order"
@@ -2079,7 +2079,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "In X-Men: The Last Stand, which mutant becomes the Phoenix?",
+      "question": "Who becomes the Phoenix in X-Men: The Last Stand?",
       "options": [
         {
           "id": "A",
@@ -2099,7 +2099,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Jean returns with her powerful Phoenix persona.",
+      "explanation": "Jean Grey comes back as the Phoenix.",
       "sourceTitle": "X-Men: The Last Stand",
       "referenceUrls": [
         "https://guides.justwatch.com/us/x-men-movies-in-order"
@@ -2115,7 +2115,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "Which actor plays the younger Magneto?",
+      "question": "Who plays the young Magneto?",
       "options": [
         {
           "id": "A",
@@ -2135,7 +2135,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Fassbender plays Erik in the prequel films.",
+      "explanation": "Michael Fassbender plays Erik from X-Men: First Class on.",
       "sourceTitle": "X-Men: First Class",
       "referenceUrls": [
         "https://guides.justwatch.com/us/x-men-movies-in-order"
@@ -2151,7 +2151,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "hard",
-      "question": "In X-Men: Days of Future Past, whose consciousness is sent back to 1973?",
+      "question": "Who is sent back to 1973 in X-Men: Days of Future Past?",
       "options": [
         {
           "id": "A",
@@ -2171,7 +2171,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Kitty Pryde sends Logan's consciousness into his younger body.",
+      "explanation": "Kitty Pryde sends Logan's mind into his younger body.",
       "sourceTitle": "X-Men: Days of Future Past",
       "referenceUrls": [
         "https://guides.justwatch.com/us/x-men-movies-in-order"
@@ -2187,7 +2187,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "In X-Men: Days of Future Past, who develops the Sentinel program the heroes set out to stop?",
+      "question": "Who builds the Sentinels in X-Men: Days of Future Past?",
       "options": [
         {
           "id": "A",
@@ -2207,7 +2207,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Trask is the scientist behind the Sentinel project.",
+      "explanation": "Bolivar Trask is the scientist behind them.",
       "sourceTitle": "X-Men: Days of Future Past",
       "referenceUrls": [
         "https://guides.justwatch.com/us/x-men-movies-in-order"
@@ -2223,7 +2223,7 @@
       "pack": "x-men-legacy",
       "continuity": "Fox legacy films",
       "difficulty": "medium",
-      "question": "In Logan (2017), what is the name of the young mutant girl Logan protects?",
+      "question": "Who is the young mutant Logan protects in Logan?",
       "options": [
         {
           "id": "A",
@@ -2259,7 +2259,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What is Mister Fantastic's civilian name?",
+      "question": "What is Mister Fantastic's real name?",
       "options": [
         {
           "id": "A",
@@ -2279,7 +2279,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Reed is the scientist and stretchy member of the team.",
+      "explanation": "Reed Richards is the scientist who can stretch.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2296,7 +2296,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "Which member is also called the Invisible Woman?",
+      "question": "Who is the Invisible Woman?",
       "options": [
         {
           "id": "A",
@@ -2316,7 +2316,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Sue can turn invisible and generate force fields.",
+      "explanation": "Sue Storm can turn invisible and make force fields.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2333,7 +2333,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "Which member is the Human Torch?",
+      "question": "Who is the Human Torch?",
       "options": [
         {
           "id": "A",
@@ -2353,7 +2353,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Johnny has flame-based powers.",
+      "explanation": "Johnny Storm can set himself on fire and fly.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2370,7 +2370,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "Which member is known as the Thing?",
+      "question": "Who is the Thing?",
       "options": [
         {
           "id": "A",
@@ -2390,7 +2390,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Ben has a rocky exterior and great strength.",
+      "explanation": "Ben Grimm is made of rock and very strong.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2407,7 +2407,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who plays Reed Richards in the 2025 film?",
+      "question": "Who plays Reed Richards in First Steps?",
       "options": [
         {
           "id": "A",
@@ -2427,7 +2427,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Pascal portrays this incarnation of Mister Fantastic.",
+      "explanation": "Pedro Pascal plays him in the 2025 movie.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2444,7 +2444,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which numbered universe is the team's home in First Steps?",
+      "question": "Which Earth is the team's home in First Steps?",
       "options": [
         {
           "id": "A",
@@ -2464,7 +2464,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "The film takes place in an alternate universe designated Earth-828.",
+      "explanation": "The movie takes place on Earth-828.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2481,7 +2481,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In The Fantastic Four: First Steps, which cosmic being threatens Earth-828?",
+      "question": "Who comes to destroy Earth in First Steps?",
       "options": [
         {
           "id": "A",
@@ -2501,7 +2501,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Galactus is a planet-consuming cosmic entity.",
+      "explanation": "Galactus eats whole planets.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2518,7 +2518,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In The Fantastic Four: First Steps, what is the civilian name of the Silver Surfer?",
+      "question": "What is the Silver Surfer's real name in First Steps?",
       "options": [
         {
           "id": "A",
@@ -2538,7 +2538,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Julia Garner plays Shalla-Bal, the herald of Galactus.",
+      "explanation": "Julia Garner plays Shalla-Bal, who works for Galactus.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2555,7 +2555,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In The Fantastic Four: First Steps, what is the name of Reed and Sue's child?",
+      "question": "What is Reed and Sue's son called?",
       "options": [
         {
           "id": "A",
@@ -2575,7 +2575,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Their son Franklin is central to the film's story.",
+      "explanation": "Franklin is born in First Steps.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2592,7 +2592,7 @@
       "pack": "fantastic-four",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which decade inspires the retro-futuristic look of Earth-828 in The Fantastic Four: First Steps?",
+      "question": "Which decade does the world of First Steps look like?",
       "options": [
         {
           "id": "A",
@@ -2612,7 +2612,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "The production draws on 1960s futuristic design.",
+      "explanation": "It looks like the future as people pictured it in the 1960s.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
@@ -2629,7 +2629,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What is the name of Natasha's adoptive sister?",
+      "question": "Who is Natasha's sister?",
       "options": [
         {
           "id": "A",
@@ -2649,7 +2649,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Yelena was raised alongside Natasha in an undercover family.",
+      "explanation": "Yelena and Natasha grew up in the same fake family of spies.",
       "sourceTitle": "Black Widow",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2666,7 +2666,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What alias is used by Alexei Shostakov?",
+      "question": "What hero name does Alexei Shostakov use?",
       "options": [
         {
           "id": "A",
@@ -2686,7 +2686,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Alexei was the Soviet super-soldier Red Guardian.",
+      "explanation": "Alexei was the Soviet Union's super soldier.",
       "sourceTitle": "Black Widow",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2703,7 +2703,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In The Falcon and the Winter Soldier, who is appointed Captain America by the US government early in the series?",
+      "question": "Who does the government pick as the new Captain America in The Falcon and the Winter Soldier?",
       "options": [
         {
           "id": "A",
@@ -2723,7 +2723,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Walker initially receives the government-backed Captain America role.",
+      "explanation": "John Walker gets the shield first.",
       "sourceTitle": "The Falcon and the Winter Soldier",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2760,7 +2760,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Her body keeps fading in and out, and finding a cure drives her in Ant-Man and the Wasp.",
+      "explanation": "Her body fades in and out. She is looking for a cure in Ant-Man and the Wasp.",
       "sourceTitle": "Ant-Man and the Wasp",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2777,7 +2777,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What superhero name is associated with Bob Reynolds?",
+      "question": "What hero name does Bob Reynolds have?",
       "options": [
         {
           "id": "A",
@@ -2797,7 +2797,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Bob is connected to the powerful Sentry identity.",
+      "explanation": "Bob is the Sentry.",
       "sourceTitle": "Thunderbolts*",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2814,7 +2814,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What team name is announced near the end of Thunderbolts*?",
+      "question": "What name does the team get at the end of Thunderbolts*?",
       "options": [
         {
           "id": "A",
@@ -2834,7 +2834,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Valentina presents the group to the world as the New Avengers.",
+      "explanation": "Valentina calls them the New Avengers.",
       "sourceTitle": "Thunderbolts*",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2851,7 +2851,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Who takes on the Black Panther mantle after T'Challa?",
+      "question": "Who becomes Black Panther after T'Challa?",
       "options": [
         {
           "id": "A",
@@ -2871,7 +2871,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Shuri recreates the heart-shaped herb and becomes Black Panther.",
+      "explanation": "Shuri remakes the heart-shaped herb and becomes Black Panther.",
       "sourceTitle": "Black Panther: Wakanda Forever",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2888,7 +2888,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What underwater kingdom does Namor lead in the MCU?",
+      "question": "Which underwater kingdom does Namor rule in the MCU?",
       "options": [
         {
           "id": "A",
@@ -2908,7 +2908,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "The film calls Namor's civilization Talokan.",
+      "explanation": "In the comics it's Atlantis. In the MCU it's Talokan.",
       "sourceTitle": "Black Panther: Wakanda Forever",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2925,7 +2925,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which tribe is led by M'Baku?",
+      "question": "Which tribe does M'Baku lead?",
       "options": [
         {
           "id": "A",
@@ -2945,7 +2945,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "M'Baku leads the mountain-dwelling Jabari.",
+      "explanation": "The Jabari live in the mountains.",
       "sourceTitle": "Black Panther",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2962,7 +2962,7 @@
       "pack": "new-avengers-and-wakanda",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "In Captain America: Brave New World, what is the civilian identity of the Red Hulk?",
+      "question": "Who turns into Red Hulk in Captain America: Brave New World?",
       "options": [
         {
           "id": "A",
@@ -2982,7 +2982,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Ross transforms into Red Hulk.",
+      "explanation": "President Ross does.",
       "sourceTitle": "Captain America: Brave New World",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -2999,7 +2999,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "easy",
-      "question": "What is Doctor Doom's full name in the comics?",
+      "question": "What is Doctor Doom's full name?",
       "options": [
         {
           "id": "A",
@@ -3019,7 +3019,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Victor von Doom is the ruler and scientist known as Doctor Doom.",
+      "explanation": "He is Victor von Doom.",
       "sourceTitle": "Doctor Doom comics",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3038,7 +3038,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "easy",
-      "question": "Which fictional country does Doctor Doom traditionally rule?",
+      "question": "Which country does Doctor Doom rule?",
       "options": [
         {
           "id": "A",
@@ -3058,7 +3058,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Latveria is Doom's homeland and kingdom.",
+      "explanation": "Latveria is his home and his kingdom.",
       "sourceTitle": "Doctor Doom comics",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3077,7 +3077,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "Which scientist is Doom's longstanding rival?",
+      "question": "Who is Doom's oldest rival?",
       "options": [
         {
           "id": "A",
@@ -3097,7 +3097,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Reed and Doom have a longstanding intellectual and personal rivalry.",
+      "explanation": "Doom and Reed Richards have been rivals since college.",
       "sourceTitle": "Fantastic Four comics",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3116,7 +3116,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "In which comic issue did Doctor Doom debut?",
+      "question": "Which comic did Doctor Doom first appear in?",
       "options": [
         {
           "id": "A",
@@ -3136,7 +3136,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Doom first appeared in Fantastic Four #5 in 1962.",
+      "explanation": "It came out in 1962.",
       "sourceTitle": "Fantastic Four #5 (1962)",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3155,7 +3155,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "Which pair best describes Doom's classic expertise?",
+      "question": "Which two things is Doom a master of?",
       "options": [
         {
           "id": "A",
@@ -3175,7 +3175,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Doom combines advanced technology with mystical study.",
+      "explanation": "Doom mixes science with magic.",
       "sourceTitle": "Doctor Doom comics",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3194,7 +3194,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "What patchwork world is central to the 2015 Secret Wars story?",
+      "question": "What is the planet in the 2015 Secret Wars called?",
       "options": [
         {
           "id": "A",
@@ -3214,7 +3214,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Battleworld contains domains made from remnants of different realities.",
+      "explanation": "Battleworld is built from the pieces of dead worlds.",
       "sourceTitle": "Secret Wars (2015)",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3233,7 +3233,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "hard",
-      "question": "Who rules Battleworld as God Emperor in the 2015 comics?",
+      "question": "Who rules Battleworld in the 2015 Secret Wars?",
       "options": [
         {
           "id": "A",
@@ -3253,7 +3253,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Doom rules the world assembled after the multiverse's destruction.",
+      "explanation": "Doom rules it as God Emperor.",
       "sourceTitle": "Secret Wars (2015)",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3272,7 +3272,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "hard",
-      "question": "Who wrote the 2015 Secret Wars event?",
+      "question": "Who wrote the 2015 Secret Wars?",
       "options": [
         {
           "id": "A",
@@ -3292,7 +3292,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Hickman wrote the 2015 event with art by Esad Ribic.",
+      "explanation": "He also wrote the Avengers comics that lead up to it.",
       "sourceTitle": "Secret Wars (2015)",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3311,7 +3311,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "hard",
-      "question": "Which cosmic entity brings the heroes and villains to Battleworld in the 1984 event?",
+      "question": "Who brings the heroes and villains to Battleworld in the 1984 Secret Wars?",
       "options": [
         {
           "id": "A",
@@ -3331,7 +3331,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "The Beyonder transports the characters to Battleworld.",
+      "explanation": "The Beyonder takes them there to fight.",
       "sourceTitle": "Marvel Super Heroes Secret Wars (1984)",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3350,7 +3350,7 @@
       "pack": "doctor-doom-comics",
       "continuity": "Marvel Comics",
       "difficulty": "hard",
-      "question": "Which artist drew the main 2015 Secret Wars miniseries?",
+      "question": "Who drew the 2015 Secret Wars?",
       "options": [
         {
           "id": "A",
@@ -3370,7 +3370,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Ribic illustrated the main series written by Jonathan Hickman.",
+      "explanation": "Esad Ribic drew it and Jonathan Hickman wrote it.",
       "sourceTitle": "Secret Wars (2015)",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3759,7 +3759,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "In what year was Iron Man first released theatrically?",
+      "question": "What year did Iron Man come out?",
       "options": [
         {
           "id": "A",
@@ -3779,7 +3779,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "The first Iron Man was released in 2008.",
+      "explanation": "It was the first MCU movie.",
       "sourceTitle": "Iron Man",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -3795,7 +3795,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "In what year was the first Avengers film released?",
+      "question": "What year did The Avengers come out?",
       "options": [
         {
           "id": "A",
@@ -3815,7 +3815,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "The Avengers arrived in 2012.",
+      "explanation": "It was the first time the whole team fought together.",
       "sourceTitle": "The Avengers",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -3831,7 +3831,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which Avengers movie was released immediately before Endgame?",
+      "question": "Which Avengers movie came out right before Endgame?",
       "options": [
         {
           "id": "A",
@@ -3851,7 +3851,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Infinity War was the preceding Avengers-titled film.",
+      "explanation": "Infinity War came out in 2018, a year before Endgame.",
       "sourceTitle": "Avengers: Infinity War",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -3867,7 +3867,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which town is the setting of Wanda's sitcom reality?",
+      "question": "Which town does Wanda take over in WandaVision?",
       "options": [
         {
           "id": "A",
@@ -3887,7 +3887,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Wanda's Hex surrounds Westview in New Jersey.",
+      "explanation": "Westview is a small town in New Jersey.",
       "sourceTitle": "WandaVision",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -3903,7 +3903,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What is the identity of Wanda's neighbor Agnes?",
+      "question": "Who is Wanda's neighbor Agnes really?",
       "options": [
         {
           "id": "A",
@@ -3923,7 +3923,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Agnes is revealed to be the witch Agatha Harkness.",
+      "explanation": "Agnes is the witch Agatha Harkness.",
       "sourceTitle": "WandaVision",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -3939,7 +3939,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which Egyptian god is associated with Marc Spector's Moon Knight identity?",
+      "question": "Which Egyptian god does Moon Knight serve?",
       "options": [
         {
           "id": "A",
@@ -3959,7 +3959,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Marc serves as the avatar of Khonshu.",
+      "explanation": "Marc Spector works for Khonshu.",
       "sourceTitle": "Moon Knight",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -3975,7 +3975,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What is Ms. Marvel's civilian name?",
+      "question": "What is Ms. Marvel's real name?",
       "options": [
         {
           "id": "A",
@@ -3995,7 +3995,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Kamala is the teenage hero from Jersey City.",
+      "explanation": "Kamala Khan is a teenager from Jersey City.",
       "sourceTitle": "Ms. Marvel",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -4011,7 +4011,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In the Hawkeye series, who trains alongside Clint Barton?",
+      "question": "Who does Clint Barton train in Hawkeye?",
       "options": [
         {
           "id": "A",
@@ -4031,7 +4031,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Kate becomes Clint's partner and protégé.",
+      "explanation": "Kate Bishop becomes his partner.",
       "sourceTitle": "Hawkeye",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -4047,7 +4047,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What magical journey do Agatha and her coven attempt?",
+      "question": "Where does Agatha take her coven in Agatha All Along?",
       "options": [
         {
           "id": "A",
@@ -4067,7 +4067,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "The coven seeks to traverse the Witches' Road.",
+      "explanation": "They walk the Witches' Road.",
       "sourceTitle": "Agatha All Along",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -4083,7 +4083,7 @@
       "pack": "films-and-series",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What is the civilian identity of Daredevil?",
+      "question": "Who is Daredevil?",
       "options": [
         {
           "id": "A",
@@ -4103,7 +4103,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Matt Murdock is a lawyer and masked vigilante.",
+      "explanation": "Matt Murdock is a lawyer by day.",
       "sourceTitle": "Daredevil",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -4117,37 +4117,35 @@
       "id": "legacy-and-comics-01",
       "type": "single_select",
       "pack": "legacy-and-comics",
-      "continuity": "Legacy Marvel films",
+      "continuity": "Marvel Comics",
       "difficulty": "easy",
-      "question": "Who plays Peter Parker in Sam Raimi's first Spider-Man film?",
+      "question": "Which comic did Spider-Man first appear in?",
       "options": [
         {
           "id": "A",
-          "text": "Tobey Maguire"
+          "text": "The Amazing Spider-Man #1"
         },
         {
           "id": "B",
-          "text": "Tom Holland"
+          "text": "Tales of Suspense #39"
         },
         {
           "id": "C",
-          "text": "Nicholas Hammond"
+          "text": "Amazing Fantasy #15"
         },
         {
           "id": "D",
-          "text": "Andrew Garfield"
+          "text": "Fantastic Four #1"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Maguire leads Raimi's trilogy.",
-      "sourceTitle": "Spider-Man (2002)",
+      "correctOptionId": "C",
+      "explanation": "It came out in 1962. His own comic started the next year.",
+      "sourceTitle": "Amazing Fantasy #15 (1962)",
       "referenceUrls": [
-        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-        "https://guides.justwatch.com/us/x-men-movies-in-order",
-        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+        "https://www.marvel.com/articles/comics/today-in-marvel-history-spider-man-s-first-appearance"
       ],
-      "referenceScope": "direct or general background; review against source title before publication",
-      "spoilerPolicy": "released-story",
+      "referenceScope": "checked against these pages, Dec 2026",
+      "spoilerPolicy": "released-comics",
       "doomsdayReadinessTrack": null,
       "editorialStatus": "draft"
     },
@@ -4155,37 +4153,35 @@
       "id": "legacy-and-comics-02",
       "type": "single_select",
       "pack": "legacy-and-comics",
-      "continuity": "Legacy Marvel films",
-      "difficulty": "medium",
-      "question": "Which actor portrays Peter Parker in the 2012 reboot?",
+      "continuity": "Marvel Comics",
+      "difficulty": "easy",
+      "question": "Who does Captain America punch on the cover of his first comic, in 1941?",
       "options": [
         {
           "id": "A",
-          "text": "Tobey Maguire"
+          "text": "Adolf Hitler"
         },
         {
           "id": "B",
-          "text": "Andrew Garfield"
+          "text": "Red Skull"
         },
         {
           "id": "C",
-          "text": "Tom Holland"
+          "text": "Baron Zemo"
         },
         {
           "id": "D",
-          "text": "Jake Johnson"
+          "text": "Doctor Doom"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Garfield stars in the two Amazing Spider-Man films.",
-      "sourceTitle": "The Amazing Spider-Man (2012)",
+      "correctOptionId": "A",
+      "explanation": "Joe Simon and Jack Kirby made the comic during World War II.",
+      "sourceTitle": "Captain America Comics #1 (1941)",
       "referenceUrls": [
-        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-        "https://guides.justwatch.com/us/x-men-movies-in-order",
-        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+        "https://www.marvel.com/comics/issue/7849"
       ],
-      "referenceScope": "direct or general background; review against source title before publication",
-      "spoilerPolicy": "released-story",
+      "referenceScope": "checked against these pages, Dec 2026",
+      "spoilerPolicy": "released-comics",
       "doomsdayReadinessTrack": null,
       "editorialStatus": "draft"
     },
@@ -4193,37 +4189,36 @@
       "id": "legacy-and-comics-03",
       "type": "single_select",
       "pack": "legacy-and-comics",
-      "continuity": "Sony animated",
+      "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "Who is the central young Spider-Man in the animated 2018 film?",
+      "question": "Who builds Ultron in the comics?",
       "options": [
         {
           "id": "A",
-          "text": "Peter Parker"
+          "text": "Tony Stark"
         },
         {
           "id": "B",
-          "text": "Miguel O'Hara"
+          "text": "Bruce Banner"
         },
         {
           "id": "C",
-          "text": "Ben Reilly"
+          "text": "Reed Richards"
         },
         {
           "id": "D",
-          "text": "Miles Morales"
+          "text": "Hank Pym"
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Miles becomes Spider-Man in his own universe.",
-      "sourceTitle": "Spider-Man: Into the Spider-Verse",
+      "explanation": "In the comics it's Hank Pym, the first Ant-Man. In the movies it's Tony Stark and Bruce Banner.",
+      "sourceTitle": "Ultron (comics)",
       "referenceUrls": [
-        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-        "https://guides.justwatch.com/us/x-men-movies-in-order",
-        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+        "https://www.marvel.com/comics/guides/188/ultron-the-living-automaton",
+        "https://en.wikipedia.org/wiki/Ultron"
       ],
-      "referenceScope": "direct or general background; review against source title before publication",
-      "spoilerPolicy": "released-story",
+      "referenceScope": "checked against these pages, Dec 2026",
+      "spoilerPolicy": "released-comics",
       "doomsdayReadinessTrack": null,
       "editorialStatus": "draft"
     },
@@ -4231,37 +4226,36 @@
       "id": "legacy-and-comics-04",
       "type": "single_select",
       "pack": "legacy-and-comics",
-      "continuity": "Legacy Marvel films",
+      "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "Who plays Blade in the 1998 movie?",
+      "question": "Which hero was not on the team in the first Avengers comic?",
       "options": [
         {
           "id": "A",
-          "text": "Michael Jai White"
+          "text": "Iron Man"
         },
         {
           "id": "B",
-          "text": "Mahershala Ali"
+          "text": "Captain America"
         },
         {
           "id": "C",
-          "text": "Wesley Snipes"
+          "text": "Thor"
         },
         {
           "id": "D",
-          "text": "Jamie Foxx"
+          "text": "The Wasp"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Snipes stars as the vampire hunter.",
-      "sourceTitle": "Blade (1998)",
+      "correctOptionId": "B",
+      "explanation": "The first team was Iron Man, Thor, Hulk, Ant-Man and the Wasp. Captain America joined in issue 4.",
+      "sourceTitle": "The Avengers #1 (1963)",
       "referenceUrls": [
-        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-        "https://guides.justwatch.com/us/x-men-movies-in-order",
-        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+        "https://www.marvel.com/articles/comics/today-in-marvel-history-the-avengers-assemble",
+        "https://en.wikipedia.org/wiki/Avengers_Classic"
       ],
-      "referenceScope": "direct or general background; review against source title before publication",
-      "spoilerPolicy": "released-story",
+      "referenceScope": "checked against these pages, Dec 2026",
+      "spoilerPolicy": "released-comics",
       "doomsdayReadinessTrack": null,
       "editorialStatus": "draft"
     },
@@ -4269,37 +4263,35 @@
       "id": "legacy-and-comics-05",
       "type": "single_select",
       "pack": "legacy-and-comics",
-      "continuity": "Legacy Marvel films",
+      "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "Who plays Johnny Storm in the 2005 Fantastic Four movie?",
+      "question": "In the 2006 comic Civil War, what does the new law make heroes do?",
       "options": [
         {
           "id": "A",
-          "text": "Ioan Gruffudd"
+          "text": "Give the government their real names"
         },
         {
           "id": "B",
-          "text": "Michael B. Jordan"
+          "text": "Give up their powers"
         },
         {
           "id": "C",
-          "text": "Joseph Quinn"
+          "text": "Leave the country"
         },
         {
           "id": "D",
-          "text": "Chris Evans"
+          "text": "Join the X-Men"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Evans played the Human Torch before playing Captain America.",
-      "sourceTitle": "Fantastic Four (2005)",
+      "correctOptionId": "A",
+      "explanation": "Iron Man is for the law and Captain America is against it. The movie Captain America: Civil War borrows their fight.",
+      "sourceTitle": "Civil War (2006)",
       "referenceUrls": [
-        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-        "https://guides.justwatch.com/us/x-men-movies-in-order",
-        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+        "https://www.marvel.com/articles/comics/how-civil-war-happened-in-the-comics-20th-anniversary"
       ],
-      "referenceScope": "direct or general background; review against source title before publication",
-      "spoilerPolicy": "released-story",
+      "referenceScope": "checked against these pages, Dec 2026",
+      "spoilerPolicy": "released-comics",
       "doomsdayReadinessTrack": null,
       "editorialStatus": "draft"
     },
@@ -4307,37 +4299,35 @@
       "id": "legacy-and-comics-06",
       "type": "single_select",
       "pack": "legacy-and-comics",
-      "continuity": "Legacy Marvel films",
+      "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "Who plays Reed Richards in the 2015 film?",
+      "question": "In which 1991 comic does Thanos wipe out half of all life with a snap?",
       "options": [
         {
           "id": "A",
-          "text": "Ioan Gruffudd"
+          "text": "Secret Wars"
         },
         {
           "id": "B",
-          "text": "Miles Teller"
+          "text": "House of M"
         },
         {
           "id": "C",
-          "text": "John Krasinski"
+          "text": "The Infinity Gauntlet"
         },
         {
           "id": "D",
-          "text": "Pedro Pascal"
+          "text": "Civil War"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Teller plays Reed in the 2015 reboot.",
-      "sourceTitle": "Fantastic Four (2015)",
+      "correctOptionId": "C",
+      "explanation": "Jim Starlin wrote it. Infinity War and Endgame borrow from it.",
+      "sourceTitle": "The Infinity Gauntlet (1991)",
       "referenceUrls": [
-        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-        "https://guides.justwatch.com/us/x-men-movies-in-order",
-        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+        "https://en.wikipedia.org/wiki/Infinity_Gauntlet"
       ],
-      "referenceScope": "direct or general background; review against source title before publication",
-      "spoilerPolicy": "released-story",
+      "referenceScope": "checked against these pages, Dec 2026",
+      "spoilerPolicy": "released-comics",
       "doomsdayReadinessTrack": null,
       "editorialStatus": "draft"
     },
@@ -4345,37 +4335,35 @@
       "id": "legacy-and-comics-07",
       "type": "single_select",
       "pack": "legacy-and-comics",
-      "continuity": "Legacy Marvel films",
-      "difficulty": "medium",
-      "question": "What is Deadpool's civilian name?",
+      "continuity": "Marvel Comics",
+      "difficulty": "hard",
+      "question": "Which hero's comic did Wolverine first appear in?",
       "options": [
         {
           "id": "A",
-          "text": "Slade Wilson"
+          "text": "X-Men"
         },
         {
           "id": "B",
-          "text": "Jack Russell"
+          "text": "Hulk"
         },
         {
           "id": "C",
-          "text": "Wade Wilson"
+          "text": "Spider-Man"
         },
         {
           "id": "D",
-          "text": "Marc Spector"
+          "text": "Captain America"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Wade Wilson becomes Deadpool.",
-      "sourceTitle": "Deadpool (2016)",
+      "correctOptionId": "B",
+      "explanation": "Wolverine fights Hulk in The Incredible Hulk #181, from 1974.",
+      "sourceTitle": "The Incredible Hulk #181 (1974)",
       "referenceUrls": [
-        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-        "https://guides.justwatch.com/us/x-men-movies-in-order",
-        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+        "https://www.marvel.com/comics/issue/17198"
       ],
-      "referenceScope": "direct or general background; review against source title before publication",
-      "spoilerPolicy": "released-story",
+      "referenceScope": "checked against these pages, Dec 2026",
+      "spoilerPolicy": "released-comics",
       "doomsdayReadinessTrack": null,
       "editorialStatus": "draft"
     },
@@ -4385,7 +4373,7 @@
       "pack": "legacy-and-comics",
       "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "Which creative duo introduced the Fantastic Four in 1961?",
+      "question": "Who created the Fantastic Four in 1961?",
       "options": [
         {
           "id": "A",
@@ -4405,7 +4393,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Lee and Kirby created Marvel's First Family.",
+      "explanation": "Stan Lee wrote it and Jack Kirby drew it.",
       "sourceTitle": "Fantastic Four #1 (1961)",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -4443,7 +4431,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Lee and Kirby had started the Fantastic Four together two years earlier.",
+      "explanation": "Kirby and Lee had made the Fantastic Four two years earlier.",
       "sourceTitle": "X-Men #1 (1963)",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -4461,7 +4449,7 @@
       "pack": "legacy-and-comics",
       "continuity": "Marvel Comics",
       "difficulty": "medium",
-      "question": "What is the usual designation for the main Marvel Comics universe?",
+      "question": "What number does the main world of the Marvel comics have?",
       "options": [
         {
           "id": "A",
@@ -4481,7 +4469,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Earth-616 is the main Marvel Comics universe.",
+      "explanation": "Most of the comics happen on Earth-616.",
       "sourceTitle": "Marvel Comics",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -4499,7 +4487,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What is the civilian name of Wonder Man in the 2026 series?",
+      "question": "What is Wonder Man's real name?",
       "options": [
         {
           "id": "A",
@@ -4519,7 +4507,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "The series follows aspiring actor Simon Williams.",
+      "explanation": "Simon Williams is the star of the show.",
       "sourceTitle": "Wonder Man",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
@@ -4535,7 +4523,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which actor portrays Simon Williams?",
+      "question": "Who plays Simon Williams?",
       "options": [
         {
           "id": "A",
@@ -4555,7 +4543,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Yahya Abdul-Mateen II leads the series.",
+      "explanation": "Yahya Abdul-Mateen II plays Wonder Man.",
       "sourceTitle": "Wonder Man",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
@@ -4571,7 +4559,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In Wonder Man, which returning MCU character befriends Simon Williams while pursuing acting work?",
+      "question": "Which character from Iron Man 3 becomes Simon's friend in Wonder Man?",
       "options": [
         {
           "id": "A",
@@ -4591,7 +4579,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Trevor returns to acting and forms a friendship with Simon.",
+      "explanation": "Trevor Slattery was the fake Mandarin.",
       "sourceTitle": "Wonder Man",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
@@ -4607,7 +4595,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "What is the profession of Simon Williams?",
+      "question": "What is Simon Williams' job?",
       "options": [
         {
           "id": "A",
@@ -4627,7 +4615,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Simon is seeking his breakthrough in Hollywood.",
+      "explanation": "He is an actor trying to make it in Hollywood.",
       "sourceTitle": "Wonder Man",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
@@ -4643,7 +4631,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "Who plays Matt Murdock in the 2026 season?",
+      "question": "Who plays Matt Murdock in Daredevil: Born Again?",
       "options": [
         {
           "id": "A",
@@ -4663,7 +4651,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Cox reprises his Marvel Television role.",
+      "explanation": "Charlie Cox has played him since 2015.",
       "sourceTitle": "Daredevil: Born Again Season 2",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/daredevil-born-again-cast-guide"
@@ -4679,7 +4667,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "In Daredevil: Born Again Season 2, who is the mayor of New York?",
+      "question": "Who is the mayor of New York in Daredevil: Born Again season 2?",
       "options": [
         {
           "id": "A",
@@ -4699,7 +4687,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Fisk uses his position to pursue Daredevil.",
+      "explanation": "Wilson Fisk uses the job to go after Daredevil.",
       "sourceTitle": "Daredevil: Born Again Season 2",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/daredevil-born-again-cast-guide"
@@ -4715,7 +4703,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which mutant does Sadie Sink portray in Spider-Man: Brand New Day?",
+      "question": "Who does Sadie Sink play in Spider-Man: Brand New Day?",
       "options": [
         {
           "id": "A",
@@ -4735,7 +4723,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Sony identifies Sink's character as Jean Grey.",
+      "explanation": "She plays Jean Grey.",
       "sourceTitle": "Spider-Man: Brand New Day",
       "referenceUrls": [
         "https://www.sonypictures.co.uk/index.php/movies/spider-man-brand-new-day/"
@@ -4751,7 +4739,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "How many solo Spider-Man films featuring Tom Holland had been released including Brand New Day?",
+      "question": "How many Spider-Man movies has Tom Holland led, counting Brand New Day?",
       "options": [
         {
           "id": "A",
@@ -4771,7 +4759,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Brand New Day is Holland's fourth solo Spider-Man movie.",
+      "explanation": "Brand New Day is his fourth.",
       "sourceTitle": "Spider-Man: Brand New Day",
       "referenceUrls": [
         "https://www.sonypictures.co.uk/index.php/movies/spider-man-brand-new-day/"
@@ -4787,7 +4775,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "medium",
-      "question": "Which actor returns as Ultron in VisionQuest?",
+      "question": "Who plays Ultron in VisionQuest?",
       "options": [
         {
           "id": "A",
@@ -4807,7 +4795,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Spader reprises the role of Ultron in the series.",
+      "explanation": "James Spader is back as Ultron.",
       "sourceTitle": "VisionQuest",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-visionquest"
@@ -4823,7 +4811,7 @@
       "pack": "marvel-2026",
       "continuity": "MCU",
       "difficulty": "hard",
-      "question": "Which Stark AI is portrayed by Emily Hampshire?",
+      "question": "Which Stark AI does Emily Hampshire play in VisionQuest?",
       "options": [
         {
           "id": "A",
@@ -4843,7 +4831,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Hampshire plays the human avatar of E.D.I.T.H.",
+      "explanation": "She plays E.D.I.T.H. in human form.",
       "sourceTitle": "VisionQuest",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-visionquest"
@@ -4949,7 +4937,7 @@
           "right": "Ben Grimm"
         }
       ],
-      "explanation": "The four members of Marvel’s First Family.",
+      "explanation": "Together they are the Fantastic Four.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/"
@@ -4990,7 +4978,7 @@
     {
       "id": "match-03",
       "type": "matching",
-      "prompt": "Match each Infinity Stone to what holds it.",
+      "prompt": "Match each Infinity Stone to the object it comes in.",
       "pairs": [
         {
           "left": "Space Stone",
@@ -5009,7 +4997,7 @@
           "right": "Eye of Agamotto"
         }
       ],
-      "explanation": "These are the objects that carry each stone in the movies.",
+      "explanation": "This is how each stone first appears in the movies.",
       "sourceTitle": "Infinity Saga",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -5023,7 +5011,7 @@
       "prompt": "Who am I?",
       "clues": [
         "I am a scientist.",
-        "I come from Earth-828 in First Steps.",
+        "I live on Earth-828.",
         "My body can stretch."
       ],
       "acceptedAnswers": [
@@ -5043,9 +5031,9 @@
       "type": "progressive_clues",
       "prompt": "Who am I?",
       "clues": [
-        "I have appeared in multiple MCU stories.",
-        "I work with the TVA.",
-        "I am an analyst who befriends Loki."
+        "I love jet skis.",
+        "I work for the TVA.",
+        "I become friends with Loki."
       ],
       "acceptedAnswers": [
         "Mobius",
@@ -5064,8 +5052,8 @@
       "type": "progressive_clues",
       "prompt": "Who am I?",
       "clues": [
-        "My comics debut was in the 1960s.",
-        "I combine technology and sorcery.",
+        "I first appeared in a comic in 1962.",
+        "I use both science and magic.",
         "I rule Latveria."
       ],
       "acceptedAnswers": [
@@ -5095,7 +5083,7 @@
         "Sue Storm",
         "Ben Grimm"
       ],
-      "explanation": "Scott Lang is Ant-Man, not a member of this lineup.",
+      "explanation": "Scott Lang is Ant-Man. The fourth member is Johnny Storm.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/"
