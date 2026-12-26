@@ -290,26 +290,8 @@
   ]
  },
  {
-  "id": "news-theory-planet-hulk",
-  "date": "2026-12",
-  "tag": "Fan theory",
-  "title": "Is the arena taken from Planet Hulk?",
-  "body": [
-   "Fans think the next movie will borrow from a 2015 comic set on Battleworld."
-  ],
-  "spoiler": [
-   "In that comic, a Captain America fights in an arena for the Red King, near a land of Hulks and dinosaurs. Doomsday ends with Steve in an arena and Red Hulks on dinosaurs. Marvel hasn't said the two are linked."
-  ],
-  "links": [
-   {
-    "name": "More on Secret Wars",
-    "url": "/secret-wars"
-   }
-  ]
- },
- {
   "id": "news-fury",
-  "date": "2026-12",
+  "date": "2026-12-18",
   "tag": "Report",
   "title": "Nick Fury wasn't in Doomsday, but he may be next",
   "body": [
@@ -324,7 +306,7 @@
  },
  {
   "id": "news-fake-apology",
-  "date": "2026-12",
+  "date": "2026-12-18",
   "tag": "Not true",
   "title": "Marvel did not apologize for Doomsday",
   "body": [
@@ -334,6 +316,24 @@
    {
     "name": "Lead Stories",
     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-marvel-did-not-apologize-for-avengers-doomsday.html"
+   }
+  ]
+ },
+ {
+  "id": "news-theory-planet-hulk",
+  "date": "2026-12",
+  "tag": "Fan theory",
+  "title": "Is the arena taken from Planet Hulk?",
+  "body": [
+   "Fans think the next movie will borrow from a 2015 comic set on Battleworld."
+  ],
+  "spoiler": [
+   "In that comic, a Captain America fights in an arena for the Red King, near a land of Hulks and dinosaurs. Doomsday ends with Steve in an arena and Red Hulks on dinosaurs. Marvel hasn't said the two are linked."
+  ],
+  "links": [
+   {
+    "name": "More on Secret Wars",
+    "url": "/secret-wars"
    }
   ]
  },

@@ -2022,3 +2022,23 @@ a.quiz-flag {
 .vbar i {
   width: var(--w);
 }
+
+/* posters: a wide picture takes two places and shows whole */
+.poster-wall {
+  grid-auto-flow: dense;
+}
+.poster-wall .poster-open.wide {
+  grid-column: span 2;
+}
+.poster-wall .poster-open.wide img {
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: var(--ink);
+  animation: none;
+}
+@media (max-width: 800px) {
+  .poster-wall .poster-open.wide img {
+    height: auto;
+  }
+}

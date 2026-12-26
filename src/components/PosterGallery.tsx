@@ -65,7 +65,7 @@ export function PosterGallery({ shots }: { shots: readonly PosterShot[] }) {
     <>
       <div className="poster-wall">
         {shots.map((p, i) => (
-          <button key={`${p.mark ?? ""}-${p.path}`} id={p.mark} type="button" className="poster-open" onClick={() => setOpen(i)}>
+          <button key={`${p.mark ?? ""}-${p.path}`} id={p.mark} type="button" className={p.w > p.h ? "poster-open wide" : "poster-open"} onClick={() => setOpen(i)}>
             <img
               src={shotSrc(p, "w342")}
               alt={`${p.title}${p.textless ? ", no title text" : ""}`}
