@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Marvel Guide",
     short_name: "Marvel Guide",
-    description: "A simple fan guide to Avengers: Doomsday, Secret Wars and the MCU.",
+    description: "A simple fan guide to Avengers: Doomsday, Secret Wars and the MCU. Unofficial fan project.",
     start_url: "/",
     display: "standalone",
     background_color: "#f6f1e6",

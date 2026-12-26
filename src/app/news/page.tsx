@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { NewsList } from "@/components/news/NewsList";
+import { Card } from "@/components/news/Card";
 import { SpoilerNote } from "@/components/SpoilerNote";
 import { SectionHead } from "@/components/ui";
+import { NEWS } from "@/content";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
@@ -25,7 +26,11 @@ export default function NewsPage() {
             accent="news"
             lede="What's new with Secret Wars and Doomsday, newest first. Each story says how sure it is and where it came from."
           />
-          <NewsList />
+          <div className="newslist">
+            {NEWS.map((n) => (
+              <Card key={n.id} n={n} />
+            ))}
+          </div>
         </div>
       </section>
     </main>

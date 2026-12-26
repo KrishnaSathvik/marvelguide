@@ -306,21 +306,6 @@ main {
   color: var(--red-d);
   text-underline-offset: 3px;
 }
-.siteline {
-  padding: 22px 0 26px;
-  font-size: 14px;
-  color: var(--mute);
-  border-top: 1px solid var(--line);
-  background: var(--white);
-}
-.siteline .wrap {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 18px;
-}
-.siteline a {
-  color: var(--ink);
-}
 
 /* ---------- buttons ---------- */
 .btn {
@@ -1036,26 +1021,6 @@ main {
   font-weight: 600;
   font-size: 17px;
 }
-.jumps {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 22px 0 0;
-  padding: 0;
-  list-style: none;
-}
-.jumps a {
-  display: inline-block;
-  padding: 8px 13px;
-  font-weight: 600;
-  font-size: 15px;
-  text-decoration: none;
-  background: var(--paper);
-  border: 1px solid var(--line);
-}
-.jumps a:hover {
-  border-color: var(--ink);
-}
 
 /* ---------- who's left ---------- */
 .fates {
@@ -1633,9 +1598,6 @@ a.quiz-flag {
 .chapters.words h2 {
   font-size: 25px;
   margin-bottom: 6px;
-}
-.siteline .wrap {
-  padding-right: 90px;
 }
 
 /* ---------- secret wars page ---------- */

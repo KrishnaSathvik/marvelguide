@@ -208,7 +208,7 @@ function Orders() {
         ))}
       </div>
       <Why label="Only have a weekend?">
-        <Link href="/guide/watch" style={{ color: "var(--yellow)" }}>
+        <Link href="/guide/watch">
           Watch these six
         </Link>
         .

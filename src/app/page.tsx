@@ -2,11 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Art } from "@/components/Art";
-import { AskButton } from "@/components/AskButton";
 import { Countdown } from "@/components/Countdown";
 import { HeroSearch } from "@/components/HeroSearch";
 import { NEWS, newsDate } from "@/content";
-import { chatAvailability } from "@/lib/chat/config";
 import { pageMeta } from "@/lib/seo";
 
 const TITLE = "Marvel Guide: Doomsday Explained and the Road to Secret Wars";
@@ -40,7 +38,6 @@ const NOT_SEEN = [
 
 export default function HomePage() {
   const [lead, ...rest] = NEWS;
-  const chat = chatAvailability().open;
   return (
     <main>
       <section className="home-hero">
@@ -141,35 +138,6 @@ export default function HomePage() {
                 <span>{c.text}</span>
               </Link>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="home-block">
-        <div className="wrap">
-          <div className="hd">
-            <h2>More Marvel</h2>
-          </div>
-          <div className="links3">
-            <Link className="go" href="/mcu/basics/what-is-the-mcu">
-              <b>MCU Explained</b>
-              <span>New here? Every movie, hero, villain and universe.</span>
-            </Link>
-            <Link className="go" href="/quizzes">
-              <b>Marvel quiz</b>
-              <span>Test yourself, or guess what happens in Secret Wars.</span>
-            </Link>
-            {chat ? (
-              <AskButton className="go">
-                <b>Ask the Watcher</b>
-                <span>Our AI guide answers any Marvel question.</span>
-              </AskButton>
-            ) : (
-              <Link className="go" href="/faq">
-                <b>Questions and answers</b>
-                <span>Short answers to what fans ask most.</span>
-              </Link>
-            )}
           </div>
         </div>
       </section>

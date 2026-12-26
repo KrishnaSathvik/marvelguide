@@ -13,8 +13,7 @@ export const TABS = [
 export const MORE_LINKS = [
   { href: "/posters", label: "Posters" },
   { href: "/faq", label: "FAQ" },
-  { href: "/links", label: "Official links" },
-  { href: "/privacy", label: "Privacy" },
+  { href: "/links", label: "Links" },
 ] as const;
 
 export const GUIDE_STEPS = [

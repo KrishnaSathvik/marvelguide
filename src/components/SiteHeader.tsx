@@ -164,17 +164,3 @@ export function Subnav() {
     </nav>
   );
 }
-
-/** One quiet line at the bottom of every page. The full-screen chat goes without it. */
-export function SiteLine() {
-  const pathname = usePathname() ?? "/";
-  if (pathname === "/ask") return null;
-  return (
-    <div className="siteline">
-      <div className="wrap">
-        <span>Unofficial fan site, not made by Marvel or Disney.</span>
-        <Link href="/privacy">Privacy</Link>
-      </div>
-    </div>
-  );
-}

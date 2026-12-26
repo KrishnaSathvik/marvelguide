@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Art } from "@/components/Art";
 import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
@@ -26,14 +25,6 @@ export default function ExplainedPage() {
             accent="ending, explained"
             lede="Doom wins. The last two Earths collide, and he turns what's left into one world that he rules. Here is how it gets there, in eight short parts."
           />
-          <ul className="jumps" aria-label="On this page">
-            <li>
-              <a href="#new-world">Skip to the ending</a>
-            </li>
-            <li>
-              <a href="#credits">Credits scenes</a>
-            </li>
-          </ul>
           <div className="chapters">
             {EXPLAINED.map((ch, i) => (
               <article key={ch.id} id={ch.id}>
@@ -67,9 +58,6 @@ export default function ExplainedPage() {
               </article>
             ))}
           </div>
-          <p className="lede">
-            Next: <Link href="/guide/doom">why Doom did it</Link>, or <Link href="/doomsday/fates">who&apos;s left</Link>.
-          </p>
           <Pager {...doomsdayNeighbors("/doomsday/explained")} />
         </div>
       </section>

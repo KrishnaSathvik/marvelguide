@@ -353,7 +353,7 @@ export function ChatBox({
             )}
           </form>
         )}
-        <p className="cb-note">The Watcher can make mistakes. It reads this guide and trusted news sites.</p>
+        <p className="cb-note">Unofficial fan guide · rumors labelled</p>
       </div>
     </div>
   );

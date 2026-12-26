@@ -5,7 +5,7 @@ import { ArtProvider } from "@/components/ArtProvider";
 import { ChatLauncher } from "@/components/chat/ChatLauncher";
 import { HashRedirect } from "@/components/HashRedirect";
 import { Search } from "@/components/Search";
-import { SiteHeader, SiteLine, Subnav } from "@/components/SiteHeader";
+import { SiteHeader, Subnav } from "@/components/SiteHeader";
 import { getArtMap } from "@/lib/art";
 import { chatAvailability } from "@/lib/chat/config";
 import { SITE } from "@/lib/seo";
@@ -58,9 +58,6 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           <Subnav />
         </Suspense>
         <ArtProvider map={art}>{children}</ArtProvider>
-        <Suspense fallback={null}>
-          <SiteLine />
-        </Suspense>
         <HashRedirect />
         <Suspense fallback={null}>
           <Search />

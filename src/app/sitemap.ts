@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["guide", GUIDE_STEPS.filter((s) => s.slug !== "doom").map((s) => `/guide/${s.slug}`)],
     ["quiz", ["/quizzes", "/doomsday/quiz", "/doomsday/predictions", ...quizzes.map((page) => `/quizzes/${page.slug}`)]],
     ["mcu", MCU_GROUPS.flatMap((g) => g.chapters.map((c) => `/mcu/${g.slug}/${c.slug}`))],
-    ["posters", ["/posters", "/links", "/privacy"]],
+    ["posters", ["/posters", "/links"]],
   ];
   return groups.flatMap(([part, paths]) =>
     paths.map((path) => ({ url: `${SITE.url}${path}`, lastModified: new Date(`${CHANGED[part]}T00:00:00.000Z`) })),
