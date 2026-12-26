@@ -293,12 +293,10 @@ function pageLink(page: QuizPageInfo): QuizLink {
   return { href: `/quizzes/${page.slug}`, title: page.title };
 }
 
-/** Previous and next inside the list the visitor started: a category, or a way to play. */
+/** Previous and next inside the list the visitor started, in the order the Quiz page shows them. */
 export function quizNeighbors(href: string): { prev: QuizLink; next: QuizLink } {
   const sets = QUIZ_PAGES.filter((page) => page.kind === "pack" || page.kind === "mix").map(pageLink);
-  const ways = [
-    ...["daily", "easy", "hard", "challenges", "readiness", "review"].flatMap((kind) => QUIZ_PAGES.filter((page) => page.kind === kind)),
-  ].map(pageLink);
+  const ways = QUIZ_PAGES.filter((page) => page.kind !== "pack" && page.kind !== "mix").map(pageLink);
   const list = sets.some((item) => item.href === href) ? sets : ways.some((item) => item.href === href) ? ways : null;
   if (!list) return { prev: HUB, next: sets[0] ?? HUB };
   const index = list.findIndex((item) => item.href === href);

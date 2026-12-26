@@ -1678,6 +1678,12 @@ a.quiz-flag {
   max-width: 860px;
   margin-top: 24px;
 }
+.q-results {
+  margin-top: 24px;
+}
+.q-card p + .btn {
+  margin-top: 16px;
+}
 .q-polls {
   max-width: 860px;
   margin-top: 20px;

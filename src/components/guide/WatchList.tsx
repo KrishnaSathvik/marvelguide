@@ -1,11 +1,11 @@
 "use client";
 
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Art } from "@/components/Art";
 import { ENCORE_POSTER, PosterFrame } from "@/components/EncorePosters";
 import { Icon } from "@/components/Icon";
 import { C, CAST, OFFICIAL, TRACKS, WATCH, type TrackKey } from "@/content";
-import { useSearchReveal } from "@/lib/search-events";
+import { requestReveal, useSearchReveal } from "@/lib/search-events";
 
 /* Same storage keys as the legacy site. */
 const KEY = "rtd-v3";
@@ -80,6 +80,16 @@ export function WatchList() {
       write(TRACK_KEY, tr);
     }
   });
+  // A link from elsewhere (/guide/watch#watch-xmen) opens the right list the same way, then scrolls to the title.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (!id.startsWith("watch-")) return;
+    const timers = [
+      setTimeout(() => requestReveal(id), 0),
+      setTimeout(() => document.getElementById(id)?.scrollIntoView({ block: "center" }), 120),
+    ];
+    return () => timers.forEach(clearTimeout);
+  }, []);
 
   const setDone = (next: Record<string, 1>) => write(KEY, JSON.stringify(next));
   const toggle = (id: string) => {
