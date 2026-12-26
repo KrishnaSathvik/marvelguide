@@ -25,11 +25,11 @@ export function StoryStep() {
             media={
               <>
                 {CHAPTER_STILL[s.h] ? (
-                  <PosterFrame src={CHAPTER_STILL[s.h].src} alt={CHAPTER_STILL[s.h].alt} fit="contain" />
+                  <PosterFrame src={CHAPTER_STILL[s.h].src} alt={CHAPTER_STILL[s.h].alt} fit="cover" />
                 ) : (
                   <Art
                     artKey={i < 6 ? `story-${i + 1}` : i === STORY.length - 1 ? "story-7" : `story-bridge-${i}`}
-                    fit="contain"
+                    fit="cover"
                     alt={`${s.w}: ${s.h}`}
                     label={s.w}
                     icon={s.i}

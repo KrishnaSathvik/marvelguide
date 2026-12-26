@@ -12,11 +12,14 @@ export const metadata: Metadata = pageMeta({
   path: "/doomsday/reviews",
 });
 
+/** Red for a low score and green for a high one, so the split shows at a glance. */
+const TONE: Record<string, string> = { Critics: "low", "Critics' average": "low", Audience: "high" };
+
 function Scores({ items }: { items: Score[] }) {
   return (
     <div className="scores">
       {items.map((s) => (
-        <article key={s.label} className="score">
+        <article key={s.label} className={`score ${TONE[s.label] ?? ""}`}>
           <b>{s.value}</b>
           <h3>{s.label}</h3>
           <p>{s.detail}</p>

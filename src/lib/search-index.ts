@@ -211,7 +211,7 @@ function build(): SearchItem[] {
   VILLAINS.forEach((v) => add("Villain", v.n, `${v.p} · ${v.sc} threat`, mcu("e-villains"), v.id, "skull"));
   TEAMS_E.forEach((t) => add("Team", t.n, `${t.e} — ${t.p} Members: ${t.m}`, mcu("e-teams"), t.id, "shield"));
   EARTHS.forEach((e) => add("Universe", `${/^\d/.test(e.n) ? "Earth-" + e.n : e.n} — ${e.t}`, e.p, mcu("e-multiverse"), e.id, "globe"));
-  TIERS.forEach((t, i) => add("Power tier", `${t[0]} (${t[1]})`, t[3].join(", "), mcu("e-power"), `tier-${6 - i}`, "gauge"));
+  TIERS.forEach((t, i) => add("Ranking", `${t[0]} (${t[1]})`, t[3].join(", "), mcu("e-power"), `tier-${6 - i}`, "gauge"));
   add(
     "Diagram",
     "How it all connects",
@@ -248,7 +248,7 @@ export const SEARCH_GROUPS: Record<string, string[] | null> = {
   All: null,
   "Films & shows": ["Film", "Series", "Poster", "Watch list", "Watch order", "Phase"],
   People: ["Character", "Hero", "Villain", "Team"],
-  Lore: ["Term", "Universe", "Infinity Stone", "Tech", "Power tier", "Event", "Topic", "Time-travel rule", "Story", "Diagram", "Encyclopedia part", "Quiz"],
+  Lore: ["Term", "Universe", "Infinity Stone", "Tech", "Ranking", "Event", "Topic", "Time-travel rule", "Story", "Diagram", "Encyclopedia part", "Quiz"],
   News: ["Latest", "Rumor"],
 };
 
@@ -262,6 +262,5 @@ export const typeLabel = (t: string) =>
       "Official link": "Link",
       "Time-travel rule": "Lore",
       "Infinity Stone": "Stone",
-      "Power tier": "Power",
     }) as Record<string, string>
   )[t] ?? t;

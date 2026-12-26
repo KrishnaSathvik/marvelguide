@@ -905,12 +905,12 @@ main {
   justify-content: flex-start;
 }
 .nc h3,
-.nc > h2 {
-  font-size: 26px;
+.newslist .nc h2 {
+  font-size: 25px;
   line-height: 1.06;
   margin-top: 12px;
 }
-.newslist .nc.big > h2 {
+.newslist .nc.big h2 {
   font-size: clamp(32px, 4vw, 48px);
   max-width: 24ch;
 }
@@ -1456,7 +1456,7 @@ a.quiz-flag {
   border: 2px solid var(--ink);
 }
 .chapters .art img {
-  object-position: 50% 22%;
+  object-position: 50% 6% !important;
 }
 @media (max-width: 759px) {
   .chapters .art {
@@ -1634,8 +1634,8 @@ a.quiz-flag {
   font-size: 25px;
   margin-bottom: 6px;
 }
-.siteline {
-  padding-right: 80px;
+.siteline .wrap {
+  padding-right: 90px;
 }
 
 /* ---------- secret wars page ---------- */
@@ -1757,4 +1757,210 @@ a.quiz-flag {
   border-width: 2px;
   min-width: 88px;
   justify-content: center;
+}
+
+/* ---------- finishing touches ---------- */
+.nc .body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.nc .src {
+  gap: 4px 16px;
+}
+.nc .src a,
+.score a {
+  color: var(--ink2);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.nc .src a:hover,
+.score a:hover {
+  color: var(--red);
+}
+.score a {
+  display: inline-block;
+  margin-top: 10px;
+}
+.score {
+  border-top-width: 8px;
+}
+.score.low {
+  border-top-color: var(--red);
+}
+.score.high {
+  border-top-color: #15803d;
+}
+.score.low b {
+  color: var(--red-d);
+}
+.score.high b {
+  color: #15803d;
+}
+@media (min-width: 900px) {
+  .newslist .nc.big {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: 0 34px;
+    align-items: start;
+  }
+  .newslist .nc.big .drawings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 0;
+  }
+}
+.newslist .nc.big .drawings {
+  margin-top: 0;
+}
+@media (max-width: 899px) {
+  .newslist .nc.big .body {
+    margin-top: 18px;
+  }
+}
+.home-news .lead-story img {
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  object-position: 50% 28%;
+}
+@media (max-width: 480px) {
+  .home-hero .acts {
+    gap: 10px;
+  }
+  .home-hero .acts .btn {
+    flex: 1 1 0;
+    justify-content: center;
+    padding: 13px 8px;
+    font-size: 15.5px;
+    white-space: nowrap;
+  }
+}
+.head-pic {
+  display: grid;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.head-pic .art,
+.known-row .shot {
+  border: 2px solid var(--ink);
+}
+.head-pic .art {
+  aspect-ratio: 16/9;
+}
+@media (min-width: 860px) {
+  .head-pic {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+.known-row {
+  display: grid;
+  gap: 24px;
+}
+.secret-wars .known-row .shot {
+  margin-top: 20px;
+}
+@media (min-width: 900px) {
+  .known-row {
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+  }
+}
+.fate .ph small {
+  display: none;
+}
+.q-card .top small.d {
+  font-size: 16px;
+}
+.q-polls > .btn {
+  justify-self: start;
+  align-self: flex-start;
+  width: auto;
+}
+@media (min-width: 700px) {
+  .q-polls .nc {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 24px;
+  }
+  .q-polls .q-actions {
+    margin-top: 0;
+  }
+}
+@media (max-width: 699px) {
+  .quizgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .quizgrid .go {
+    padding: 14px;
+  }
+  .quizgrid .go b {
+    font-size: 21px;
+  }
+  .quizgrid .go span {
+    font-size: 14.5px;
+    line-height: 1.4;
+  }
+}
+@media (max-width: 640px) {
+  /* Long filter rows slide sideways instead of filling the first screen. */
+  .fbar {
+    flex-wrap: nowrap;
+    max-width: calc(100% + 16px);
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-right: -16px;
+    padding-right: 16px;
+  }
+  .fbar::-webkit-scrollbar {
+    display: none;
+  }
+  .ftools > .fbar {
+    flex: 0 0 calc(100% + 16px);
+  }
+  .fbar > * {
+    flex: none;
+  }
+}
+.tier .tl b {
+  font-family: var(--label);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  text-transform: none;
+}
+.tier .tl small {
+  font-family: var(--body);
+  font-size: 14px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+@media (min-width: 641px) {
+  .tier {
+    grid-template-columns: 240px 1fr;
+  }
+}
+@media (max-width: 700px) {
+  /* Diagrams keep a readable size and slide sideways. */
+  .wide-pic {
+    overflow-x: auto;
+  }
+  .wide-pic svg {
+    width: 760px;
+    max-width: none;
+  }
+}
+.wrap > .why {
+  background: var(--paper);
+  color: var(--ink);
+  border: 0;
+  max-width: 760px;
+}
+.wrap > .why b {
+  color: var(--ink);
 }

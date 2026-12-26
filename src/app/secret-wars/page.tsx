@@ -19,6 +19,9 @@ export const metadata: Metadata = pageMeta({
 /** Enough to get the story. The rest are one tap away on YouTube. */
 const VIDEOS = SECRET_WARS_VIDEOS.slice(0, 4);
 
+/** The one picture above the comics gate: Doom on his throne. */
+const POWER = AFTER_DOOMSDAY.find((chapter) => chapter.art)?.art;
+
 function Chapter({ chapter }: { chapter: StoryChapter }) {
   return (
     <article id={chapter.id} className="box">
@@ -54,14 +57,22 @@ export default function SecretWarsPage() {
           <h2 className="h3" id="known">
             What we know
           </h2>
-          <dl className="known">
-            {KNOWN.map((k) => (
-              <div key={k.h}>
-                <dt>{k.h}</dt>
-                <dd>{k.p}</dd>
-              </div>
-            ))}
-          </dl>
+          <div className="known-row">
+            <dl className="known">
+              {KNOWN.map((k) => (
+                <div key={k.h}>
+                  <dt>{k.h}</dt>
+                  <dd>{k.p}</dd>
+                </div>
+              ))}
+            </dl>
+            {POWER && (
+              <figure className="shot">
+                <Image src={POWER.src} alt={POWER.alt} width={POWER.w} height={POWER.h} sizes="(max-width: 900px) 100vw, 380px" />
+                <figcaption>{POWER.cap}</figcaption>
+              </figure>
+            )}
+          </div>
           <p className="lede">
             See the <Link href="/news">latest news</Link>, or <Link href="/doomsday/predictions">make your own guesses</Link>.
           </p>
@@ -71,7 +82,7 @@ export default function SecretWarsPage() {
           </h2>
           <div className="grid g3">
             {AFTER_DOOMSDAY.map((chapter) => (
-              <Chapter key={chapter.id} chapter={chapter} />
+              <Chapter key={chapter.id} chapter={{ ...chapter, art: undefined }} />
             ))}
           </div>
           <p className="lede">

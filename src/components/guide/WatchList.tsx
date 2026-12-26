@@ -132,13 +132,13 @@ export function WatchList() {
           ) : (
             <>
               <b>
-                {n}/{ids.length}
+                {n} of {ids.length}
               </b>{" "}
               watched
               {total > 0 && (
                 <>
                   {" "}
-                  · <b>{fmt(left)}</b> to go of ~{fmt(total)}
+                  · about <b>{fmt(left)}</b> to go
                 </>
               )}
             </>

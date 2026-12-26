@@ -34,6 +34,15 @@ function Sources({ links }: { links: NewsItem["links"] }) {
 export function Card({ n }: { n: NewsItem }) {
   return (
     <article className={n.big ? "nc big" : "nc"} id={n.id}>
+      {n.images && <Drawings images={n.images} credit="Drawings posted by Robert Downey Jr. on Instagram, December 25, 2026." />}
+      <Body n={n} />
+    </article>
+  );
+}
+
+function Body({ n }: { n: NewsItem }) {
+  return (
+    <div className="body">
       <div className="top">
         <span className={`tag ${TAG_CLASS[n.tag]}`}>{n.tag}</span>
         <time dateTime={n.date}>{newsDate(n)}</time>
@@ -42,7 +51,6 @@ export function Card({ n }: { n: NewsItem }) {
       {n.body.map((p) => (
         <p key={p}>{p}</p>
       ))}
-      {n.images && <Drawings images={n.images} credit="Drawings posted by Robert Downey Jr. on Instagram, December 25, 2026." />}
       {n.spoiler && (
         <Spoiler>
           {n.spoiler.map((p) => (
@@ -60,6 +68,6 @@ export function Card({ n }: { n: NewsItem }) {
         </Spoiler>
       )}
       <Sources links={n.links} />
-    </article>
+    </div>
   );
 }

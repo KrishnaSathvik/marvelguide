@@ -11,7 +11,7 @@ export function SacredTimeline() {
   const label = { style: { fontFamily: "var(--label)", fontWeight: 700 } } as const;
   const body = { style: { fontFamily: "var(--body)" } } as const;
   return (
-    <div className="tsvg rv" id="tsvg">
+    <div className="tsvg rv wide-pic" id="tsvg">
       <svg viewBox="0 0 1000 360" role="img" aria-label="Diagram: the Sacred Timeline, Loki's choice, and the branching multiverse">
         <rect x="0" y="0" width="470" height="360" fill="#f6f1e3" />
         <rect x="470" y="0" width="110" height="360" fill="#efe9fb" />
@@ -84,16 +84,16 @@ const NODES: [string, string, string][] = [
   ["Iron Man", "where it began", C.red],
   ["The Avengers", "assembled by Fury", C.gold],
   ["Thanos", "the Snap & Blip", C.purple],
-  ["Time Heist", "cracks the timeline", C.teal],
-  ["The Multiverse", "infinite branches", C.blue],
-  ["Doomsday", "the collision point", C.green],
+  ["Time Heist", "opens new timelines", C.teal],
+  ["The Multiverse", "many worlds", C.blue],
+  ["Doomsday", "worlds collide", C.green],
 ];
 
 /** Connection map: 1→6 flow across the two saga bands (legacy `#cmap`). */
 export function ConnectionMap() {
   const label = { style: { fontFamily: "var(--label)", fontWeight: 700 } } as const;
   return (
-    <div className="map rv" id="cmap">
+    <div className="map rv wide-pic" id="cmap">
       <svg viewBox="0 0 1000 480" role="img" aria-label="Connection map: how the MCU's big events lead to Doomsday">
         <defs>
           <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
@@ -104,9 +104,9 @@ export function ConnectionMap() {
         <rect x="12" y="258" width="976" height="208" fill="#e3eafb" stroke="#111" strokeWidth="3" />
         <g {...label} letterSpacing="2" fill="#111">
           <text x="32" y="44" fontSize="15">INFINITY SAGA · 2008–2019</text>
-          <text x="968" y="44" fontSize="12" textAnchor="end" fill="#6b5a1e">THREAD: THE SIX INFINITY STONES</text>
+          <text x="968" y="44" fontSize="12" textAnchor="end" fill="#6b5a1e">THE SIX INFINITY STONES</text>
           <text x="32" y="290" fontSize="15">MULTIVERSE SAGA · 2021–2027</text>
-          <text x="968" y="290" fontSize="12" textAnchor="end" fill="#2a4a9a">THREAD: THE TVA &amp; INCURSIONS</text>
+          <text x="968" y="290" fontSize="12" textAnchor="end" fill="#2a4a9a">WORLDS START TO CRASH</text>
         </g>
         {NODES.map(([title, sub, col], i) => {
           const row = i < 4 ? 0 : 1;

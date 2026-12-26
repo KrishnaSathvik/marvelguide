@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
 import { Spoiler } from "@/components/Spoiler";
 import { FAQ } from "@/content";
-import { faqParts, faqPlain, isFaqLink, type FaqPart } from "@/lib/faq";
+import { faqParts, faqPlain, type FaqPart } from "@/lib/faq";
 import { SectionHead } from "@/components/ui";
 
 export const metadata: Metadata = pageMeta({
@@ -93,10 +93,7 @@ function FaqAnswers() {
   ));
 }
 
-/**
- * Spoiler answers wait behind a button. Their links sit under it.
- * A destination already linked higher on the page is left out.
- */
+/** Spoiler answers wait behind a button, links included. */
 function Answer({ q, seen }: { q: (typeof FAQ)[number]; seen: Set<string> }) {
   const parts = faqParts(q.a);
   if (!q.sp) {
@@ -106,22 +103,12 @@ function Answer({ q, seen }: { q: (typeof FAQ)[number]; seen: Set<string> }) {
       </p>
     );
   }
-  const links = parts.filter(isFaqLink).filter((part) => firstTime(seen, part.href));
   return (
-    <>
       <Spoiler label="Show answer" style={{ margin: "4px 18px 16px" }}>
-        <p style={{ padding: 0 }}>{faqPlain(q.a)}</p>
-      </Spoiler>
-      {links.length > 0 && (
-        <p>
-          {links.map((part, i) => (
-            <Fragment key={part.href}>
-              {i > 0 && " · "}
-              <FaqAnchor href={part.href}>{part.label}</FaqAnchor>
-            </Fragment>
-          ))}
+        <p style={{ padding: 0 }}>
+          <AnswerText parts={parts} seen={new Set()} />
         </p>
-      )}
-    </>
+      </Spoiler>
+
   );
 }
