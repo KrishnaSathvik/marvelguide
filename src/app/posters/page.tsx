@@ -57,8 +57,11 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
     };
   }
   return pageMeta({
-    title: page > 1 ? `Marvel Movie Posters${nth}` : "Marvel Movie Posters: Doomsday, Secret Wars and Every MCU Film",
-    description: `${shots.length} Marvel posters in full size: Secret Wars art, every Avengers: Doomsday poster, and all the MCU movies.`,
+    title: page > 1 ? `Marvel Movie Posters${nth}` : "Marvel Movie Posters: Doomsday, Secret Wars and More",
+    description:
+      page > 1
+        ? `Page ${page} of our Marvel movie posters in full size, newest movies first.`
+        : `${shots.length} Marvel posters in full size: Secret Wars art, every Avengers: Doomsday poster, and all the MCU movies.`,
     path,
   });
 }

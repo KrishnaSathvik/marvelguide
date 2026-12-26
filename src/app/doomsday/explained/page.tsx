@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata: Metadata = pageMeta({
   title: "Avengers: Doomsday Ending Explained",
   description:
-    "The ending of Avengers: Doomsday in plain words: why the worlds crash, what Doom wins, both credits scenes, and how it leads to Secret Wars.",
+    "What happens at the end of Avengers: Doomsday, in plain words. Both credits scenes too, and how it all leads to Secret Wars. Contains spoilers.",
   path: "/doomsday/explained",
 });
 

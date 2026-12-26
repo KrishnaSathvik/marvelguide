@@ -313,7 +313,7 @@ function Orders() {
 }
 
 /** Page heading and intro. `seo` is the search title when the heading alone is too short. */
-export const CHAPTER_META: Record<string, { title: string; seo: string; lede: string }> = {
+export const CHAPTER_META: Record<string, { title: string; seo: string; lede: string; /** For search results, when the page's own intro is too short. */ description?: string }> = {
   "e-mcu": {
     title: "What is the MCU?",
     seo: "What Is the MCU? Marvel's Movie Universe Explained",
@@ -328,16 +328,19 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
     title: "Every MCU film",
     seo: "All MCU Movies in Order of Release",
     lede: "Here are all 40 movies in the order they came out. You can filter by saga or phase.",
+    description: "All 40 Marvel Studios movies in release order, from Iron Man to Avengers: Secret Wars. See the year and phase of each one, and filter by saga.",
   },
   "e-series": {
     title: "Every Disney+ series",
-    seo: "All Marvel Disney+ Series in Order",
+    seo: "Every Marvel Disney+ Series, Explained",
     lede: "The shows have been part of the story since 2021. Animated ones, like What If…?, take place in other universes.",
+    description: "Every Marvel series on Disney+, from WandaVision and Loki to Daredevil: Born Again. What each one is about, and which ones matter for the movies.",
   },
   "e-stones": {
     title: "The Infinity Stones",
     seo: "The 6 Infinity Stones Explained",
     lede: "Here's what each of the six stones does, where it shows up and where it ends up.",
+    description: "The names and powers of all six Infinity Stones: Space, Mind, Reality, Power, Time and Soul. What each one does and where it ends up.",
   },
   "e-infinity": {
     title: "Thanos and the Snap",
@@ -348,6 +351,7 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
     title: "All characters",
     seo: "MCU Characters List: 77 Heroes and Who Plays Them",
     lede: "77 heroes and allies from three universes. Pick a team, or search by name or actor.",
+    description: "All the main Marvel movie heroes and allies in one list, with the actor who plays each one. Pick a team, or search by name.",
   },
   "e-villains": {
     title: "The villains",
@@ -358,26 +362,31 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
     title: "The teams",
     seo: "Every MCU Team: Avengers, X-Men, Fantastic Four and More",
     lede: "Here's who's on which team, from the Avengers to the X-Men.",
+    description: "Who's on each Marvel team: the Avengers, New Avengers, Guardians of the Galaxy, Fantastic Four, X-Men, Illuminati and Young Avengers.",
   },
   "e-power": {
     title: "Who's strongest?",
     seo: "Strongest MCU Characters, Ranked",
     lede: "This is our own ranking, based on what each character has done on screen. You can disagree.",
+    description: "Who's the strongest Marvel character in the movies? Our own ranking in six tiers, based on what each one has done on screen.",
   },
   "e-tva": {
     title: "The TVA and timelines",
     seo: "The TVA and the Sacred Timeline Explained",
     lede: "Here's who guards time, what a variant is and what Loki changed.",
+    description: "What the TVA is in Marvel, how the Sacred Timeline works, what a variant is, and what Loki changed at the end of season 2.",
   },
   "e-multiverse": {
     title: "The multiverse",
     seo: "The MCU Multiverse Explained: Every Known Earth",
     lede: "Here's every universe we've seen so far, and how people get from one to another.",
+    description: "Every universe the Marvel movies have shown so far, from Earth-616 to Earth-828, and how people get from one to another.",
   },
   "e-time": {
     title: "Time travel",
     seo: "How Time Travel Works in the MCU",
     lede: "These are the rules from Endgame, made simple. The main one is that you can't change your own past.",
+    description: "The Avengers: Endgame time travel rules, made simple. Why you can't change your own past, and what happens when you try.",
   },
   "e-tech": {
     title: "Gear and magic objects",
@@ -388,6 +397,7 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
     title: "Watch orders",
     seo: "Best Order to Watch the MCU",
     lede: "There's no wrong order. Just pick the one that fits the time you have.",
+    description: "The best order to watch the Marvel movies and shows: release order, story order, or a short list of about eight if you're new.",
   },
 };
 

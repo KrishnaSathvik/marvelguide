@@ -215,11 +215,19 @@
     cursor: pointer;
     transition: transform 0.12s, box-shadow 0.12s, opacity 0.15s;
   }
-  /* Phones: step aside while the Back / Next pager is under the button, so its link stays tappable. */
+  /* Steps aside while someone scrolls down to read, and over the Back / Next links. */
   .chat-fab.tuck {
     opacity: 0;
     transform: translateY(12px);
     pointer-events: none;
+  }
+  .chat-fab.tuck:focus-visible {
+    opacity: 1;
+    transform: none;
+  }
+  /* The open phone menu covers the page, so the button waits behind it. */
+  body:has(details.menu[open]) .chat-fab {
+    display: none;
   }
   .chat-fab:hover {
     transform: translate(-2px, -2px);
@@ -246,6 +254,7 @@
     width: min(420px, calc(100vw - 24px));
     height: min(680px, calc(100dvh - 92px));
     display: flex;
+    outline: 0;
   }
   @media (max-width: 640px) {
     .chat-fab {

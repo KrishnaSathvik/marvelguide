@@ -8,9 +8,9 @@ import { SECRET_WARS_VIDEOS } from "@/content/secret-wars-videos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Avengers: Secret Wars Release Date, Story and Comics Explained",
+  title: "Avengers: Secret Wars Release Date, Story and Comics",
   description:
-    "Everything we know about Avengers: Secret Wars, out December 17, 2027: how Doomsday sets it up, who is confirmed, when filming starts, and the comics behind it.",
+    "Avengers: Secret Wars comes out December 17, 2027. Here's how Doomsday sets it up, who's confirmed, when filming starts, and the comics behind it.",
   path: "/secret-wars",
 });
 

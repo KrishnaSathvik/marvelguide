@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
   title: "Avengers: Secret Wars Predictions",
-  description: "Will Doom die? Will Thor come back? Make your guesses for Avengers: Secret Wars and see how you did in December 2027.",
+  description: "Does Doom lose? Who comes back? Make your guesses for Avengers: Secret Wars and see how you did in December 2027.",
   path: "/doomsday/predictions",
 });
 

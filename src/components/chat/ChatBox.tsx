@@ -169,10 +169,16 @@ export function ChatBox({
 
   useEffect(() => saveMessages(messages), [messages]);
 
-  // Follow new text only while the reader is at the bottom (don't yank them back up the page).
+  // Follow new text while the reader is at the bottom, but stop once their question reaches the top,
+  // so a long answer is read from its first line. Never scrolls back up.
   useLayoutEffect(() => {
     const el = listRef.current;
-    if (el && stick.current) el.scrollTop = el.scrollHeight;
+    if (!el || !stick.current) return;
+    const bottom = el.scrollHeight - el.clientHeight;
+    const asked = [...el.querySelectorAll(".cb-row.user")].pop();
+    const top = asked ? asked.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop - 14 : bottom;
+    const target = Math.min(bottom, top);
+    if (el.scrollTop < target) el.scrollTop = target;
   }, [messages, status]);
 
   useEffect(() => {
@@ -317,6 +323,8 @@ export function ChatBox({
             onVerified={() => {
               clearError();
               setHuman(true);
+              // A question asked before the check is still waiting for its answer.
+              if (last?.role === "user") regenerate();
             }}
           />
         ) : (

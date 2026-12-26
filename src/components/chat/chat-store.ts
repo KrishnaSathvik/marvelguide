@@ -62,6 +62,7 @@ export function needsVerification(err: Error | undefined): boolean {
 /** The route returns `{ "error": "…" }` for refusals like rate limits; show that text when present. */
 export function friendlyError(err: Error | undefined): string | null {
   if (!err) return null;
+  if (typeof navigator !== "undefined" && !navigator.onLine) return "You're offline. Check your connection and try again.";
   try {
     const parsed = JSON.parse(err.message) as { error?: string };
     if (parsed.error) return parsed.error;

@@ -48,7 +48,7 @@ const INTENT: { id: Intent; test: RegExp }[] = [
   { id: "release", test: /\b(out|released|release date|in theaters|come out|when does)\b/i },
   { id: "credits", test: /\b(credits?|post-credits|after credits|dedication|infinity vision)\b/i },
   { id: "ending", test: /\b(ending|ends|finale|cliffhanger|how does .+ end)\b/i },
-  { id: "deaths", test: /\b(die[sd]?|death|deaths|killed|survived|survive|alive|who's left|who is left|what happened to)\b/i },
+  { id: "deaths", test: /\b(die[sd]?|death|deaths|killed|survived|survive|alive|who's left|who is left|what happened to|where (is|are) .+ now)\b/i },
   { id: "comics", test: /\b(comic|comics|1984|2015|molecule man|battleworld|hickman|beyonder)\b/i },
   { id: "watch", test: /\b(what should i watch|watch before|watch list|weekend sprint)\b/i },
   { id: "recap", test: /\b(what happened|recap|plot|story of|explain doomsday|explained)\b/i },
@@ -217,6 +217,8 @@ export function searchSite(query: string, limit = 6, prefs: SpoilerPrefs = DEFAU
   return DOCS.map((d, i) => [bm25(i, q) + boost(d, asked, query), d, i] as const)
     .filter(([s, d, i]) => {
       if (!(s > 0 && allowed(d, prefs))) return false;
+      // The ending chapters answer "explain the ending" even when they never use that word.
+      if (asked.has("ending") && !asked.has("comics") && d.path === "/doomsday/explained" && ["ending", "new-world", "setup"].includes(d.target ?? "")) return true;
       if (unknown.length && !distinctive.length && !unknownHits.length) return false;
       if (distinctive.length) return mentions(i, expand(distinctive));
       if (unknownHits.length) return mentions(i, unknownHits);

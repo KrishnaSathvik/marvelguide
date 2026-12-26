@@ -26,6 +26,15 @@ test("length, age rating and Disney+ questions still have an answer", () => {
   assert.match(titles("When will Doomsday be on Disney+?"), /hasn't given a date/);
 });
 
+test("Where are the Avengers now? retrieves the fate answers", () => {
+  const docs = hits("Where are the Avengers now?");
+  assert.equal(docs[0]?.title, "Where are the Avengers now?");
+});
+
+test("the Secret Wars film entry names only confirmed cast", () => {
+  assert.doesNotMatch(titles("Who is in the Avengers: Secret Wars cast?"), /Pascal|Kirby/);
+});
+
 test("What happened in Doomsday? retrieves explained chapters", () => {
   const docs = hits("What happened in Doomsday?");
   assert.ok(docs.some((doc) => doc.path === "/doomsday/explained" && !/credits/i.test(doc.title)));
@@ -34,7 +43,7 @@ test("What happened in Doomsday? retrieves explained chapters", () => {
 
 test("Explain the ending retrieves the ending writeup", () => {
   const docs = hits("Explain the ending.");
-  assert.ok(docs.some((doc) => doc.target === "new-world" || doc.target === "ending" || doc.target === "setup"));
+  assert.ok(docs.some((doc) => doc.href === "/doomsday/explained#new-world"));
   assert.match(titles("Explain the ending."), /Doom wins|world Doom makes|cliffhanger|new world/i);
 });
 

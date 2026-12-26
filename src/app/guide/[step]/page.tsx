@@ -36,7 +36,7 @@ const STEP: Record<string, { Body: ComponentType; seo: string; description: stri
     Body: DoomStep,
     seo: "Why Does Doctor Doom Do It? His Plan Explained",
     description:
-      "What Doctor Doom wants in Avengers: Doomsday, why he blames Steve Rogers, and why he looks like Tony Stark. Contains spoilers.",
+      "What does Doctor Doom want in Avengers: Doomsday? His plan, his family and his Tony Stark face, explained in plain words. Contains spoilers.",
   },
 };
 

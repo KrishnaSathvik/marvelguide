@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: PageProps<"/mcu/[group]/[chap
   const meta = CHAPTER_META[r.chapter.legacyId];
   return pageMeta({
     title: meta.seo,
-    description: meta.lede,
+    description: meta.description ?? meta.lede,
     path: `/mcu/${r.group.slug}/${r.chapter.slug}`,
   });
 }
