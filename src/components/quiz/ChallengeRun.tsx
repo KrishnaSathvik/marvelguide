@@ -1,18 +1,17 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
-import type { Challenge, QuizLink } from "@/lib/quiz/bank";
+import type { Challenge } from "@/lib/quiz/bank";
 import { writeBest } from "@/lib/quiz/progress";
 import { normAnswer, rankFor, shuffle } from "@/lib/quiz/score";
 
 type RoundResult = { id: string; correct: boolean };
 
-export function ChallengeRun({ challenges, next }: { challenges: Challenge[]; next?: QuizLink }) {
+export function ChallengeRun({ challenges }: { challenges: Challenge[] }) {
   const [index, setIndex] = useState(0);
   const [results, setResults] = useState<RoundResult[]>([]);
   const challenge = challenges[index];
-  if (!challenge) return <ChallengeScore challenges={challenges} results={results} next={next} />;
+  if (!challenge) return <ChallengeScore challenges={challenges} results={results} />;
 
   function finish(correct: boolean) {
     const next = [...results, { id: challenge.id, correct }];
@@ -360,11 +359,9 @@ function Done({
 function ChallengeScore({
   challenges,
   results,
-  next,
 }: {
   challenges: Challenge[];
   results: RoundResult[];
-  next?: QuizLink;
 }) {
   const correct = results.filter((row) => row.correct).length;
   const rank = rankFor(correct, challenges.length);
@@ -384,11 +381,6 @@ function ChallengeScore({
         </span>
       </h2>
       <p>{rank.line}</p>
-      {next && (
-        <Link className="btn red" href={next.href}>
-          {next.href === "/quizzes" ? "All quizzes" : `Next: ${next.title}`}
-        </Link>
-      )}
     </article>
   );
 }

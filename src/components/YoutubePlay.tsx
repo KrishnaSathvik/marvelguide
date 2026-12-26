@@ -38,6 +38,7 @@ export function YoutubePlay({ id, title }: { id: string; title: string }) {
           <img
             src={posterSrc(id, step)}
             alt=""
+            loading="lazy"
             onError={next}
             onLoad={(e) => {
               if (e.currentTarget.naturalWidth < 200) next();

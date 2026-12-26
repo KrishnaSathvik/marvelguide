@@ -1,4 +1,4 @@
-/** Explainers and scenes for the 2015 Secret Wars comic. */
+/** Explainers and scenes for the 2015 Secret Wars comic. The first one is the home pick. */
 
 export type WatchVideo = {
   id: string;
@@ -27,3 +27,4 @@ export const SECRET_WARS_VIDEOS: WatchVideo[] = [
   { id: "M7jRi2hrOdE", title: "Doom destroys Strange scene", by: "" },
 ];
 
+export const HOME_VIDEO = SECRET_WARS_VIDEOS[0];

@@ -625,18 +625,28 @@ main {
   text-transform: none;
   color: #cfd8cf;
 }
-.home-hero .acts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 24px;
+.home-hero .wrap > div {
+  align-self: center;
 }
-.home-hero .btn {
-  color: var(--ink);
-  box-shadow: 4px 4px 0 #061d16;
+.home-video {
+  display: grid;
+  gap: 14px;
 }
-.home-hero .btn.red {
-  color: #fff;
+.home-video h2 {
+  font-size: clamp(28px, 3.4vw, 42px);
+  line-height: 1.06;
+  text-wrap: balance;
+}
+.home-video p {
+  margin: 8px 0 0;
+  color: var(--mute);
+}
+@media (min-width: 860px) {
+  .home-video {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: center;
+  }
 }
 .home-hero .art-side {
   margin: 0;
@@ -1231,6 +1241,18 @@ main {
     gap: 32px 22px;
   }
 }
+@media (min-width: 1100px) {
+  .sw-videos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.sw-videos article {
+  display: flex;
+  flex-direction: column;
+}
+.sw-videos .trailer-frame {
+  margin-top: auto;
+}
 .sw-videos h4 {
   font-family: var(--label);
   font-weight: 600;
@@ -1754,18 +1776,6 @@ a.quiz-flag {
   aspect-ratio: 3/2;
   object-fit: cover;
   object-position: 50% 28%;
-}
-@media (max-width: 480px) {
-  .home-hero .acts {
-    gap: 10px;
-  }
-  .home-hero .acts .btn {
-    flex: 1 1 0;
-    justify-content: center;
-    padding: 13px 8px;
-    font-size: 15.5px;
-    white-space: nowrap;
-  }
 }
 .head-pic {
   display: grid;

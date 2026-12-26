@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Spoiler } from "@/components/Spoiler";
-import type { Asked, Question, QuizLink, TrackSlice, WatchRec } from "@/lib/quiz/bank";
+import type { Asked, Question, TrackSlice, WatchRec } from "@/lib/quiz/bank";
 import { clearRun, readRun, recordAnswer, writeBest, writeDaily, writeRun, type SavedRun } from "@/lib/quiz/progress";
 import { blurExplanation, isComicsQuestion, rankFor } from "@/lib/quiz/score";
 import { SITE } from "@/lib/seo";
@@ -39,7 +39,6 @@ export function QuizPlayer({
   bonus,
   dailyDay,
   sharePath,
-  next,
 }: {
   quizId: string;
   questions: Asked[];
@@ -49,7 +48,6 @@ export function QuizPlayer({
   /** Set on the daily quiz so the score is stored against that UTC day. */
   dailyDay?: string;
   sharePath: string;
-  next?: QuizLink;
 }) {
   const sig = [dailyDay ?? "", ...questions.map((q) => q.id)].join(",");
   const [index, setIndex] = useState(0);
@@ -116,7 +114,6 @@ export function QuizPlayer({
           bonus={bonus}
           bonusChoices={bonusChoices}
           sharePath={sharePath}
-          next={next}
           recorded={recorded}
           onRecord={() => {
             const correct = countCorrect(questions, choices);
@@ -248,7 +245,6 @@ function Results({
   bonus,
   bonusChoices,
   sharePath,
-  next,
   recorded,
   onRecord,
   onRetake,
@@ -261,7 +257,6 @@ function Results({
   bonus?: Question[];
   bonusChoices: Choice;
   sharePath: string;
-  next?: QuizLink;
   recorded: boolean;
   onRecord: () => void;
   onRetake: () => void;
@@ -368,11 +363,6 @@ function Results({
           </p>
         )}
         <div className="q-actions">
-          {next && (
-            <Link className="btn red" href={next.href}>
-              {next.href === "/quizzes" ? "All quizzes" : `Next: ${next.title}`}
-            </Link>
-          )}
           <button type="button" className="btn" onClick={share} aria-describedby="q-share-note">
             {copied ? "Copied ✓" : "Share score"}
           </button>

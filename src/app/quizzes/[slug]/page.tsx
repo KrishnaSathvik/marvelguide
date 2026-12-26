@@ -6,7 +6,7 @@ import { DailyQuiz } from "@/components/quiz/DailyQuiz";
 import { QuizPlayer } from "@/components/quiz/QuizPlayer";
 import { ReviewQuiz } from "@/components/quiz/ReviewQuiz";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
-import { CHALLENGES, QUESTIONS, QUIZ_PAGES, findQuizPage, questionsFor, quizAlias, quizNeighbors, readinessSet, type QuizLink } from "@/lib/quiz/bank";
+import { CHALLENGES, QUESTIONS, QUIZ_PAGES, findQuizPage, questionsFor, quizAlias, quizNeighbors, readinessSet } from "@/lib/quiz/bank";
 import { SECRET_WARS_QUESTIONS } from "@/lib/quiz/secret-wars";
 import { pageMeta } from "@/lib/seo";
 
@@ -55,12 +55,12 @@ async function QuizRoute({ params }: { params: PageProps<"/quizzes/[slug]">["par
       <div className="wrap">
         <Crumb href="/quizzes" parent="Quizzes" label={page.title} path={`/quizzes/${page.slug}`} back="All quizzes" />
         <SectionHead title={page.title} lede={page.lede} />
-        {page.kind === "readiness" && <Before next={step.next} />}
-        {page.kind === "daily" && <DailyQuiz questions={QUESTIONS} next={step.next} />}
-        {page.kind === "review" && <ReviewQuiz questions={[...QUESTIONS, ...SECRET_WARS_QUESTIONS]} next={step.next} />}
-        {page.kind === "challenges" && <ChallengeRun challenges={CHALLENGES} next={step.next} />}
+        {page.kind === "readiness" && <Before />}
+        {page.kind === "daily" && <DailyQuiz questions={QUESTIONS} />}
+        {page.kind === "review" && <ReviewQuiz questions={[...QUESTIONS, ...SECRET_WARS_QUESTIONS]} />}
+        {page.kind === "challenges" && <ChallengeRun challenges={CHALLENGES} />}
         {questions.length > 0 && (
-          <QuizPlayer quizId={page.slug} questions={questions} sharePath={`/quizzes/${page.slug}`} next={step.next} />
+          <QuizPlayer quizId={page.slug} questions={questions} sharePath={`/quizzes/${page.slug}`} />
         )}
         <Pager prev={step.prev} next={step.next} />
       </div>
@@ -69,7 +69,7 @@ async function QuizRoute({ params }: { params: PageProps<"/quizzes/[slug]">["par
 }
 
 /** The spoiler-free test for people who haven't seen Doomsday, with a list of what to rewatch. */
-function Before({ next }: { next: QuizLink }) {
+function Before() {
   const set = readinessSet();
   return (
     <QuizPlayer
@@ -79,7 +79,6 @@ function Before({ next }: { next: QuizLink }) {
       recommendations={set.recommendations}
       bonus={set.bonus}
       sharePath="/quizzes/before-doomsday"
-      next={next}
     />
   );
 }

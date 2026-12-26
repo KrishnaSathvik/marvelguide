@@ -15,9 +15,6 @@ export const metadata: Metadata = pageMeta({
   path: "/secret-wars",
 });
 
-/** Enough to get the story. The rest are one tap away on YouTube. */
-const VIDEOS = SECRET_WARS_VIDEOS.slice(0, 4);
-
 /** The one picture above the comics gate: Doom on his throne. */
 const POWER = AFTER_DOOMSDAY.find((chapter) => chapter.art)?.art;
 
@@ -121,11 +118,11 @@ export default function SecretWarsPage() {
               Rather watch it?
             </h3>
             <div className="sw-videos">
-              {VIDEOS.map((video) => (
+              {SECRET_WARS_VIDEOS.map((video) => (
                 <article key={video.id}>
                   <h4>{video.title}</h4>
                   <YoutubePlay id={video.id} title={video.title} />
-                  <small>{video.by} on YouTube</small>
+                  {video.by && <small>{video.by} on YouTube</small>}
                 </article>
               ))}
             </div>

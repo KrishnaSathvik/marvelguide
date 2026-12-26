@@ -2,11 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { QuizPlayer } from "@/components/quiz/QuizPlayer";
-import type { Question, QuizLink } from "@/lib/quiz/bank";
+import type { Question } from "@/lib/quiz/bank";
 import { readDaily } from "@/lib/quiz/progress";
 import { shuffle } from "@/lib/quiz/score";
 
-export function DailyQuiz({ questions, next }: { questions: Question[]; next?: QuizLink }) {
+export function DailyQuiz({ questions }: { questions: Question[] }) {
   const [day, setDay] = useState<string | null>(null);
   const [earlier, setEarlier] = useState<string | null>(null);
 
@@ -27,7 +27,6 @@ export function DailyQuiz({ questions, next }: { questions: Question[]; next?: Q
         questions={shuffle(questions, `daily:${day}`).slice(0, 5)}
         dailyDay={day}
         sharePath="/quizzes/daily"
-        next={next}
       />
     </>
   );

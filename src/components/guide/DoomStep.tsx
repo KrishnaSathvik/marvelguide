@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Art } from "@/components/Art";
 import { SectionHead } from "@/components/ui";
 import { DOOM_REVEALED, DOOM_UNANSWERED, type MotiveCard } from "@/content/release";
@@ -38,10 +37,6 @@ export function DoomStep() {
         What we still don&apos;t know
       </h2>
       <Cards items={DOOM_UNANSWERED} />
-      <p className="lede">
-        See also <Link href="/doomsday/explained">the ending explained</Link> and{" "}
-        <Link href="/doomsday/fates">who&apos;s left</Link>.
-      </p>
     </>
   );
 }

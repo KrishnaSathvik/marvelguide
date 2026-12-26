@@ -3,7 +3,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { Art } from "@/components/Art";
 import { Countdown } from "@/components/Countdown";
+import { YoutubePlay } from "@/components/YoutubePlay";
 import { NEWS, newsDate } from "@/content";
+import { HOME_VIDEO } from "@/content/secret-wars-videos";
 import { pageMeta } from "@/lib/seo";
 
 const TITLE = "Marvel Guide: Doomsday Explained and the Road to Secret Wars";
@@ -44,14 +46,6 @@ export default function HomePage() {
               Doomsday changed everything. Here is what happened, who&apos;s left, and what comes next, in plain words.
             </p>
             <Countdown target={SECRET_WARS} ariaLabel="Time until Avengers: Secret Wars on December 17, 2027" />
-            <div className="acts">
-              <Link className="btn yellow" href="/doomsday/explained">
-                Explain the ending
-              </Link>
-              <Link className="btn" href="/secret-wars">
-                What is Secret Wars?
-              </Link>
-            </div>
           </div>
           <figure className="art-side">
             <Image
@@ -63,6 +57,16 @@ export default function HomePage() {
               sizes="(max-width: 859px) 100vw, 580px"
             />
           </figure>
+        </div>
+      </section>
+
+      <section className="home-block">
+        <div className="wrap home-video">
+          <div>
+            <h2>{HOME_VIDEO.title}</h2>
+            <p>{HOME_VIDEO.by} on YouTube</p>
+          </div>
+          <YoutubePlay id={HOME_VIDEO.id} title={HOME_VIDEO.title} />
         </div>
       </section>
 

@@ -3,10 +3,10 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { QuizPlayer } from "@/components/quiz/QuizPlayer";
-import type { Question, QuizLink } from "@/lib/quiz/bank";
+import type { Question } from "@/lib/quiz/bank";
 import { readWrong } from "@/lib/quiz/progress";
 
-export function ReviewQuiz({ questions, next }: { questions: Question[]; next?: QuizLink }) {
+export function ReviewQuiz({ questions }: { questions: Question[] }) {
   const [misses, setMisses] = useState<Question[] | null>(null);
 
   useEffect(() => {
@@ -34,5 +34,5 @@ export function ReviewQuiz({ questions, next }: { questions: Question[]; next?: 
     );
   }
 
-  return <QuizPlayer quizId="review" questions={misses} sharePath="/quizzes/review" next={next} />;
+  return <QuizPlayer quizId="review" questions={misses} sharePath="/quizzes/review" />;
 }

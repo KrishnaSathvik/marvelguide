@@ -207,12 +207,6 @@ function Orders() {
           </div>
         ))}
       </div>
-      <Why label="Only have a weekend?">
-        <Link href="/guide/watch">
-          Watch these six
-        </Link>
-        .
-      </Why>
     </>
   );
 }

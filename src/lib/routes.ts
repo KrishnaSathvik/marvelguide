@@ -20,7 +20,7 @@ export const GUIDE_STEPS = [
   { slug: "story", legacyId: "story", label: "Story so far", title: "The story so far" },
   { slug: "watch", legacyId: "watch", label: "Watch list", title: "What to watch" },
   { slug: "universes", legacyId: "universes", label: "Universes", title: "The three universes" },
-  { slug: "characters", legacyId: "roster", label: "Characters", title: "Characters" },
+  { slug: "characters", legacyId: "roster", label: "Cast", title: "Cast" },
   { slug: "doom", legacyId: "doom", label: "Why Doom did it", title: "Why Doom did it" },
 ] as const;
 

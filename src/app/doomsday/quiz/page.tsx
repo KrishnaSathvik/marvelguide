@@ -30,7 +30,6 @@ export default function SecretWarsQuizPage() {
             tracks={set.tracks}
             recommendations={set.recommendations}
             sharePath="/doomsday/quiz"
-            next={NEXT}
           />
           <Pager prev={{ href: "/quizzes", title: "All quizzes" }} next={NEXT} />
         </div>
