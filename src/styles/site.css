@@ -881,6 +881,20 @@ main {
   aspect-ratio: 16/9;
   object-fit: cover;
 }
+/* The last story, when it would sit alone in its row: picture beside the words, full width. */
+@media (min-width: 1080px) {
+  .newslist .nc:last-child:nth-child(3n + 2) {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    gap: 24px;
+  }
+  .newslist .nc:last-child:nth-child(3n + 2) > .pic {
+    flex: 0 0 calc((100% - 40px) / 3 + 20px);
+    margin: -20px 0 -20px -20px;
+    border-bottom: 0;
+    border-right: 2px solid var(--ink);
+  }
+}
 .newslist .nc.big {
   grid-column: 1 / -1;
   border-color: var(--ink);
