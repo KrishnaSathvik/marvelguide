@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import { SpoilerGate } from "@/components/Spoiler";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
 import { YoutubePlay } from "@/components/YoutubePlay";
-import { AFTER_DOOMSDAY, COMICS_STORY, COMICS_VS_MOVIE, KNOWN, type StoryChapter } from "@/content/secret-wars-story";
+import { AFTER_DOOMSDAY, COMICS_STORY, COMICS_VS_MOVIE, KNOWN, KNOWN_ART } from "@/content/secret-wars-story";
 import { SECRET_WARS_VIDEOS } from "@/content/secret-wars-videos";
 import { pageMeta } from "@/lib/seo";
 
@@ -14,26 +13,6 @@ export const metadata: Metadata = pageMeta({
     "Everything we know about Avengers: Secret Wars, out December 17, 2027: how Doomsday sets it up, who is confirmed, when filming starts, and the comics behind it.",
   path: "/secret-wars",
 });
-
-/** The one picture above the comics gate: Doom on his throne. */
-const POWER = AFTER_DOOMSDAY.find((chapter) => chapter.art)?.art;
-
-function Chapter({ chapter }: { chapter: StoryChapter }) {
-  return (
-    <article id={chapter.id} className="box">
-      <h3>{chapter.title}</h3>
-      {chapter.art && (
-        <figure className={chapter.art.tall ? "shot tall" : "shot"}>
-          <Image src={chapter.art.src} alt={chapter.art.alt} width={chapter.art.w} height={chapter.art.h} sizes="(max-width: 800px) 100vw, 800px" />
-          <figcaption>{chapter.art.cap}</figcaption>
-        </figure>
-      )}
-      {chapter.paras.map((para) => (
-        <p key={para}>{para}</p>
-      ))}
-    </article>
-  );
-}
 
 export default function SecretWarsPage() {
   return (
@@ -59,28 +38,25 @@ export default function SecretWarsPage() {
                 </div>
               ))}
             </dl>
-            {POWER && (
-              <figure className="shot">
-                <Image src={POWER.src} alt={POWER.alt} width={POWER.w} height={POWER.h} sizes="(max-width: 900px) 100vw, 380px" />
-                <figcaption>{POWER.cap}</figcaption>
-              </figure>
-            )}
+            <figure className="shot">
+              <Image src={KNOWN_ART.src} alt={KNOWN_ART.alt} width={KNOWN_ART.w} height={KNOWN_ART.h} sizes="(max-width: 900px) 100vw, 480px" />
+              <figcaption>{KNOWN_ART.cap}</figcaption>
+            </figure>
           </div>
-          <p className="lede">
-            See the <Link href="/news">latest news</Link>, or <Link href="/doomsday/predictions">make your own guesses</Link>.
-          </p>
 
           <h2 className="h3" id="after">
             How Doomsday sets it up
           </h2>
           <div className="grid g3">
             {AFTER_DOOMSDAY.map((chapter) => (
-              <Chapter key={chapter.id} chapter={{ ...chapter, art: undefined }} />
+              <article key={chapter.id} id={chapter.id} className="box">
+                <h3>{chapter.title}</h3>
+                {chapter.paras.map((para) => (
+                  <p key={para}>{para}</p>
+                ))}
+              </article>
             ))}
           </div>
-          <p className="lede">
-            Want the whole story? Read <Link href="/doomsday/explained">the ending explained</Link>.
-          </p>
 
           <h2 className="h3" id="comics">
             The comics behind it
@@ -109,9 +85,20 @@ export default function SecretWarsPage() {
               ))}
             </div>
             <h3 className="h4">The story in the comics</h3>
-            <div className="explain">
+            <div className="chapters sw-comics">
               {COMICS_STORY.map((chapter) => (
-                <Chapter key={chapter.id} chapter={chapter} />
+                <article key={chapter.id} id={chapter.id}>
+                  <figure>
+                    <Image src={chapter.art.src} alt={chapter.art.alt} width={chapter.art.w} height={chapter.art.h} sizes="(max-width: 860px) 100vw, 520px" />
+                    <figcaption>{chapter.art.cap}</figcaption>
+                  </figure>
+                  <div>
+                    <h4>{chapter.title}</h4>
+                    {chapter.paras.map((para) => (
+                      <p key={para}>{para}</p>
+                    ))}
+                  </div>
+                </article>
               ))}
             </div>
             <h3 className="h4" id="watch">

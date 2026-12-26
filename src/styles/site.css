@@ -975,7 +975,8 @@ main {
   padding: 30px 0;
   border-top: 2px solid var(--ink);
 }
-.chapters h2 {
+.chapters h2,
+.sw-comics h4 {
   font-family: var(--head);
   font-weight: 400;
   font-size: clamp(27px, 3vw, 37px);
@@ -1162,9 +1163,6 @@ main {
   background: #111;
   line-height: 0;
 }
-.secret-wars .shot.tall {
-  max-width: 420px;
-}
 .secret-wars .shot img {
   display: block;
   width: 100%;
@@ -1179,22 +1177,6 @@ main {
 }
 .secret-wars .h2 .r {
   color: var(--doom);
-}
-.secret-wars .explain {
-  display: grid;
-  gap: 18px;
-}
-.secret-wars .explain .box {
-  padding: 24px;
-}
-.secret-wars .explain h2,
-.secret-wars .explain h4 {
-  font-family: var(--head);
-  font-weight: 400;
-  text-transform: uppercase;
-  font-size: clamp(26px, 3vw, 34px);
-  line-height: 1.05;
-  margin: 0 0 8px;
 }
 .sw-path {
   list-style: none;
@@ -1397,7 +1379,8 @@ a.quiz-flag {
 }
 
 /* ending page: a wide movie frame with each part */
-.chapters > article > img {
+.chapters > article > img,
+.sw-comics figure img {
   display: block;
   width: 100%;
   height: auto;
@@ -1419,6 +1402,26 @@ a.quiz-flag {
   }
   .chapters > article > img {
     margin-bottom: 0;
+  }
+}
+.sw-comics {
+  margin-top: 16px;
+}
+.sw-comics figure {
+  margin: 0 0 18px;
+}
+.sw-comics figure img {
+  margin-bottom: 0;
+}
+.sw-comics figcaption {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--mute);
+  margin-top: 8px;
+}
+@media (min-width: 860px) {
+  .sw-comics figure {
+    margin: 0;
   }
 }
 .box > h3 {
