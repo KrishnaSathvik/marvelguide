@@ -1,6 +1,6 @@
 import GROUPS from "@data/site/GROUPS.json";
 
-/** Header tabs. Posters, FAQ and links sit under More on a computer, and in the menu on a phone. */
+/** Header tabs. Posters and Links sit under More on a computer, and in the menu on a phone. */
 export const TABS = [
   { href: "/", label: "Home" },
   { href: "/guide/story", label: "Doomsday" },
@@ -12,7 +12,6 @@ export const TABS = [
 
 export const MORE_LINKS = [
   { href: "/posters", label: "Posters" },
-  { href: "/faq", label: "FAQ" },
   { href: "/links", label: "Links" },
 ] as const;
 
@@ -163,7 +162,7 @@ export function legacyHashTarget(hash: string): string | null | undefined {
     "guide-top": "/guide/story",
     encyclopedia: "/mcu/basics/what-is-the-mcu",
     news: "/news",
-    faq: "/faq",
+    faq: "/guide/story",
     links: "/links",
     official: "/links",
     edit: null,

@@ -2,7 +2,7 @@
  * Watcher site retrieval. Reads the same search index the pages feed, then ranks it for a question.
  * No embeddings: stemming, synonyms, and a few intents are enough for this corpus.
  */
-import { NEWS, newsDate } from "@/content";
+import { ANSWERS, NEWS, newsDate } from "@/content";
 import { SEARCH_INDEX, type SearchItem } from "@/lib/search-index";
 import { DEFAULT_PREFS, hides, type SpoilerPrefs } from "@/lib/spoiler-prefs";
 
@@ -104,11 +104,18 @@ const NEWS_DOCS: SiteDoc[] = NEWS.map((n) => ({
   spoiler: n.spoiler ? "doomsday" : undefined,
 }));
 
+/** Common questions, answered. They aren't in the site's own search, only here. */
+const ANSWER_DOCS: SiteDoc[] = ANSWERS.map((a) => {
+  const [path, target] = a.href.split("#");
+  return { type: "Answer", title: a.q, text: a.a, path, target, icon: "circle-help", href: a.href, spoiler: a.sp ? "doomsday" : undefined };
+});
+
 const DOCS: SiteDoc[] = [
   ...SEARCH_INDEX.filter((it) => it.type !== "News").map((it) => ({
     ...it,
     href: it.target ? `${it.path}#${it.target}` : it.path,
   })),
+  ...ANSWER_DOCS,
   ...NEWS_DOCS,
 ];
 
@@ -162,17 +169,17 @@ function boost(doc: SiteDoc, asked: Set<Intent>, query: string): number {
   const rank = rankOf(doc);
   const lane = continuity(doc);
   const comicsAsk = asked.has("comics") || asked.has("compare") || /\b(comic|comics|molecule|1984|2015)\b/i.test(query);
-  if (asked.has("release") && (doc.path === "/faq" || doc.type === "Film" || doc.path === "/guide/story")) extra += 4;
-  if (asked.has("release") && doc.path === "/faq" && /come out|in theaters|it is out/i.test(`${doc.title} ${doc.text}`)) extra += 10;
+  if (asked.has("release") && (doc.type === "Answer" || doc.type === "Film" || doc.path === "/guide/story")) extra += 4;
+  if (asked.has("release") && doc.type === "Answer" && /come out|in theaters|it is out/i.test(`${doc.title} ${doc.text}`)) extra += 10;
   if (asked.has("release") && doc.path === "/news") extra -= 5;
   if (asked.has("recap") && doc.path === "/doomsday/explained" && !creditsDoc(doc)) extra += 8;
   if (asked.has("recap") && creditsDoc(doc) && !asked.has("credits")) extra -= 5;
   if (asked.has("ending") && (doc.target === "new-world" || doc.target === "setup" || doc.target === "ending" || doc.path === "/secret-wars")) extra += 8;
-  if (asked.has("ending") && (doc.path === "/doomsday/explained" || doc.path === "/faq")) extra += 4;
+  if (asked.has("ending") && (doc.path === "/doomsday/explained" || doc.type === "Answer")) extra += 4;
   if (asked.has("deaths") && doc.path === "/doomsday/fates") extra += 7;
   if (asked.has("credits") && creditsDoc(doc)) extra += 8;
   if (asked.has("watch") && (doc.type === "Watch list" || doc.path === "/guide/watch")) extra += 8;
-  if (asked.has("watch") && doc.type === "FAQ") extra += 3;
+  if (asked.has("watch") && doc.type === "Answer") extra += 3;
   if (asked.has("compare") && (doc.target === "compare" || doc.path === "/secret-wars")) extra += 10;
   if (comicsAsk && lane === "comics") extra += 8;
   if (!comicsAsk && lane === "comics") extra -= 3;
@@ -180,7 +187,7 @@ function boost(doc: SiteDoc, asked: Set<Intent>, query: string): number {
     if (rank === "speculation") extra -= 6;
     if (doc.path === "/news" && rank !== "established") extra -= 2;
   }
-  if (doc.path === "/doomsday/explained" || doc.path === "/doomsday/fates" || doc.path === "/secret-wars" || doc.path === "/faq") extra += 1.5;
+  if (doc.path === "/doomsday/explained" || doc.path === "/doomsday/fates" || doc.path === "/secret-wars" || doc.type === "Answer") extra += 1.5;
   return extra;
 }
 

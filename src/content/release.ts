@@ -799,7 +799,11 @@ export const CREDITS: CreditScene[] = [
 
 export type Score = { label: string; value: string; detail: string; href: string; source: string };
 
-/** The one place for scores and box office. The page, the FAQ, search and the Watcher all read it. */
+/** How long it is, who it's for, and Disney+. The Reviews page and search both read it. */
+export const MOVIE_FACTS =
+  "It's 2 hours and 30 minutes long and rated PG-13, so some of it may not be right for kids under 13. There's no Disney+ date yet.";
+
+/** The one place for scores and box office. The page, search and the Watcher all read it. */
 export const REVIEW_SNAPSHOT = {
   retrieved: "December 26, 2026",
   people: [

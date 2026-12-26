@@ -166,8 +166,8 @@ export const EARTHS = EARTHS_ as { id: string; n: string; t: string; p: string; 
 export const ORDERS = ORDERS_ as { id: string; n: string; s: string; c: string; p: string }[];
 export const EIGHT = EIGHT_ as { id: string; n: string; p: string; tg: string }[];
 
-/* ---------- News, FAQ, Links ---------- */
-import FAQ_ from "@data/site/FAQ.json";
+/* ---------- News, Links, Watcher answers ---------- */
+import ANSWERS_ from "@data/site/ANSWERS.json";
 import LINKS_ from "@data/site/LINKS.json";
 import NEWS_ from "@data/site/NEWS.json";
 
@@ -198,16 +198,15 @@ export type NewsItem = {
 /** Newest first, in the order of the file. */
 export const NEWS = NEWS_ as NewsItem[];
 
-export type FaqItem = {
-  g: string;
+/** Short answers to common questions. Only the Watcher reads them, and each one links to the page that covers it. */
+export type Answer = {
   q: string;
   a: string;
-  /** The whole answer gives Doomsday away. */
-  sp?: number | boolean;
-  /** The part of an open answer that gives Doomsday away. It waits behind Show spoiler. */
-  hidden?: string;
+  href: string;
+  /** Gives away Doomsday. */
+  sp?: boolean;
 };
-export const FAQ = FAQ_ as FaqItem[];
+export const ANSWERS = ANSWERS_ as Answer[];
 export const LINKS = LINKS_ as { i: string; k: string; b: string; s: string; u: string }[];
 
 const MONTHS = "January February March April May June July August September October November December".split(" ");

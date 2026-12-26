@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
-import { REVIEW_SNAPSHOT, type Score } from "@/content/release";
+import { MOVIE_FACTS, REVIEW_SNAPSHOT, type Score } from "@/content/release";
 import { doomsdayNeighbors } from "@/lib/routes";
 import { pageMeta } from "@/lib/seo";
 
@@ -43,6 +43,7 @@ export default function ReviewsPage() {
             accent="box office"
             lede={`Most critics didn't like it, but most of the audience did, and it's a huge hit. Last checked ${SNAP.retrieved}.`}
           />
+          <p className="lede">{MOVIE_FACTS}</p>
           <h2 className="h3">What people think</h2>
           <Scores items={SNAP.people} />
           <h2 className="h3">Ticket sales</h2>

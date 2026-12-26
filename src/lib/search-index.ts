@@ -9,7 +9,6 @@ import {
   DIRT,
   EARTHS,
   ENC,
-  FAQ,
   FILMS,
   LINKS,
   NEWS,
@@ -26,10 +25,9 @@ import {
   VROWS,
   WATCH,
 } from "@/content";
-import { CREDITS, DOOM_REVEALED, DOOM_UNANSWERED, EXPLAINED, FATES, FATE_LABEL, REVIEW_SNAPSHOT } from "@/content/release";
+import { CREDITS, DOOM_REVEALED, DOOM_UNANSWERED, EXPLAINED, FATES, FATE_LABEL, MOVIE_FACTS, REVIEW_SNAPSHOT } from "@/content/release";
 import { AFTER_DOOMSDAY, COMICS_STORY, COMICS_VS_MOVIE, KNOWN } from "@/content/secret-wars-story";
 import type { SpoilerKind } from "@/lib/spoiler-prefs";
-import { faqPlain } from "./faq";
 import { DOOM_POSTERS, DOOMSDAY_ID, posterMovieSlug, posterPageHref, postersNewestFirst, SECRET_WARS_ID, SECRET_WARS_POSTERS } from "./poster-pages";
 import { MCU_GROUPS, mcuGroupHref } from "./routes";
 
@@ -107,10 +105,7 @@ function build(): SearchItem[] {
   add("Section", "The three universes in Doomsday", "Earth-616, Earth-828, Earth-10005", "/guide/universes", undefined, "orbit");
   add("Section", "Who's in Doomsday", "Every announced character, and where to meet them first", "/guide/characters", undefined, "users");
 
-  /* FAQ & links */
-  FAQ.forEach((q, i) =>
-    add("FAQ", q.q, faqPlain(q.a), "/faq", `faq-${i + 1}`, "circle-help", q.sp ? "doomsday" : undefined, undefined),
-  );
+  /* After the movie, Secret Wars & links */
   EXPLAINED.forEach((ch) =>
     add(
       "Story",
@@ -137,7 +132,7 @@ function build(): SearchItem[] {
   add(
     "Topic",
     "Doomsday reviews and box office",
-    `Checked ${REVIEW_SNAPSHOT.retrieved}. ${[...REVIEW_SNAPSHOT.people, ...REVIEW_SNAPSHOT.money].map((x) => `${x.label}: ${x.value} (${x.source}). ${x.detail}`).join(" ")}`,
+    `${MOVIE_FACTS} Checked ${REVIEW_SNAPSHOT.retrieved}. ${[...REVIEW_SNAPSHOT.people, ...REVIEW_SNAPSHOT.money].map((x) => `${x.label}: ${x.value} (${x.source}). ${x.detail}`).join(" ")}`,
     "/doomsday/reviews",
     undefined,
     "gauge",

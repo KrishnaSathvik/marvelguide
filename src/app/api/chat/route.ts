@@ -142,7 +142,7 @@ export async function POST(req: Request) {
   const tools = {
     search_site: tool({
       description:
-        "Search this site's own guide and encyclopedia (films, series, characters, lore, FAQ, news). Use it when the provided site context doesn't cover the question.",
+        "Search this site's own guide and encyclopedia (films, series, characters, lore, news). Use it when the provided site context doesn't cover the question.",
       inputSchema: z.object({ query: z.string().min(2).max(200).describe("What to look up") }),
       execute: async ({ query }) => {
         const docs = searchSite(query, 5, spoilers);

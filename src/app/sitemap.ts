@@ -19,7 +19,7 @@ const CHANGED = {
 export default function sitemap(): MetadataRoute.Sitemap {
   const quizzes = QUIZ_PAGES.filter((page) => ["pack", "mix", "easy", "hard", "readiness", "daily"].includes(page.kind));
   const groups: [keyof typeof CHANGED, string[]][] = [
-    ["release", ["", "/doomsday/explained", "/doomsday/fates", "/secret-wars", "/news", "/guide/doom", "/doomsday/reviews", "/faq"]],
+    ["release", ["", "/doomsday/explained", "/doomsday/fates", "/secret-wars", "/news", "/guide/doom", "/doomsday/reviews"]],
     ["guide", GUIDE_STEPS.filter((s) => s.slug !== "doom").map((s) => `/guide/${s.slug}`)],
     ["quiz", ["/quizzes", "/doomsday/quiz", "/doomsday/predictions", ...quizzes.map((page) => `/quizzes/${page.slug}`)]],
     ["mcu", MCU_GROUPS.flatMap((g) => g.chapters.map((c) => `/mcu/${g.slug}/${c.slug}`))],

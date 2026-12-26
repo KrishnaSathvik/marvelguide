@@ -324,8 +324,6 @@ section.alt{background:var(--white)}
 .collide .tag{margin-top:6px;display:inline-block}
 .collide p{color:#cfcfcf;font-size:14.5px;margin-top:8px;line-height:1.5}
 @media(max-width:1000px){.collide ol{grid-template-columns:1fr 1fr}}@media(max-width:640px){.collide ol{grid-template-columns:1fr}}
-.qg{font-family:var(--head);font-size:28px;text-transform:uppercase;margin:34px 0 14px;display:flex;align-items:center;gap:12px}.qg:after{content:"";flex:1;height:3px;background:var(--ink)}
-#qas .qg:first-child{margin-top:26px}
 .strip{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:40px}
 .cp{background:var(--white);border:var(--bw) solid var(--ink);box-shadow:var(--sh);display:flex;flex-direction:column;position:relative}
 .cp:nth-child(1),.cp:nth-child(2){grid-column:span 3}.cp:nth-child(n+3){grid-column:span 2}
@@ -434,12 +432,6 @@ section.alt{background:var(--white)}
 .lk{display:inline-flex;gap:6px;align-items:center;margin-top:10px;font-family:var(--label);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--red);text-decoration:none}
 .lk:hover{text-decoration:underline}
 
-/* FAQ (open cards, no dropdowns) */
-.qa{background:var(--white);border:var(--bw) solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
-.qa h4,.qa .qh{font-family:var(--label);font-weight:700;font-size:17px;text-transform:uppercase;letter-spacing:.02em;padding:14px 18px;background:var(--yellow);border-bottom:var(--bw) solid var(--ink);display:flex;gap:10px;align-items:flex-start}
-.qa h4 .ico,.qa .qh .ico{color:var(--red);margin-top:3px}
-.qa p{padding:14px 18px 16px;color:var(--ink2);font-size:15px}
-.qa p a{color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:2px}
 
 /* ======== ENCYCLOPEDIA ======== */
 #encyclopedia{padding:56px 0 60px}

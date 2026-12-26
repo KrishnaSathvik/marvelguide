@@ -15,8 +15,15 @@ function hits(query: string, prefs: SpoilerPrefs = DEFAULT_PREFS) {
 
 test("Is Doomsday out? retrieves the site's release answer", () => {
   const docs = hits("Is Doomsday out?");
-  assert.equal(docs[0]?.href, "/faq#faq-7");
+  assert.equal(docs[0]?.title, "Is Avengers: Doomsday out yet?");
+  assert.equal(docs[0]?.href, "/doomsday/reviews");
   assert.match(titles("Is Doomsday out?"), /It is out|The movie is out|in theaters/i);
+});
+
+test("length, age rating and Disney+ questions still have an answer", () => {
+  assert.match(titles("How long is Avengers: Doomsday?"), /2 hours and 30 minutes/);
+  assert.match(titles("Is Doomsday okay for kids?"), /PG-13/);
+  assert.match(titles("When will Doomsday be on Disney+?"), /hasn't given a date/);
 });
 
 test("What happened in Doomsday? retrieves explained chapters", () => {

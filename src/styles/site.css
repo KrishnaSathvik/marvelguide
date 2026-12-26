@@ -360,7 +360,6 @@ main {
 .box,
 .nc,
 .rm,
-.qa,
 .uc,
 .dc,
 .stat,
@@ -499,25 +498,6 @@ main {
   text-transform: none;
   border: 0;
   padding: 3px 9px;
-}
-.qa h4,
-.qa .qh {
-  font-size: 19px;
-  font-weight: 600;
-  letter-spacing: 0;
-  text-transform: none;
-  background: none;
-  border-bottom: 0;
-  padding: 16px 18px 0;
-  line-height: 1.3;
-}
-.qa p {
-  font-size: 16px;
-  padding-top: 8px;
-}
-.qa h4 .ico,
-.qa .qh .ico {
-  display: none;
 }
 .lead b,
 .why b {
@@ -2123,12 +2103,6 @@ a.quiz-flag {
   .poster-wall .poster-open.wide img {
     height: auto;
     min-height: 0;
-  }
-}
-/* A group with an odd number of questions ends on a full-width answer, so there is no empty gap. */
-@media (min-width: 641px) {
-  #qas .qa:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
   }
 }
 /* The last link fills its row, so the grid never ends on a gap. */
