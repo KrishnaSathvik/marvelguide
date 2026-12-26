@@ -1,7 +1,7 @@
 import type { ArtEntry } from "./art";
 
 /**
- * Pictures kept in /public/mcu instead of the Supabase bucket. A key here wins over the same key in the `art` table.
+ * Pictures kept in /public instead of the Supabase bucket. A key here wins over the same key in the `art` table.
  * `focus` is the part of the picture to keep in view when the frame crops it.
  */
 const pic = (file: string, alt: string, focus?: string): ArtEntry => ({ src: `/mcu/${file}.webp`, alt, ...(focus ? { focus } : {}) });
@@ -30,9 +30,20 @@ export const LOCAL_ART: Record<string, ArtEntry> = {
   "earthimg-838": pic("earth-838", "Doctor Strange looks out over New York on Earth-838", "50% 50%"),
   "earthimg-828": pic("baxter", "The Baxter Building on Earth-828", "50% 50%"),
   "earthimg-10005": pic("xmen", "Cyclops, Gambit and Beast in Avengers: Doomsday", "50% 50%"),
-  "quiz-doom": { src: "/sw/granov-doom.jpg", alt: "Doctor Doom in the comics" },
-  "quiz-comics": { src: "/sw/comic-1984.webp", alt: "Marvel heroes in the first Secret Wars comic" },
-  "quiz-2026": pic("brand-new-day", "Spider-Man swings over New York in Spider-Man: Brand New Day", "42% 35%"),
+  "quiz-infinity-saga": { src: "/quiz/infinity-saga.webp", alt: "Scarlet Witch, Valkyrie and Korg join the last battle in Avengers: Endgame" },
+  "quiz-heroes-and-villains": { src: "/quiz/heroes-and-villains.webp", alt: "Doctor Doom faces Thor's lightning in Avengers: Doomsday" },
+  "quiz-artifacts": { src: "/quiz/artifacts.webp", alt: "One of Shang-Chi's Ten Rings in Avengers: Doomsday" },
+  "quiz-guardians": { src: "/quiz/guardians.webp", alt: "The Guardians in Guardians of the Galaxy Vol. 3" },
+  "quiz-multiverse": { src: "/quiz/multiverse.webp", alt: "Deadpool watches other movies' worlds on screens at the TVA" },
+  "quiz-x-men": { src: "/quiz/x-men.webp", alt: "Cyclops fires a huge blast from his eyes in Avengers: Doomsday" },
+  "quiz-fantastic-four": { src: "/quiz/fantastic-four.webp", alt: "The Fantastic Four in The Fantastic Four: First Steps" },
+  "quiz-wakanda": { src: "/quiz/wakanda.webp", alt: "Shuri as Black Panther, with Ghost and Falcon, in Avengers: Doomsday" },
+  "quiz-doctor-doom": { src: "/quiz/doctor-doom.webp", alt: "Doctor Doom in his hall in Avengers: Doomsday" },
+  "quiz-doomsday": { src: "/quiz/doomsday.webp", alt: "M'Baku shakes hands with the Thing in Avengers: Doomsday" },
+  "quiz-wonder-man": { src: "/quiz/wonder-man.webp", alt: "Simon Williams in Wonder Man" },
+  "quiz-comics": { src: "/quiz/comics.webp", alt: "A crowd of Marvel heroes in the Avengers comics" },
+  "quiz-spider-man-2026": { src: "/quiz/spider-man-2026.webp", alt: "Spider-Man leans off an army truck in Spider-Man: Brand New Day" },
+  "quiz-captain-america": { src: "/quiz/captain-america.webp", alt: "Sam Wilson with the shield in Captain America: Brave New World" },
   "tier-the-living-tribunal": pic("living-tribunal", "The Living Tribunal"),
   "tier-the-watchers": pic("watcher", "The Watcher in What If…?"),
   "tier-eternity": pic("eternity", "Eternity in Thor: Love and Thunder"),
