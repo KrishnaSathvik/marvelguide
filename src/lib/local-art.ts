@@ -13,7 +13,7 @@ export const LOCAL_ART: Record<string, ArtEntry> = {
   "enc-mcu-disney": pic("wandavision", "Wanda and Vision in WandaVision", "50% 50%"),
   "enc-phase-1": pic("phase-1", "The Avengers together in New York in The Avengers", "72% 50%"),
   "enc-phase-2": pic("phase-2", "Captain America and Thor in Avengers: Age of Ultron", "40% 50%"),
-  "enc-phase-3": pic("phase-3", "Thor, Captain America and Iron Man face Thanos in Avengers: Endgame", "20% 50%"),
+  "enc-phase-3": pic("phase-3", "Spider-Man, Iron Man, Drax and Star-Lord on Titan in Avengers: Infinity War", "27% 50%"),
   "enc-phase-4": pic("phase-4", "Three Spider-Men hug in Spider-Man: No Way Home", "62% 50%"),
   "enc-phase-5": pic("phase-5", "The Thunderbolts team, with Yelena and Bucky, in Thunderbolts*", "78% 50%"),
   "enc-phase-6": pic("phase-6", "Franklin Richards reaches up to Doctor Doom in The Fantastic Four: First Steps", "50% 50%"),
@@ -38,5 +38,6 @@ export const LOCAL_ART: Record<string, ArtEntry> = {
 
 /** Pictures from the `art` table that need a different part kept in view. */
 export const LOCAL_FOCUS: Record<string, string> = {
-  "enc-tva-anchor": "25% 50%",
+  "enc-tva-anchor": "35% 50%",
+  "enc-time-quantum": "60% 50%",
 };
