@@ -1,7 +1,7 @@
 import { Fragment, type CSSProperties, type ReactNode } from "react";
 import { Art } from "@/components/Art";
 import { Spoiler } from "@/components/Spoiler";
-import { Lead, Row, SectionHead, Tag } from "@/components/ui";
+import { Lead, RedEndHead, Row, Tag } from "@/components/ui";
 import {
   C,
   EARTHS,
@@ -453,7 +453,7 @@ export function Chapter({ id }: { id: string }) {
   const Body = CHAPTER_BODY[id];
   return (
     <div className="echap" id={id}>
-      <SectionHead title={meta.title} lede={meta.lede} />
+      <RedEndHead title={meta.title} lede={meta.lede} />
       <Body />
     </div>
   );

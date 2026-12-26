@@ -236,7 +236,7 @@ section.alt{background:var(--white)}
 @keyframes poster-wait{to{background-position:-250% 0}}
 @media(prefers-reduced-motion:reduce){.poster-wall .poster-open img{animation:none}}
 .poster-wall .poster-open{width:auto;scroll-margin-top:calc(var(--topbar-h) + 12px)}
-.poster-wall .poster-open img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;background:linear-gradient(110deg,var(--paper2) 30%,var(--paper) 50%,var(--paper2) 70%) 0 0/250% 100%;animation:poster-wait 1.4s linear infinite;border:var(--bw) solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.poster-wall .poster-open img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;background:linear-gradient(110deg,var(--paper2) 30%,var(--paper) 50%,var(--paper2) 70%) 0 0/250% 100%;animation:poster-wait 1.4s linear infinite;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
 .poster-dl{height:44px;padding:0 14px;border:var(--bw) solid var(--ink);background:var(--yellow);color:var(--ink);box-shadow:3px 3px 0 var(--ink);cursor:pointer;font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 .poster-dl:disabled{cursor:wait;opacity:.7}
 .poster-frame img.poster-full{max-width:100%;max-height:calc(100dvh - 148px)}
@@ -637,7 +637,7 @@ footer .disc{margin-top:30px;font-size:13px;max-width:860px;color:#999;border-to
 .search{position:fixed;inset:0;z-index:200;display:none}
 .search.open{display:block}
 .search .bg{position:absolute;inset:0;background:rgba(17,17,17,.55);backdrop-filter:blur(2px)}
-.search .pnl{position:relative;margin:8vh auto 0;width:min(720px,94vw);background:var(--paper);border:var(--bw) solid var(--ink);box-shadow:10px 10px 0 var(--red);animation:pop .2s cubic-bezier(.2,1.4,.4,1)}
+.search .pnl{position:relative;margin:8vh auto 0;width:min(720px,94vw);background:var(--paper);border:var(--bw) solid var(--ink);box-shadow:4px 4px 0 var(--ink);animation:pop .2s cubic-bezier(.2,1.4,.4,1)}
 @keyframes pop{from{transform:scale(.94);opacity:0}}
 .search .in{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:var(--bw) solid var(--ink);background:var(--white)}
 .search .in .ico{width:24px;height:24px;color:var(--red)}

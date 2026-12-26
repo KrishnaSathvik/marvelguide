@@ -5,7 +5,7 @@ import { ChallengeRun } from "@/components/quiz/ChallengeRun";
 import { DailyQuiz } from "@/components/quiz/DailyQuiz";
 import { QuizPlayer } from "@/components/quiz/QuizPlayer";
 import { ReviewQuiz } from "@/components/quiz/ReviewQuiz";
-import { Crumb, Pager, SectionHead } from "@/components/ui";
+import { Crumb, Pager, RedEndHead } from "@/components/ui";
 import { CHALLENGES, QUESTIONS, QUIZ_PAGES, findQuizPage, questionsFor, quizAlias, quizNeighbors, readinessSet } from "@/lib/quiz/bank";
 import { SECRET_WARS_QUESTIONS } from "@/lib/quiz/secret-wars";
 import { pageMeta } from "@/lib/seo";
@@ -54,7 +54,7 @@ async function QuizRoute({ params }: { params: PageProps<"/quizzes/[slug]">["par
     <section id={`quiz-${page.slug}`}>
       <div className="wrap">
         <Crumb href="/quizzes" parent="Quizzes" label={page.title} path={`/quizzes/${page.slug}`} back="All quizzes" />
-        <SectionHead title={page.title} lede={page.lede} />
+        <RedEndHead title={page.title} lede={page.lede} />
         {page.kind === "readiness" && <Before />}
         {page.kind === "daily" && <DailyQuiz questions={QUESTIONS} />}
         {page.kind === "review" && <ReviewQuiz questions={[...QUESTIONS, ...SECRET_WARS_QUESTIONS]} />}

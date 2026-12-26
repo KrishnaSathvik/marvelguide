@@ -1722,6 +1722,9 @@ a.quiz-flag {
 .q-answer li {
   margin: 0;
 }
+.q-results > .nc {
+  max-width: 860px;
+}
 .q-polls {
   max-width: 860px;
   margin-top: 20px;

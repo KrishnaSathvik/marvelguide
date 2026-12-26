@@ -145,3 +145,12 @@ export function Lead({ title, children }: { title: string; children: ReactNode }
     </div>
   );
 }
+
+/** Endings of two words or more that go red together. */
+const RED_ENDING = /(Infinity Stones|Infinity Saga|the Snap|magic objects|Disney\+ series|Fantastic Four|the MCU\?|\S+)$/;
+
+/** The page title with its last part in red, like every other heading on the site. */
+export function RedEndHead({ title, lede }: { title: string; lede?: ReactNode }) {
+  const accent = title.match(RED_ENDING)?.[0] ?? title;
+  return <SectionHead title={title.slice(0, title.length - accent.length).trim()} accent={accent} lede={lede} />;
+}

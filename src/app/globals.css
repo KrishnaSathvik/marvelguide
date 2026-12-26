@@ -298,8 +298,7 @@
   }
   .cb-panel {
     border: var(--bw) solid var(--ink);
-    border-radius: 16px;
-    box-shadow: 8px 8px 0 var(--ink);
+    box-shadow: 4px 4px 0 var(--ink);
     overflow: hidden;
   }
   .cb-page {
@@ -328,9 +327,7 @@
   .cb-who b {
     font-family: var(--label);
     font-weight: 700;
-    font-size: 15px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font-size: 17px;
   }
   .cb-act {
     flex: none;
@@ -338,7 +335,6 @@
     place-items: center;
     width: 34px;
     height: 34px;
-    border-radius: 10px;
     border: 0;
     background: none;
     color: var(--ink2);
@@ -423,8 +419,7 @@
     color: #fff;
     padding: 10px 15px;
     border: 2px solid var(--ink);
-    border-radius: 18px 18px 4px 18px;
-    box-shadow: 3px 3px 0 var(--ink);
+    box-shadow: 4px 4px 0 var(--ink);
     font-size: 15px;
     line-height: 1.5;
     white-space: pre-wrap;
@@ -468,8 +463,6 @@
     font-family: var(--label);
     font-weight: 700;
     font-size: 15px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
   }
   .cb-answer blockquote {
     border-left: 4px solid var(--yellow);
@@ -480,7 +473,6 @@
     font-size: 0.9em;
     background: var(--paper2);
     padding: 1px 5px;
-    border-radius: 4px;
   }
   .cb-tools {
     display: flex;
@@ -509,7 +501,6 @@
     padding: 12px 14px;
     background: var(--white);
     border: 2px solid var(--ink);
-    border-radius: 18px 18px 18px 4px;
   }
   .cb-typing i {
     width: 7px;
@@ -566,7 +557,6 @@
     padding: 10px 14px;
     background: #ffe9e7;
     border: 2px solid var(--red);
-    border-radius: 12px;
     font-size: 14.5px;
   }
   .cb-error button {
@@ -575,7 +565,6 @@
     gap: 6px;
     padding: 5px 10px;
     border: 2px solid var(--ink);
-    border-radius: 999px;
     background: var(--white);
     font-size: 13px;
     font-weight: 600;
@@ -626,8 +615,7 @@
     text-align: left;
     background: var(--white);
     border: 2px solid var(--ink);
-    border-radius: 14px;
-    box-shadow: 3px 3px 0 var(--ink);
+    box-shadow: 4px 4px 0 var(--ink);
     font-size: 14.5px;
     line-height: 1.35;
     cursor: pointer;
@@ -635,8 +623,8 @@
   }
   .cb-starters button:hover {
     background: var(--yellow);
-    transform: translate(-1px, -1px);
-    box-shadow: 4px 4px 0 var(--ink);
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 var(--ink);
   }
   .cb-starters .ico {
     width: 18px;
@@ -658,14 +646,13 @@
     display: flex;
     align-items: flex-end;
     gap: 8px;
-    padding: 6px 6px 6px 16px;
+    padding: 5px 5px 5px 14px;
     background: var(--white);
     border: 2px solid var(--ink);
-    border-radius: 24px;
-    box-shadow: 3px 3px 0 var(--ink);
+    box-shadow: 4px 4px 0 var(--ink);
   }
   .cb-compose:focus-within {
-    box-shadow: 3px 3px 0 var(--red);
+    box-shadow: 4px 4px 0 var(--red);
   }
   .cb-compose textarea {
     flex: 1;
@@ -686,7 +673,6 @@
     place-items: center;
     width: 40px;
     height: 40px;
-    border-radius: 50%;
     border: 2px solid var(--ink);
     background: var(--red);
     color: #fff;
@@ -721,7 +707,6 @@
     padding: 12px 14px;
     background: var(--white);
     border: 2px solid var(--ink);
-    border-radius: 16px;
   }
   .chat-human > p:first-child {
     font-size: 13.5px;
