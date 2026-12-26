@@ -183,6 +183,8 @@ export type NewsItem = {
   tag: NewsTag;
   title: string;
   body: string[];
+  /** The picture on top of the story. Nothing in it may give away the spoiler text. */
+  pic?: { src: string; alt: string };
   /** Hidden until the reader presses "Show spoiler". */
   spoiler?: string[];
   /** Pictures anyone can see. */

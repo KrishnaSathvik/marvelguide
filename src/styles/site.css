@@ -870,6 +870,17 @@ main {
   flex-direction: column;
   padding: 20px;
 }
+.newslist .nc > .pic {
+  margin: -20px -20px 16px;
+  border-bottom: 2px solid var(--ink);
+}
+.newslist .nc > .pic img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
 .newslist .nc.big {
   grid-column: 1 / -1;
   border-color: var(--ink);

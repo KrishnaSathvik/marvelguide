@@ -31,6 +31,11 @@ export function Card({ n }: { n: NewsItem }) {
           <Drawings images={n.images} credit="Drawings posted by Robert Downey Jr. on Instagram, December 25, 2026." />
         </div>
       )}
+      {n.pic && (
+        <div className="pic">
+          <Image src={n.pic.src} alt={n.pic.alt} width={1200} height={675} sizes="(max-width: 759px) 100vw, (max-width: 1079px) 50vw, 390px" />
+        </div>
+      )}
       <Body n={n} />
     </article>
   );
