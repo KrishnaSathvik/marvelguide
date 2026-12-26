@@ -1686,6 +1686,9 @@ a.quiz-flag {
 .q-card .q-answer + .btn {
   margin-top: 16px;
 }
+.q-match .q-opt {
+  min-height: 62px;
+}
 .q-answer {
   margin: 12px 0;
   padding: 14px 16px;
