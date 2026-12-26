@@ -20,12 +20,18 @@ export function DoomStep() {
   return (
     <>
       <div className="head-pic">
-        <SectionHead
-          title="Why"
-          accent="Doom did it"
-          lede="He lost his family, he blames Steve Rogers, and he wants one world that he controls. Here is what the movie tells us."
+        <div>
+          <SectionHead
+            title="Why"
+            accent="Doom did it"
+            lede="He lost his family, he blames Steve Rogers, and he wants one world that he controls. Here is what the movie tells us."
+          />
+        </div>
+        <Art
+          artKey="enc-villain-row-doom"
+          alt="Doctor Doom in his mask and hood"
+          sizes="(max-width: 860px) 100vw, 560px"
         />
-        <Art artKey="enc-villain-row-doom" alt="Doctor Doom in his mask and hood" sizes="(max-width: 860px) 100vw, 560px" />
       </div>
       <Cards items={DOOM_REVEALED} />
       <h2 className="h3" id="not-confirmed">
@@ -33,7 +39,8 @@ export function DoomStep() {
       </h2>
       <Cards items={DOOM_UNANSWERED} />
       <p className="lede">
-        See also <Link href="/doomsday/explained">the ending explained</Link> and <Link href="/doomsday/fates">who&apos;s left</Link>.
+        See also <Link href="/doomsday/explained">the ending explained</Link> and{" "}
+        <Link href="/doomsday/fates">who&apos;s left</Link>.
       </p>
     </>
   );

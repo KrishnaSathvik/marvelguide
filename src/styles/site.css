@@ -1975,3 +1975,11 @@ a.quiz-flag {
 .q-card .q-actions {
   margin-top: 18px;
 }
+@media (min-width: 900px) {
+  .secret-wars .known-row .shot img {
+    aspect-ratio: 1/1;
+    max-height: none;
+    object-fit: cover;
+    object-position: 50% 45%;
+  }
+}
