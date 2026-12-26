@@ -97,7 +97,6 @@ export default async function PostersPage({ searchParams }: Props) {
           <Suspense fallback={<PosterBlock query={{}} wall={wall} />}>
             <PosterRequest searchParams={searchParams} wall={wall} />
           </Suspense>
-          <p className="note">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
         </div>
       </section>
     </main>
