@@ -692,8 +692,8 @@ export type ExplainedChapter = {
   paras: string[];
   /** What the movie leaves open, when there is something. */
   still?: string;
-  /** Art key for a picture beside the heading. */
-  art?: { key: string; alt: string };
+  /** A frame from the official trailers and clips. All eight are 1120 x 630. */
+  pic: { src: string; alt: string };
 };
 
 /** The ending in eight short parts. An explainer, not a scene-by-scene transcript. */
@@ -701,7 +701,7 @@ export const EXPLAINED: ExplainedChapter[] = [
   {
     id: "crisis",
     title: "The worlds are already crashing",
-    art: { key: "enc-mv-incursion", alt: "Two Earths about to collide" },
+    pic: { src: "/ending/worlds.webp", alt: "One Earth explodes beside another in space" },
     paras: [
       "Doomsday opens near the end of the disaster. Two Earths tear each other apart, and one small pod gets away. Then the X-Men's Earth meets another one. Magneto turns a bomb back on, and the other world burns.",
       "On Earth-828, the Fantastic Four's home, Reed Richards looks up and sees two more Earths coming. He has 36 hours.",
@@ -711,7 +711,7 @@ export const EXPLAINED: ExplainedChapter[] = [
   {
     id: "reed-plan",
     title: "Reed's plan to save three worlds",
-    art: { key: "char-reed", alt: "Reed Richards" },
+    pic: { src: "/ending/plan.webp", alt: "The Fantastic Four stand in front of a screen with linked Earths while the other heroes listen" },
     paras: [
       "Only three Earths are left. Reed wants to fire a giant cannon from each one at the same moment and push them apart. Every team takes a job, and Doom agrees to help.",
       "The plan could have worked. It fails because Doom never wanted to save all three.",
@@ -720,7 +720,7 @@ export const EXPLAINED: ExplainedChapter[] = [
   {
     id: "steve",
     title: "The life Steve was living",
-    art: { key: "char-steve", alt: "Steve Rogers" },
+    pic: { src: "/ending/bike.webp", alt: "Steve Rogers teaches his son to ride a bike" },
     paras: [
       "After Endgame, Loki hid Steve and Peggy on Earth-828, a world that never had a Steve or a Peggy. They lived there quietly for twelve years with their son, James.",
       "Reed finds them because they don't belong to his universe. He also says their arrival did not start the crashes.",
@@ -729,7 +729,7 @@ export const EXPLAINED: ExplainedChapter[] = [
   {
     id: "why-steve",
     title: "Why Doom blames Steve",
-    art: { key: "char-doom", alt: "Doctor Doom" },
+    pic: { src: "/ending/painting.webp", alt: "Doctor Doom reaches up to a huge painting of a mother and her son" },
     paras: [
       "The moment Steve arrived on Earth-828, a shock hit Doom's lab and killed his wife and son. Doom decides that a multiverse that lets this happen should not exist, and that Steve will help him end it.",
     ],
@@ -738,7 +738,7 @@ export const EXPLAINED: ExplainedChapter[] = [
   {
     id: "betrayal",
     title: "Doom turns on everyone",
-    art: { key: "enc-villain-row-doom", alt: "Doctor Doom" },
+    pic: { src: "/ending/witches.webp", alt: "Doctor Doom walks down the steps of his hall, with three masked witches behind him" },
     paras: [
       "Steve works out that Doom is behind the crashes. Doom's witches take over the cannons, and he fires the X-Men's cannon at their own planet. Beast dies trying to stop him.",
       "Doom needed one of the three Earths gone, because his spell only works when the last two collide. Working together was the trap.",
@@ -748,7 +748,7 @@ export const EXPLAINED: ExplainedChapter[] = [
   {
     id: "failure",
     title: "The heroes lose",
-    art: { key: "char-thor", alt: "Thor" },
+    pic: { src: "/ending/axe.webp", alt: "Doctor Doom stops Thor's axe with one hand" },
     paras: [
       "Scott Lang dies destroying one cannon. Sentry holds the last two Earths apart until a witch gets into his mind. Thor pulls off Doom's mask, sees Tony's face, hesitates, and is killed.",
       "Steve offers his own life. Doom takes James instead, because the spell needs a pure soul.",
@@ -758,7 +758,7 @@ export const EXPLAINED: ExplainedChapter[] = [
   {
     id: "new-world",
     title: "The world Doom makes",
-    art: { key: "enc-mv-cross", alt: "The multiverse" },
+    pic: { src: "/ending/tower.webp", alt: "Doctor Doom looks out over the land from his tower" },
     paras: [
       "The last two Earths collide and become one planet, with Doom as its god. Reed preaches for him. Sue, Johnny and Ben believe he saved them. Steve walks into an arena with a blade, and he still remembers everything.",
       "Fans call this planet Battleworld, after the comics. The movie never uses the name, but director Joe Russo has.",
@@ -768,7 +768,7 @@ export const EXPLAINED: ExplainedChapter[] = [
   {
     id: "setup",
     title: "What it sets up",
-    art: { key: "feature-tony", alt: "Tony Stark" },
+    pic: { src: "/ending/throne.webp", alt: "Doctor Doom sits alone on his throne" },
     paras: [
       "A different Tony Stark lands on Doom's world, and the last card says God Emperor Doom will return in Avengers: Secret Wars on December 17, 2027.",
       "Kevin Feige calls Secret Wars the end of the Multiverse Saga. After it, he says, the movies go back to one universe.",

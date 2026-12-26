@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Art } from "@/components/Art";
+import Image from "next/image";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
 import { CREDITS, EXPLAINED } from "@/content/release";
 import { doomsdayNeighbors } from "@/lib/routes";
@@ -26,7 +26,7 @@ export default function ExplainedPage() {
           <div className="chapters">
             {EXPLAINED.map((ch, i) => (
               <article key={ch.id} id={ch.id}>
-                {ch.art && <Art artKey={ch.art.key} alt={ch.art.alt} label={ch.title} icon="film" sizes="(max-width: 700px) 100vw, 300px" />}
+                <Image src={ch.pic.src} alt={ch.pic.alt} width={1120} height={630} sizes="(max-width: 859px) 100vw, 520px" />
                 <div>
                   <h2>
                     {i + 1}. {ch.title}

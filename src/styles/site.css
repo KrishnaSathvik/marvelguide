@@ -1396,29 +1396,29 @@ a.quiz-flag {
   }
 }
 
-/* ending page: picture beside each part */
-@media (min-width: 760px) {
+/* ending page: a wide movie frame with each part */
+.chapters > article > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border: 2px solid var(--ink);
+  margin-bottom: 18px;
+}
+@media (min-width: 860px) {
   .chapters {
     max-width: none;
   }
   .chapters > article {
     display: grid;
-    grid-template-columns: 280px minmax(0, 1fr);
-    gap: 32px;
+    grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
+    gap: 40px;
     align-items: start;
+    padding: 36px 0;
   }
-}
-.chapters .art {
-  aspect-ratio: 4/3;
-  border: 2px solid var(--ink);
-}
-.chapters .art img {
-  object-position: 50% 6% !important;
-}
-@media (max-width: 759px) {
-  .chapters .art {
-    aspect-ratio: 16/9;
-    margin-bottom: 18px;
+  .chapters > article > img {
+    margin-bottom: 0;
   }
 }
 .box > h3 {
@@ -1777,24 +1777,8 @@ a.quiz-flag {
   object-fit: cover;
   object-position: 50% 28%;
 }
-.head-pic {
-  display: grid;
-  gap: 24px;
-  align-items: center;
-  margin-bottom: 12px;
-}
-.head-pic .art,
 .known-row .shot {
   border: 2px solid var(--ink);
-}
-.head-pic .art {
-  aspect-ratio: 16/9;
-}
-@media (min-width: 860px) {
-  .head-pic {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 40px;
-  }
 }
 .known-row {
   display: grid;
