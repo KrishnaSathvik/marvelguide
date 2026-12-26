@@ -894,6 +894,10 @@ main {
     border-bottom: 0;
     border-right: 2px solid var(--ink);
   }
+  .newslist .nc:last-child:nth-child(3n + 2) > .pic img {
+    height: 100%;
+    aspect-ratio: auto;
+  }
 }
 .newslist .nc.big {
   grid-column: 1 / -1;
