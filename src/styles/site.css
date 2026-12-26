@@ -251,8 +251,8 @@
   color: var(--red);
   border-bottom-color: var(--red);
 }
-/* MCU Explained has fifteen pages. Tighter gaps keep them on one row on small laptops. */
-@media (min-width: 921px) and (max-width: 1400px) {
+/* MCU Explained has fifteen pages. Tighter gaps keep them all in one row on a laptop. */
+@media (min-width: 921px) {
   .subnav.many .wrap {
     gap: 17px;
   }
