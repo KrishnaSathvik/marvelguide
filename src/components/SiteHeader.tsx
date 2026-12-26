@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
-import { AFTER_MOVIE, BEFORE_MOVIE, DOOMSDAY_FLOW, MCU_GROUPS, MORE_LINKS, mcuGroupHref, TABS } from "@/lib/routes";
+import { AFTER_MOVIE, BEFORE_MOVIE, DOOMSDAY_FLOW, MCU_GROUPS, MORE_LINKS, TABS } from "@/lib/routes";
 import { openSearch } from "@/lib/search-events";
 import { Icon } from "./Icon";
 
@@ -117,9 +117,10 @@ export function SiteHeader() {
 }
 
 type SubItem = { href: string; label: string; active: boolean };
-type SubGroup = { label?: string; items: SubItem[] };
+/** `label` shows in the bar. `name` is only read out by screen readers. */
+type SubGroup = { label?: string; name?: string; items: SubItem[] };
 
-/** Second bar inside the Doomsday and MCU sections. Doomsday is split by whether you've seen the movie. */
+/** The one bar inside the Doomsday and MCU sections, with a link to every page. */
 function subnavFor(pathname: string): SubGroup[] | null {
   if (DOOMSDAY_FLOW.some((item) => item.href === pathname)) {
     const row = (items: typeof BEFORE_MOVIE) =>
@@ -129,9 +130,14 @@ function subnavFor(pathname: string): SubGroup[] | null {
       { label: "After the movie", items: row(AFTER_MOVIE) },
     ];
   }
-  const [, section, first] = pathname.split("/");
-  if (section === "mcu" && first) {
-    return [{ items: MCU_GROUPS.map((g) => ({ href: mcuGroupHref(g), label: g.title, active: g.slug === first })) }];
+  if (pathname.startsWith("/mcu/")) {
+    return MCU_GROUPS.map((g) => ({
+      name: g.title,
+      items: g.chapters.map((c) => {
+        const href = `/mcu/${g.slug}/${c.slug}`;
+        return { href, label: c.label, active: href === pathname };
+      }),
+    }));
   }
   return null;
 }
@@ -148,10 +154,10 @@ export function Subnav() {
   }, [pathname]);
   if (!groups) return null;
   return (
-    <nav className="subnav" aria-label="In this section" ref={subRef}>
+    <nav className={groups.length > 2 ? "subnav many" : "subnav"} aria-label="In this section" ref={subRef}>
       <div className="wrap">
         {groups.map((group, i) => (
-          <div key={group.label ?? i} className="subgroup" role="group" aria-label={group.label}>
+          <div key={group.label ?? group.name ?? i} className="subgroup" role="group" aria-label={group.label ?? group.name}>
             {group.label && <span className="lbl">{group.label}</span>}
             {group.items.map((it) => (
               <Link key={it.href} href={it.href} prefetch aria-current={it.active ? "page" : undefined}>

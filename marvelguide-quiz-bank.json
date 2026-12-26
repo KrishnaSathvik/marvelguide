@@ -789,7 +789,7 @@
         },
         {
           "id": "D",
-          "text": "Mar-Vell"
+          "text": "Ronan"
         }
       ],
       "correctOptionId": "A",
@@ -1313,7 +1313,7 @@
       "pack": "cosmic-and-spider-man",
       "continuity": "MCU",
       "difficulty": "easy",
-      "question": "What nickname does the tree-like Guardian use?",
+      "question": "What is the tree-like Guardian called?",
       "options": [
         {
           "id": "A",
@@ -2760,7 +2760,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Ava's quantum instability is central to the film.",
+      "explanation": "Her body keeps fading in and out, and finding a cure drives her in Ant-Man and the Wasp.",
       "sourceTitle": "Ant-Man and the Wasp",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -4423,27 +4423,27 @@
       "pack": "legacy-and-comics",
       "continuity": "Marvel Comics",
       "difficulty": "hard",
-      "question": "Which mutant team debuted in X-Men #1 in 1963?",
+      "question": "Who drew the first X-Men comic in 1963, with Stan Lee writing it?",
       "options": [
         {
           "id": "A",
-          "text": "Alpha Flight"
+          "text": "Steve Ditko"
         },
         {
           "id": "B",
-          "text": "X-Men"
+          "text": "Don Heck"
         },
         {
           "id": "C",
-          "text": "New Mutants"
+          "text": "Jack Kirby"
         },
         {
           "id": "D",
-          "text": "X-Force"
+          "text": "John Buscema"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "The original X-Men team debuted in the 1963 first issue.",
+      "correctOptionId": "C",
+      "explanation": "Lee and Kirby had started the Fantastic Four together two years earlier.",
       "sourceTitle": "X-Men #1 (1963)",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",

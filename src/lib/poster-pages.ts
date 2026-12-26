@@ -44,7 +44,7 @@ export const SECRET_WARS_POSTERS = [
   { file: "fan-poster2.jpg", title: "Avengers: Secret Wars", year: 2024, w: 1243, h: 1900 },
   { file: "fan-poster1.jpg", title: "Avengers: Secret Wars cast", year: 2024, w: 1315, h: 1900 },
   { file: "battleworld-map.jpg", title: "Battleworld", year: 2015, w: 1900, h: 915 },
-  { file: "doom-beyonder84.jpg", title: "Secret Wars #10", year: 1984, w: 1200, h: 600 },
+  { file: "doom-beyonder84.jpg", title: "Secret Wars #10", year: 1985, w: 1200, h: 600 },
   { file: "thors-xl.jpg", title: "Thors", year: 2015, w: 900, h: 1412 },
   { file: "panther-gauntlet.jpg", title: "Black Panther and Namor", year: 2015, w: 618, h: 954 },
   { file: "granov-doom.jpg", title: "Doctor Doom, Adi Granov", year: 2015, w: 1200, h: 675 },

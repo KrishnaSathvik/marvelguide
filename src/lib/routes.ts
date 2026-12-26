@@ -85,7 +85,26 @@ const CHAPTER_SLUG: Record<string, string> = {
   "e-orders": "watch-orders",
 };
 
-export type McuChapter = { slug: string; legacyId: string; title: string };
+/** Short names for the section bar, where all the pages share one row. */
+const CHAPTER_LABEL: Record<string, string> = {
+  "e-mcu": "What it is",
+  "e-phases": "Phases",
+  "e-films": "Films",
+  "e-series": "Shows",
+  "e-stones": "Stones",
+  "e-infinity": "Thanos",
+  "e-heroes": "Characters",
+  "e-villains": "Villains",
+  "e-teams": "Teams",
+  "e-power": "Strongest",
+  "e-multiverse": "Multiverse",
+  "e-tva": "TVA",
+  "e-time": "Time travel",
+  "e-tech": "Gear",
+  "e-orders": "Watch orders",
+};
+
+export type McuChapter = { slug: string; legacyId: string; title: string; label: string };
 export type McuGroup = {
   slug: string;
   legacyId: string;
@@ -105,6 +124,7 @@ export const MCU_GROUPS: McuGroup[] = GROUPS.map((g) => ({
     slug: CHAPTER_SLUG[id],
     legacyId: id,
     title,
+    label: CHAPTER_LABEL[id] ?? title,
   })),
 }));
 

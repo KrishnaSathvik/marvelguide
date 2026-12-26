@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { Reveal } from "@/components/Reveal";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Chapter, CHAPTER_META } from "@/components/mcu/chapters";
 import { Crumb, Pager } from "@/components/ui";
@@ -51,19 +50,6 @@ export default async function McuChapterPage({ params }: PageProps<"/mcu/[group]
             label={r.chapter.title}
             path={`/mcu/${r.group.slug}/${r.chapter.slug}`}
           />
-          {r.group.chapters.length > 1 && (
-            <nav className="chapnav" aria-label={`${r.group.title} pages`}>
-              {r.group.chapters.map((c) => (
-                <Link
-                  key={c.slug}
-                  href={`/mcu/${r.group.slug}/${c.slug}`}
-                  aria-current={c === r.chapter ? "page" : undefined}
-                >
-                  {c.title}
-                </Link>
-              ))}
-            </nav>
-          )}
           <Chapter id={r.chapter.legacyId} />
           <Pager
             prev={

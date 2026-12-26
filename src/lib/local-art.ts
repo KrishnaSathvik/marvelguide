@@ -17,6 +17,8 @@ export const LOCAL_ART: Record<string, ArtEntry> = {
   "enc-phase-4": pic("phase-4", "Three Spider-Men hug in Spider-Man: No Way Home", "62% 50%"),
   "enc-phase-5": pic("phase-5", "The Thunderbolts team, with Yelena and Bucky, in Thunderbolts*", "78% 50%"),
   "enc-phase-6": pic("phase-6", "Franklin Richards reaches up to Doctor Doom in The Fantastic Four: First Steps", "50% 50%"),
+  "enc-inf-end": pic("snap", "Tony Stark holds up the Infinity Stones in Avengers: Endgame", "60% 50%"),
+  "dir-shang-chi": pic("shang-chi", "Shang-Chi with the Ten Rings"),
   "enc-time-rules": pic("time-rules", "The Ancient One hands the Time Stone to Hulk in Avengers: Endgame", "40% 50%"),
   "enc-tva-variants": pic("loki-variants", "Loki with Classic Loki, an older version of himself", "44% 50%"),
   "enc-tva-loom": pic("loki-tree", "Loki holding the timelines at the end of Loki season 2", "50% 50%"),

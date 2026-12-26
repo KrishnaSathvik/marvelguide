@@ -251,6 +251,18 @@
   color: var(--red);
   border-bottom-color: var(--red);
 }
+/* MCU Explained has fifteen pages. Tighter gaps keep them on one row on small laptops. */
+@media (min-width: 921px) and (max-width: 1400px) {
+  .subnav.many .wrap {
+    gap: 17px;
+  }
+  .subnav.many .subgroup {
+    gap: 14px;
+  }
+  .subnav.many .subgroup + .subgroup {
+    padding-left: 17px;
+  }
+}
 
 /* ---------- page shell ---------- */
 section {
@@ -1321,30 +1333,6 @@ a.quiz-flag {
   .quizgrid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-}
-
-/* ---------- chapter list inside the MCU guide ---------- */
-.chapnav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 28px;
-}
-.chapnav a {
-  padding: 8px 13px;
-  font-weight: 600;
-  font-size: 15px;
-  text-decoration: none;
-  background: var(--paper);
-  border: 1px solid var(--line);
-}
-.chapnav a:hover {
-  border-color: var(--ink);
-}
-.chapnav a[aria-current] {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: #fff;
 }
 
 /* ---------- ask the Watcher button ---------- */
