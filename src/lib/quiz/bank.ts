@@ -204,7 +204,7 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     seoTitle: "Doctor Doom Quiz",
     seoDescription: "How well do you know Doctor Doom from the comics? Ten questions on Latveria, his rivals and Secret Wars.",
     lede: "Latveria, old rivals and Secret Wars.",
-    pic: { art: "quiz-doctor-doom", alt: "Doctor Doom in his hall in Avengers: Doomsday" },
+    pic: { art: "quiz-doctor-doom", alt: "Doctor Doom with his arms crossed in the One World Under Doom comics" },
     kind: "pack",
     packId: "doctor-doom-comics",
     comics: true,

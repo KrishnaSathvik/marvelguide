@@ -38,7 +38,7 @@ export const LOCAL_ART: Record<string, ArtEntry> = {
   "quiz-x-men": { src: "/quiz/x-men.webp", alt: "Cyclops fires a huge blast from his eyes in Avengers: Doomsday" },
   "quiz-fantastic-four": { src: "/quiz/fantastic-four.webp", alt: "The Fantastic Four in The Fantastic Four: First Steps" },
   "quiz-wakanda": { src: "/quiz/wakanda.webp", alt: "Shuri as Black Panther, with Ghost and Falcon, in Avengers: Doomsday" },
-  "quiz-doctor-doom": { src: "/quiz/doctor-doom.webp", alt: "Doctor Doom in his hall in Avengers: Doomsday" },
+  "quiz-doctor-doom": { src: "/quiz/doctor-doom.webp", alt: "Doctor Doom with his arms crossed in the One World Under Doom comics" },
   "quiz-doomsday": { src: "/quiz/doomsday.webp", alt: "M'Baku shakes hands with the Thing in Avengers: Doomsday" },
   "quiz-wonder-man": { src: "/quiz/wonder-man.webp", alt: "Simon Williams in Wonder Man" },
   "quiz-comics": { src: "/quiz/comics.webp", alt: "A crowd of Marvel heroes in the Avengers comics" },
