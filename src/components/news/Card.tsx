@@ -2,15 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Spoiler } from "@/components/Spoiler";
 import { Drawings } from "@/components/Zoom";
-import { newsDate, type NewsItem, type NewsTag } from "@/content";
-
-const TAG_CLASS: Record<NewsTag, string> = {
-  Confirmed: "canon",
-  Report: "soft",
-  Rumor: "rumor",
-  "Fan theory": "theory",
-  "Not true": "debunked",
-};
+import { newsDate, type NewsItem } from "@/content";
 
 function Sources({ links }: { links: NewsItem["links"] }) {
   if (!links.length) return null;
@@ -48,7 +40,6 @@ function Body({ n }: { n: NewsItem }) {
   return (
     <div className="body">
       <div className="top">
-        <span className={`tag ${TAG_CLASS[n.tag]}`}>{n.tag}</span>
         <time dateTime={n.date}>{newsDate(n)}</time>
       </div>
       <h2>{n.title}</h2>

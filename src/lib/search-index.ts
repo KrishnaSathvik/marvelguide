@@ -224,7 +224,7 @@ function build(): SearchItem[] {
   ORDERS.forEach((o) => add("Watch order", o.n, `${o.s} — ${o.p}`, mcu("e-orders"), o.id, "route"));
 
   /* News: straight from the stories, without the spoiler text. */
-  NEWS.forEach((n) => add(n.tag === "Rumor" ? "Rumor" : "Latest", n.title, n.body.join(" "), "/news", n.id, "zap"));
+  NEWS.forEach((n) => add("News", n.title, n.body.join(" "), "/news", n.id, "zap"));
 
   /* Quizzes */
   add("Quiz", "Marvel quizzes", "Every quiz in one place: teams, movies, comics and today's five questions", "/quizzes", undefined, "circle-help");
@@ -249,7 +249,7 @@ export const SEARCH_GROUPS: Record<string, string[] | null> = {
   "Films & shows": ["Film", "Series", "Poster", "Watch list", "Watch order", "Phase"],
   People: ["Character", "Hero", "Villain", "Team"],
   "Good to know": ["Term", "Universe", "Infinity Stone", "Tech", "Ranking", "Event", "Topic", "Time-travel rule", "Story", "Diagram", "Encyclopedia part", "Quiz"],
-  News: ["Latest", "Rumor"],
+  News: ["News"],
 };
 
 /** Short type label shown on each result (legacy LABEL). */

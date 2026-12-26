@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Art } from "@/components/Art";
-import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
 import { CREDITS, EXPLAINED } from "@/content/release";
 import { doomsdayNeighbors } from "@/lib/routes";
@@ -16,7 +15,6 @@ export const metadata: Metadata = pageMeta({
 export default function ExplainedPage() {
   return (
     <main>
-      <SpoilerNote />
       <section>
         <div className="wrap">
           <Crumb href="/guide/story" parent="Doomsday" label="Ending explained" path="/doomsday/explained" />

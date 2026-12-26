@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Predictions } from "@/components/quiz/Predictions";
-import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
 import { SECRET_WARS_PREDICTIONS } from "@/lib/quiz/secret-wars";
 import { pageMeta } from "@/lib/seo";
@@ -14,7 +13,6 @@ export const metadata: Metadata = pageMeta({
 export default function PredictionsPage() {
   return (
     <main>
-      <SpoilerNote />
       <section id="doomsday-predictions">
         <div className="wrap">
           <Crumb href="/quizzes" parent="Quizzes" label="Secret Wars guesses" path="/doomsday/predictions" back="All quizzes" />

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { SpoilerGate } from "@/components/Spoiler";
-import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
 import { YoutubePlay } from "@/components/YoutubePlay";
 import { AFTER_DOOMSDAY, COMICS_STORY, COMICS_VS_MOVIE, KNOWN, type StoryChapter } from "@/content/secret-wars-story";
@@ -42,9 +41,6 @@ function Chapter({ chapter }: { chapter: StoryChapter }) {
 export default function SecretWarsPage() {
   return (
     <main className="secret-wars">
-      <SpoilerNote>
-        <b>Spoilers ahead.</b> This page gives away how Doomsday ends. The comics stay hidden until you ask for them.
-      </SpoilerNote>
       <section>
         <div className="wrap">
           <Crumb href="/" parent="Home" label="Secret Wars" path="/secret-wars" />

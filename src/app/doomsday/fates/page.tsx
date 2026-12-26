@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { FateBoard } from "@/components/release/FateBoard";
-import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
 import { FATES } from "@/content/release";
 import { doomsdayNeighbors } from "@/lib/routes";
@@ -15,7 +14,6 @@ export const metadata: Metadata = pageMeta({
 export default function FatesPage() {
   return (
     <main>
-      <SpoilerNote />
       <section>
         <div className="wrap">
           <Crumb href="/guide/story" parent="Doomsday" label="Who's left" path="/doomsday/fates" />

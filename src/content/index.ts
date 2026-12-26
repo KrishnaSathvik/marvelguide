@@ -177,6 +177,7 @@ export type NewsItem = {
   date?: string;
   /** Shown instead of a date when none is known, e.g. "Before the movie". */
   when?: string;
+  /** How sure the story is. For the Watcher only: the page says it in the story itself. */
   tag: NewsTag;
   title: string;
   body: string[];

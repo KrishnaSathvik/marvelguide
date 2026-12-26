@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { QuizPlayer } from "@/components/quiz/QuizPlayer";
-import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
 import { secretWarsSet } from "@/lib/quiz/secret-wars";
 import { pageMeta } from "@/lib/seo";
@@ -17,7 +16,6 @@ export default function SecretWarsQuizPage() {
   const set = secretWarsSet();
   return (
     <main>
-      <SpoilerNote />
       <section id="doomsday-quiz">
         <div className="wrap">
           <Crumb href="/quizzes" parent="Quizzes" label="Are you ready for Secret Wars?" path="/doomsday/quiz" back="All quizzes" />

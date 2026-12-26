@@ -8,7 +8,6 @@ import { StoryStep } from "@/components/guide/StoryStep";
 import { UniversesStep } from "@/components/guide/UniversesStep";
 import { WatchStep } from "@/components/guide/WatchStep";
 import { Crumb, Pager } from "@/components/ui";
-import { SpoilerNote } from "@/components/SpoilerNote";
 import { doomsdayNeighbors, findStep, GUIDE_STEPS } from "@/lib/routes";
 
 const STEP: Record<string, { Body: ComponentType; seo: string; description: string }> = {
@@ -64,7 +63,6 @@ export default async function GuideStepPage({ params }: PageProps<"/guide/[step]
   const href = `/guide/${step.slug}`;
   return (
     <main>
-      {step.slug === "doom" && <SpoilerNote />}
       <section id={step.legacyId}>
         <div className="wrap">
           <Crumb href="/guide/story" parent="Doomsday" label={step.label} path={href} />

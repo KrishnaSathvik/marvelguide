@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { Art } from "@/components/Art";
 import { Countdown } from "@/components/Countdown";
-import { HeroSearch } from "@/components/HeroSearch";
 import { NEWS, newsDate } from "@/content";
 import { pageMeta } from "@/lib/seo";
 
@@ -30,12 +29,6 @@ const SEEN = [
   { href: "/doomsday/reviews", art: "film-avengers-doomsday", alt: "Avengers: Doomsday poster", title: "Reviews and box office", text: "What people think, and how much it has made." },
 ];
 
-const NOT_SEEN = [
-  { href: "/guide/story", title: "The story so far", text: "From Endgame to Doomsday in nine short chapters." },
-  { href: "/guide/watch", title: "What to watch", text: "Six titles for one weekend, or the full list." },
-  { href: "/guide/characters", title: "Who's in it", text: "Every announced hero, and where to meet them first." },
-];
-
 export default function HomePage() {
   const [lead, ...rest] = NEWS;
   return (
@@ -59,7 +52,6 @@ export default function HomePage() {
                 What is Secret Wars?
               </Link>
             </div>
-            <HeroSearch />
           </div>
           <figure className="art-side">
             <Image
@@ -121,23 +113,6 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
-          </div>
-        </div>
-      </section>
-
-      <section className="home-block">
-        <div className="wrap">
-          <div className="hd">
-            <h2>Haven&apos;t seen it yet?</h2>
-            <p>No spoilers for the movie here.</p>
-          </div>
-          <div className="links3">
-            {NOT_SEEN.map((c) => (
-              <Link key={c.href} className="go" href={c.href}>
-                <b>{c.title}</b>
-                <span>{c.text}</span>
-              </Link>
-            ))}
           </div>
         </div>
       </section>

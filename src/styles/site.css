@@ -515,17 +515,6 @@ main {
 }
 
 /* ---------- spoilers ---------- */
-.spoiler-note {
-  background: var(--yellow);
-  border-bottom: 2px solid var(--ink);
-  font-size: 15.5px;
-}
-.spoiler-note .wrap {
-  padding-block: 10px;
-}
-.spoiler-note a {
-  font-weight: 600;
-}
 .spoil {
   cursor: auto;
 }
@@ -660,25 +649,6 @@ main {
   max-height: 440px;
   object-fit: cover;
   object-position: 50% 30%;
-}
-.home-hero .hsearch {
-  margin-top: 26px;
-  max-width: 520px;
-  color: var(--ink);
-  border-width: 2px;
-  box-shadow: none;
-  min-height: 50px;
-  padding: 10px 14px;
-  text-align: left;
-  font-size: 16px;
-}
-.home-hero .hsearch span:not(.ico) {
-  color: var(--mute);
-}
-.home-hero .hsearch .ico,
-.home-hero .hsearch svg {
-  width: 20px;
-  height: 20px;
 }
 @media (min-width: 860px) {
   .home-hero .wrap {

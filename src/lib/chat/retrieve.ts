@@ -105,7 +105,7 @@ const NEWS_DOCS: SiteDoc[] = NEWS.map((n) => ({
 }));
 
 const DOCS: SiteDoc[] = [
-  ...SEARCH_INDEX.filter((it) => it.type !== "Latest" && it.type !== "Rumor").map((it) => ({
+  ...SEARCH_INDEX.filter((it) => it.type !== "News").map((it) => ({
     ...it,
     href: it.target ? `${it.path}#${it.target}` : it.path,
   })),
