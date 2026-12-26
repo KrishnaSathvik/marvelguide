@@ -1964,3 +1964,14 @@ a.quiz-flag {
 .wrap > .why b {
   color: var(--ink);
 }
+.nc .q-num {
+  font-size: clamp(56px, 8vw, 84px);
+  line-height: 1;
+  margin: 14px 0 12px;
+}
+.q-results .nc small.d {
+  font-size: 16px;
+}
+.q-card .q-actions {
+  margin-top: 18px;
+}

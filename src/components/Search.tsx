@@ -151,7 +151,14 @@ export function Search() {
         .sort((a, b) => b[0] - a[0])
         .map((x) => x[1]);
     }
-    return { list: all.slice(0, 30), total: all.length };
+    // Spoiler results share one safe title, so show each page once instead of the same line over and over.
+    const seen = new Set<string>();
+    const shown = all.filter((it) => {
+      if (it.spoiler !== "doomsday") return true;
+      const key = `${it.safeTitle ?? it.title}|${it.path}`;
+      return seen.has(key) ? false : Boolean(seen.add(key));
+    });
+    return { list: shown.slice(0, 30), total: shown.length };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [mod, index, group, q]);
 

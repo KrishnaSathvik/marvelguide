@@ -34,7 +34,11 @@ function Sources({ links }: { links: NewsItem["links"] }) {
 export function Card({ n }: { n: NewsItem }) {
   return (
     <article className={n.big ? "nc big" : "nc"} id={n.id}>
-      {n.images && <Drawings images={n.images} credit="Drawings posted by Robert Downey Jr. on Instagram, December 25, 2026." />}
+      {n.images && (
+        <div className="pics">
+          <Drawings images={n.images} credit="Drawings posted by Robert Downey Jr. on Instagram, December 25, 2026." />
+        </div>
+      )}
       <Body n={n} />
     </article>
   );

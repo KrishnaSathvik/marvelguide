@@ -248,7 +248,7 @@ export const SEARCH_GROUPS: Record<string, string[] | null> = {
   All: null,
   "Films & shows": ["Film", "Series", "Poster", "Watch list", "Watch order", "Phase"],
   People: ["Character", "Hero", "Villain", "Team"],
-  Lore: ["Term", "Universe", "Infinity Stone", "Tech", "Ranking", "Event", "Topic", "Time-travel rule", "Story", "Diagram", "Encyclopedia part", "Quiz"],
+  "Good to know": ["Term", "Universe", "Infinity Stone", "Tech", "Ranking", "Event", "Topic", "Time-travel rule", "Story", "Diagram", "Encyclopedia part", "Quiz"],
   News: ["Latest", "Rumor"],
 };
 
@@ -260,7 +260,7 @@ export const typeLabel = (t: string) =>
       "Encyclopedia part": "Guide",
       Section: "Guide",
       "Official link": "Link",
-      "Time-travel rule": "Lore",
+      "Time-travel rule": "Time travel",
       "Infinity Stone": "Stone",
     }) as Record<string, string>
   )[t] ?? t;
