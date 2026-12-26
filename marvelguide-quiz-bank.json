@@ -4858,7 +4858,7 @@
     {
       "id": "order-01",
       "type": "sequence",
-      "prompt": "Arrange the Avengers films by original theatrical release, earliest first.",
+      "prompt": "Put the Avengers films in order, oldest first.",
       "items": [
         "Avengers: Endgame",
         "The Avengers",
@@ -4882,7 +4882,7 @@
     {
       "id": "order-02",
       "type": "sequence",
-      "prompt": "Sort these X-Men films by original theatrical release, earliest first.",
+      "prompt": "Put these X-Men films in order, oldest first.",
       "items": [
         "Logan",
         "X2",
@@ -4906,7 +4906,7 @@
     {
       "id": "order-03",
       "type": "sequence",
-      "prompt": "Put these MCU releases in original release order, earliest first.",
+      "prompt": "Put these four in the order they came out.",
       "items": [
         "Thunderbolts*",
         "Loki Season 1",
@@ -4930,7 +4930,7 @@
     {
       "id": "match-01",
       "type": "matching",
-      "prompt": "Match each Fantastic Four hero to their civilian name.",
+      "prompt": "Match each member of the Fantastic Four to their real name.",
       "pairs": [
         {
           "left": "Mister Fantastic",
@@ -5083,7 +5083,7 @@
     {
       "id": "select-01",
       "type": "multi_select",
-      "prompt": "Select all characters who belong to the Fantastic Four in First Steps.",
+      "prompt": "Pick the members of the Fantastic Four.",
       "options": [
         "Reed Richards",
         "Sue Storm",
@@ -5129,9 +5129,9 @@
     {
       "id": "tf-01",
       "type": "true_false",
-      "prompt": "The main setting of The Fantastic Four: First Steps is Earth-616.",
+      "prompt": "First Steps takes place on Earth-616.",
       "correctAnswer": false,
-      "explanation": "The film is set on Earth-828.",
+      "explanation": "It takes place on Earth-828.",
       "sourceTitle": "The Fantastic Four: First Steps",
       "referenceUrls": [
         "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/"

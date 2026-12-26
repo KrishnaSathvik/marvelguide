@@ -31,7 +31,7 @@ function EncRows({ rows }: { rows: EncRow[] }) {
           className="erow"
           media={
             <>
-              <Art fit="contain" artKey={`enc-${r.id}`} alt={r.sub ? `${r.title}: ${r.sub}` : r.title} label={r.title} icon="film" color={C.red} />
+              <Art fit={WHOLE.test(r.id) ? "contain" : "cover"} artKey={`enc-${r.id}`} alt={r.sub ? `${r.title}: ${r.sub}` : r.title} label={r.title} icon="film" color={C.red} />
               {r.swatch && <span className="swatch" style={{ background: r.swatch }} />}
               <span className="cyr">{r.badge}</span>
             </>
@@ -56,6 +56,9 @@ function EncRows({ rows }: { rows: EncRow[] }) {
     </div>
   );
 }
+
+/** Logos and collages lose their point when cropped, so they are shown whole. Film stills fill the frame. */
+const WHOLE = /^(mcu-|phase-|tva-variants|time-rules|inf-heist|tva-anchor)/;
 
 function Why({ label, children }: { label: string; children: ReactNode }) {
   return (

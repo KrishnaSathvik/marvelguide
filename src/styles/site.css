@@ -1983,3 +1983,12 @@ a.quiz-flag {
     object-position: 50% 45%;
   }
 }
+.why {
+  background: var(--paper);
+  color: var(--ink);
+  border-left: 0;
+  max-width: 760px;
+}
+.why b {
+  color: var(--ink);
+}

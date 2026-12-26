@@ -37,7 +37,7 @@ export function ChallengeRun({ challenges, next }: { challenges: Challenge[]; ne
 function labelFor(type: Challenge["type"]): string {
   switch (type) {
     case "sequence":
-      return "Timeline";
+      return "In order";
     case "matching":
       return "Match";
     case "progressive_clues":
@@ -116,7 +116,7 @@ function Sequence({
         <Done correct={right} explanation={challenge.explanation} onDone={() => onDone(right)} />
       ) : (
         <button type="button" className="btn red" disabled={pool.length > 0} onClick={() => setChecked(true)}>
-          Check timeline
+          Check
         </button>
       )}
     </>
