@@ -1,5 +1,5 @@
 import { cacheLife, cacheTag } from "next/cache";
-import { LOCAL_ART } from "./local-art";
+import { LOCAL_ART, LOCAL_FOCUS } from "./local-art";
 
 /**
  * Image key → { src, focus }. Keys are the legacy `data-art` keys (AGENTS.md §6).
@@ -28,6 +28,11 @@ export async function getArtMap(): Promise<ArtMap> {
   if (!r.ok) throw new Error(`[art] Could not read the art table: HTTP ${r.status}`);
   const rows = (await r.json()) as { key: string; url: string; focus: string | null }[];
   if (!rows.length) throw new Error("[art] The art table is empty.");
-  const stored = Object.fromEntries(rows.map((x) => [x.key, { src: x.url, ...(x.focus ? { focus: x.focus } : {}) }]));
+  const stored = Object.fromEntries(
+    rows.map((x) => {
+      const focus = LOCAL_FOCUS[x.key] ?? x.focus;
+      return [x.key, { src: x.url, ...(focus ? { focus } : {}) }];
+    }),
+  );
   return { ...stored, ...LOCAL_ART };
 }

@@ -270,8 +270,8 @@ const ORDER_POSTERS: Record<string, [string, string][]> = {
   "order-family-friendly": [
     "The Avengers",
     "Guardians of the Galaxy",
+    "Avengers: Age of Ultron",
     "Ant-Man",
-    "Captain America: Civil War",
     "Spider-Man: Homecoming",
     "Black Panther",
     "Captain Marvel",
