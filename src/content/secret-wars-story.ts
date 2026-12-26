@@ -157,7 +157,7 @@ export const COMICS_STORY: (StoryChapter & { art: StoryArt })[] = [
       cap: "The last fight, on the cover of Secret Wars #9 (2015), by Alex Ross.",
     },
     paras: [
-      "The Molecule Man takes away most of Doom's power so he and Reed can have a fair fight. Reed tells him the first thing he did with the power of a god was steal Reed's life, and Doom admits Reed would've done better. So the Molecule Man takes the power from Doom and gives it to Reed.",
+      "The Molecule Man takes away most of Doom's power so Doom and Reed can have a fair fight. Reed tells Doom the first thing he did with the power of a god was steal Reed's life, and Doom admits Reed would've done better. So the Molecule Man takes the power from Doom and gives it to Reed.",
       "Battleworld breaks apart, and Reed, Franklin and the Molecule Man start rebuilding the multiverse. The Molecule Man pays Miles back for that hamburger, so Miles and his family get a place in the main Marvel Universe. That's why he lives on Earth-616 now. Reed also heals Doom's face and gives him a new start. The last thing you see is Doom without his mask, laughing.",
     ],
   },
