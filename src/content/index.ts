@@ -198,7 +198,15 @@ export type NewsItem = {
 /** Newest first, in the order of the file. */
 export const NEWS = NEWS_ as NewsItem[];
 
-export type FaqItem = { g: string; q: string; a: string; sp?: number | boolean };
+export type FaqItem = {
+  g: string;
+  q: string;
+  a: string;
+  /** The whole answer gives Doomsday away. */
+  sp?: number | boolean;
+  /** The part of an open answer that gives Doomsday away. It waits behind Show spoiler. */
+  hidden?: string;
+};
 export const FAQ = FAQ_ as FaqItem[];
 export const LINKS = LINKS_ as { i: string; k: string; b: string; s: string; u: string }[];
 

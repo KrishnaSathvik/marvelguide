@@ -15,7 +15,7 @@ function hits(query: string, prefs: SpoilerPrefs = DEFAULT_PREFS) {
 
 test("Is Doomsday out? retrieves the site's release answer", () => {
   const docs = hits("Is Doomsday out?");
-  assert.equal(docs[0]?.href, "/faq#faq-2");
+  assert.equal(docs[0]?.href, "/faq#faq-7");
   assert.match(titles("Is Doomsday out?"), /It is out|The movie is out|in theaters/i);
 });
 

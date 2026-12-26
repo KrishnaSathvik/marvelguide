@@ -98,9 +98,16 @@ function Answer({ q, seen }: { q: (typeof FAQ)[number]; seen: Set<string> }) {
   const parts = faqParts(q.a);
   if (!q.sp) {
     return (
-      <p>
-        <AnswerText parts={parts} seen={seen} />
-      </p>
+      <>
+        <p>
+          <AnswerText parts={parts} seen={seen} />
+        </p>
+        {q.hidden && (
+          <Spoiler style={{ margin: "4px 18px 16px" }}>
+            <p style={{ padding: 0 }}>{q.hidden}</p>
+          </Spoiler>
+        )}
+      </>
     );
   }
   return (

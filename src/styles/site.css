@@ -2131,3 +2131,7 @@ a.quiz-flag {
     grid-column: 1 / -1;
   }
 }
+/* The last link fills its row, so the grid never ends on a gap. */
+#official .go:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}

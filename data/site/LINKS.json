@@ -30,6 +30,13 @@
  {
   "i": "tv",
   "k": "Disney+",
+  "b": "Endgame: Encore",
+  "s": "The longer cut of Endgame that leads into Doomsday.",
+  "u": "https://www.disneyplus.com/browse/entity-28e07482-7213-4ce6-94ca-bd195963ca81"
+ },
+ {
+  "i": "tv",
+  "k": "Disney+",
   "b": "Stream the MCU",
   "s": "Marvel movies and shows on Disney+.",
   "u": "https://www.disneyplus.com/brand/marvel"
