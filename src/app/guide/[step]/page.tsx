@@ -13,7 +13,7 @@ import { doomsdayNeighbors, findStep, GUIDE_STEPS } from "@/lib/routes";
 const STEP: Record<string, { Body: ComponentType; seo: string; description: string }> = {
   story: {
     Body: StoryStep,
-    seo: "The Story Before Avengers: Doomsday, Explained",
+    seo: "Marvel Recap Before Avengers: Doomsday",
     description: "Everything that leads to Avengers: Doomsday in nine short chapters, from Endgame to VisionQuest. No spoilers for the movie.",
   },
   watch: {
@@ -24,8 +24,8 @@ const STEP: Record<string, { Body: ComponentType; seo: string; description: stri
   },
   universes: {
     Body: UniversesStep,
-    seo: "Earth-616, Earth-828 and Earth-10005 Explained",
-    description: "The three universes in Avengers: Doomsday in plain words: who lives where, and why universes crash into each other.",
+    seo: "The 3 Universes in Avengers: Doomsday, Explained",
+    description: "Earth-616, Earth-828 and Earth-10005 in plain words. Who lives in each one, and why the universes crash into each other.",
   },
   characters: {
     Body: CharactersStep,
@@ -34,9 +34,9 @@ const STEP: Record<string, { Body: ComponentType; seo: string; description: stri
   },
   doom: {
     Body: DoomStep,
-    seo: "Why Does Doctor Doom Do It? His Plan Explained",
+    seo: "What Does Doctor Doom Want in Avengers: Doomsday?",
     description:
-      "What does Doctor Doom want in Avengers: Doomsday? His plan, his family and his Tony Stark face, explained in plain words. Contains spoilers.",
+      "Doctor Doom's plan in Avengers: Doomsday, explained in plain words. What happened to his family, and why he has Tony Stark's face. Contains spoilers.",
   },
 };
 

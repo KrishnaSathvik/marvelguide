@@ -361,7 +361,6 @@ export function ChatBox({
             )}
           </form>
         )}
-        <p className="cb-note">Unofficial fan guide · rumors labelled</p>
       </div>
     </div>
   );

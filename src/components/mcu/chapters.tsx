@@ -321,7 +321,7 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
   },
   "e-phases": {
     title: "Phases and sagas",
-    seo: "MCU Phases in Order: All 6 Phases Explained",
+    seo: "Marvel Phases in Order: All 6 MCU Phases Explained",
     lede: "Marvel groups its movies into six phases. Phases 1 to 3 are the Infinity Saga. Phases 4 to 6 are the Multiverse Saga, which ends with Secret Wars.",
   },
   "e-films": {
