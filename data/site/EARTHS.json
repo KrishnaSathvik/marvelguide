@@ -2,7 +2,7 @@
  {
   "n": "616",
   "t": "The main MCU",
-  "p": "The main MCU, where Iron Man, the Avengers and nearly everything you've seen takes place.",
+  "p": "This is the main MCU. Iron Man, the Avengers and nearly everything you've seen happen here.",
   "c": "#c98a12",
   "tg": "canon",
   "id": "earth-616",
@@ -11,7 +11,7 @@
  {
   "n": "838",
   "t": "The Illuminati's world",
-  "p": "Visited in Doctor Strange in the Multiverse of Madness, home to a different roster of heroes.",
+  "p": "We visit it in Doctor Strange in the Multiverse of Madness. It has a different set of heroes.",
   "c": "#6d43e8",
   "tg": "canon",
   "id": "earth-838"
@@ -19,7 +19,7 @@
  {
   "n": "828",
   "t": "The Fantastic Four",
-  "p": "The retro-1960s reality of The Fantastic Four: First Steps.",
+  "p": "This is the 1960s-style world from The Fantastic Four: First Steps.",
   "c": "#ff6a2b",
   "tg": "canon",
   "id": "earth-828",
@@ -28,7 +28,7 @@
  {
   "n": "10005",
   "t": "The Fox X-Men",
-  "p": "Two decades of X-Men films. Its heroes came back in Deadpool & Wolverine and Doomsday.",
+  "p": "This is the world from two decades of X-Men films. Its heroes came back in Deadpool & Wolverine and Doomsday.",
   "c": "#1d64d8",
   "tg": "canon",
   "id": "earth-10005",
@@ -37,7 +37,7 @@
  {
   "n": "Sony",
   "t": "The earlier Spider-Man films",
-  "p": "No Way Home brought heroes and villains from Sony's earlier Spider-Man film universes into the MCU story.",
+  "p": "No Way Home brought heroes and villains from Sony's earlier Spider-Man films into the MCU.",
   "c": "#e2231a",
   "tg": "canon",
   "id": "earth-sony"
@@ -45,7 +45,7 @@
  {
   "n": "What If",
   "t": "Animated realities",
-  "p": "What If…? is alternate versions of MCU worlds inside the multiverse. Marvel Zombies spins out of one of them.",
+  "p": "What If…? shows different versions of the MCU's worlds. Marvel Zombies comes from one of them.",
   "c": "#0f8b8d",
   "tg": "canon",
   "id": "earth-what-if"

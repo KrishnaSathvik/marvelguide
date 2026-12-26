@@ -41,7 +41,7 @@ export default function ReviewsPage() {
           <SectionHead
             title="Reviews and"
             accent="box office"
-            lede={`Most critics didn't like it. Most of the audience did, and it's a huge hit. Checked ${SNAP.retrieved}.`}
+            lede={`Most critics didn't like it, but most of the audience did, and it's a huge hit. Last checked ${SNAP.retrieved}.`}
           />
           <h2 className="h3">What people think</h2>
           <Scores items={SNAP.people} />

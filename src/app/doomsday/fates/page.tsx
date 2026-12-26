@@ -20,7 +20,7 @@ export default function FatesPage() {
           <SectionHead
             title="Who's"
             accent="left?"
-            lede="Where everyone ends up after Doomsday. Only Doom is named for Secret Wars so far, and dying here doesn't rule anyone out."
+            lede="Here's where everyone ends up after Doomsday. Only Doom is confirmed for Secret Wars so far, and dying here doesn't mean someone can't come back."
           />
           <FateBoard />
           <Pager {...doomsdayNeighbors("/doomsday/fates")} />

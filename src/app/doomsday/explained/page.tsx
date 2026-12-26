@@ -21,7 +21,7 @@ export default function ExplainedPage() {
           <SectionHead
             title="Doomsday's"
             accent="ending, explained"
-            lede="Doom wins. The last two Earths collide, and he turns what's left into one world that he rules. Here is how it gets there, in eight short parts."
+            lede="Doom wins. The last two Earths crash, and he turns what's left into one world that he rules. Here's how that happens, in eight short parts."
           />
           <div className="chapters">
             {EXPLAINED.map((ch, i) => (
@@ -47,7 +47,7 @@ export default function ExplainedPage() {
           <h2 className="h3" id="credits">
             The credits scenes
           </h2>
-          <p className="lede">There is a dedication and two scenes, so stay until the very end.</p>
+          <p className="lede">There's a dedication and two scenes, so stay until the very end.</p>
           <div className="grid g3">
             {CREDITS.map((scene) => (
               <article key={scene.id} id={scene.id} className="box">

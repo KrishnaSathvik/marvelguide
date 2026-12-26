@@ -14,7 +14,7 @@ export default function LinksPage() {
     <main>
       <section id="official">
         <div className="wrap">
-          <SectionHead title="Official" accent="links" lede="Straight to Marvel, tickets, and where to watch." />
+          <SectionHead title="Official" accent="links" lede="Marvel's own pages, tickets, and where to watch." />
           <div className="links3">
             {LINKS.map((l, i) => (
               <a key={l.u} className="go" id={`link-${i}`} href={l.u} target="_blank" rel="noopener noreferrer">

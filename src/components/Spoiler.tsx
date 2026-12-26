@@ -39,7 +39,7 @@ export function Spoiler({
 export function SpoilerGate({
   kind,
   children,
-  prompt = "This part tells the whole story of the Secret Wars comics, including how they end.",
+  prompt = "This part has the whole story of the Secret Wars comics, including how they end.",
 }: {
   kind: SpoilerKind;
   children: ReactNode;

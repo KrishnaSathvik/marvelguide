@@ -1,15 +1,15 @@
 {
  "film-iron-man": [
   "rec",
-  "Billionaire weapons maker Tony Stark is captured, builds a suit to escape and becomes Iron Man. The film that started it all."
+  "Billionaire weapons maker Tony Stark gets captured, builds a suit to escape and becomes Iron Man. This is the one that started it all."
  ],
  "film-the-incredible-hulk": [
   "opt",
-  "Bruce Banner is on the run from the army while trying to cure himself. Edward Norton plays Banner here; Mark Ruffalo takes over later."
+  "Bruce Banner is on the run from the army while trying to cure himself. Edward Norton plays Banner in this one, and Mark Ruffalo takes over later."
  ],
  "film-iron-man-2": [
   "opt",
-  "Tony is dying from his own arc reactor while a Russian rival builds copycat suits. Introduces Black Widow and War Machine."
+  "Tony is dying from his own arc reactor while a Russian rival builds copycat suits. You also meet Black Widow and War Machine."
  ],
  "film-thor": [
   "opt",
@@ -33,7 +33,7 @@
  ],
  "film-captain-america-the-winter-soldier": [
   "rec",
-  "Steve discovers HYDRA has been hiding inside S.H.I.E.L.D. all along, and comes face to face with Bucky. Introduces Sam Wilson."
+  "Steve finds out HYDRA has been hiding inside S.H.I.E.L.D. all along, and he comes face to face with Bucky. You also meet Sam Wilson."
  ],
  "film-guardians-of-the-galaxy": [
   "rec",
@@ -41,7 +41,7 @@
  ],
  "film-avengers-age-of-ultron": [
   "rec",
-  "Tony builds an AI to protect Earth and creates Ultron. Introduces Wanda and Vision."
+  "Tony builds an AI to protect Earth and ends up with Ultron. You also meet Wanda and Vision."
  ],
  "film-ant-man": [
   "rec",
@@ -49,11 +49,11 @@
  ],
  "film-captain-america-civil-war": [
   "rec",
-  "The Avengers split over government control, Team Cap vs. Team Iron Man. Debuts Spider-Man and Black Panther."
+  "The Avengers split over government control, so it's Team Cap vs. Team Iron Man. Spider-Man and Black Panther show up for the first time."
  ],
  "film-doctor-strange": [
   "rec",
-  "A surgeon loses the use of his hands and finds the Mystic Arts. Introduces the Time Stone and the multiverse."
+  "A surgeon loses the use of his hands and finds the Mystic Arts. This is where you learn about the Time Stone and the multiverse."
  ],
  "film-guardians-of-the-galaxy-vol-2": [
   "opt",
@@ -73,7 +73,7 @@
  ],
  "film-avengers-infinity-war": [
   "ess",
-  "Thanos comes for all six Infinity Stones, and the heroes can't stop him. Ends with the Snap."
+  "Thanos comes for all six Infinity Stones, and the heroes can't stop him. It ends with the Snap."
  ],
  "film-ant-man-and-the-wasp": [
   "opt",
@@ -81,15 +81,15 @@
  ],
  "film-captain-marvel": [
   "rec",
-  "A 1990s story about Carol Danvers discovering her past and her cosmic powers. Young Nick Fury co-stars."
+  "It's the 1990s, and Carol Danvers finds out about her past and her cosmic powers. Young Nick Fury is in it too."
  ],
  "film-avengers-endgame": [
   "ess",
-  "Five years after the Snap, the Avengers travel through time to undo it. The end of the Infinity Saga."
+  "Five years after the Snap, the Avengers travel through time to undo it. It's the end of the Infinity Saga."
  ],
  "film-spider-man-far-from-home": [
   "opt",
-  "Peter goes on a school trip to Europe and meets Mysterio. Shows the world after the Blip."
+  "Peter goes on a school trip to Europe and meets Mysterio. You also see the world after the Blip."
  ],
  "film-black-widow": [
   "rec",
@@ -109,7 +109,7 @@
  ],
  "film-doctor-strange-in-the-multiverse-of-madness": [
   "ess",
-  "Strange races across the multiverse to protect America Chavez from the Scarlet Witch. Introduces incursions."
+  "Strange races across the multiverse to protect America Chavez from the Scarlet Witch. This is where you learn about incursions."
  ],
  "film-thor-love-and-thunder": [
   "opt",
@@ -125,11 +125,11 @@
  ],
  "film-guardians-of-the-galaxy-vol-3": [
   "opt",
-  "The Guardians fight to save Rocket and face the High Evolutionary. The original team's farewell."
+  "The Guardians fight to save Rocket and face the High Evolutionary. It's the original team's goodbye."
  ],
  "film-the-marvels": [
   "opt",
-  "Carol, Monica and Kamala swap places whenever they use their powers. The mid-credits scene introduces Beast."
+  "Carol, Monica and Kamala swap places whenever they use their powers. Beast shows up in the mid-credits scene."
  ],
  "film-deadpool-wolverine": [
   "ess",
@@ -137,7 +137,7 @@
  ],
  "film-captain-america-brave-new-world": [
   "ess",
-  "Sam's first film as Captain America, caught in a global plot involving President Ross."
+  "This is Sam's first film as Captain America. He gets caught up in a global plot with President Ross."
  ],
  "film-thunderbolts": [
   "ess",
@@ -145,18 +145,18 @@
  ],
  "film-the-fantastic-four-first-steps": [
   "ess",
-  "Marvel's First Family protects their retro Earth-828 from Galactus. Doom appears in the mid-credits scene."
+  "Marvel's First Family protects their retro Earth-828 from Galactus. Doom shows up in the mid-credits scene."
  ],
  "film-spider-man-brand-new-day": [
   "rec",
-  "Peter's first story since the world forgot him. Set before Doomsday."
+  "This is Peter's first story since the world forgot him. It happens before Doomsday."
  ],
  "film-avengers-doomsday": [
   "up",
-  "Heroes from three universes face Doctor Doom. In theaters now. Opened in the US on December 18, 2026."
+  "Heroes from three universes face Doctor Doom. It opened in the US on December 18, 2026, and it's in theaters now."
  ],
  "film-avengers-secret-wars": [
   "up",
-  "The finale of the Multiverse Saga, arriving December 17, 2027."
+  "This is the end of the Multiverse Saga. It comes out December 17, 2027."
  ]
 }

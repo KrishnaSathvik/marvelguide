@@ -23,7 +23,7 @@ export default function SecretWarsPage() {
           <SectionHead
             title="Avengers:"
             accent="Secret Wars"
-            lede="The next Avengers movie opens December 17, 2027. It picks up right where Doomsday ends, and it finishes the Multiverse Saga."
+            lede="The next Avengers movie comes out December 17, 2027. It picks up right where Doomsday ends, and it's the end of the Multiverse Saga."
           />
 
           <h2 className="h3" id="known">
@@ -62,8 +62,8 @@ export default function SecretWarsPage() {
             The comics behind it
           </h2>
           <p className="lede">
-            Marvel has told a Secret Wars story twice, in 1984 and 2015. The movies borrow the most from 2015. Nobody has said the next
-            movie will end the same way.
+            Marvel has done a Secret Wars story twice, in 1984 and 2015. The movies take the most from the 2015 one, but nobody has said
+            the next movie will end the same way.
           </p>
           <SpoilerGate kind="comics">
             <h3 className="h4" id="compare">

@@ -46,7 +46,7 @@ export function SacredTimeline() {
         ))}
         <text x="24" y="318" {...label} fontSize="13" letterSpacing="1.5" fill="#111">✕ = A BRANCH THE TVA PRUNED</text>
         <text x="24" y="338" {...body} fontSize="13" fill="#6b6658">
-          One &quot;correct&quot; timeline. Anything that strayed was cut.
+          There was one &quot;correct&quot; timeline. Anything else got cut.
         </text>
         {branchColors.map((col, k) => {
           const y = 200 + (k - 3) * 36;
@@ -74,7 +74,7 @@ export function SacredTimeline() {
         <text x="525" y="208" textAnchor="middle" style={{ fontFamily: "var(--head)" }} fontSize="22" fill="#fff">L</text>
         <text x="525" y="258" textAnchor="middle" {...label} fontSize="13" letterSpacing="1.2" fill="#111">HOLDS THE</text>
         <text x="525" y="275" textAnchor="middle" {...label} fontSize="13" letterSpacing="1.2" fill="#111">BRANCHES</text>
-        <text x="604" y="338" {...body} fontSize="13" fill="#6b6658">Branches are allowed to keep growing.</text>
+        <text x="604" y="338" {...body} fontSize="13" fill="#6b6658">Now the branches can keep growing.</text>
       </svg>
     </div>
   );

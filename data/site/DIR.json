@@ -6,7 +6,7 @@
   "m": "Iron Man (2008)",
   "p": "film-iron-man",
   "t": "avengers",
-  "d": "Built his first suit in a cave, helped found the Avengers, and snapped away Thanos and his army in Endgame.",
+  "d": "He built his first suit in a cave, helped start the Avengers, and snapped away Thanos and his army in Endgame.",
   "s": "Died in Endgame"
  },
  {
@@ -36,7 +36,7 @@
   "m": "The Incredible Hulk (Edward Norton in 2008)",
   "p": "film-the-incredible-hulk",
   "t": "avengers",
-  "d": "Scientist with a green alter ego. He merged the two into “Smart Hulk” and used the stones to bring everyone back.",
+  "d": "A scientist who turns into a big green guy. He merged the two into “Smart Hulk” and used the stones to bring everyone back.",
   "s": "In Doomsday"
  },
  {
@@ -46,7 +46,7 @@
   "m": "Iron Man 2",
   "p": "film-iron-man-2",
   "t": "avengers",
-  "d": "A Red Room spy turned founding Avenger. She gave her life on Vormir for the Soul Stone.",
+  "d": "A Red Room spy who became one of the first Avengers. She gave her life on Vormir for the Soul Stone.",
   "s": "Died in Endgame"
  },
  {
@@ -56,7 +56,7 @@
   "m": "Thor (2011, cameo)",
   "p": "film-thor",
   "t": "avengers",
-  "d": "Master archer and founding Avenger. He trained Kate Bishop to take over the name in Hawkeye.",
+  "d": "A master archer and one of the first Avengers. He trained Kate Bishop to take over the name in Hawkeye.",
   "s": ""
  },
  {
@@ -76,7 +76,7 @@
   "m": "Avengers: Age of Ultron",
   "p": "film-avengers-age-of-ultron",
   "t": "avengers",
-  "d": "A synthetic man born from the Mind Stone. Killed by Thanos, rebuilt as White Vision, then the lead of VisionQuest.",
+  "d": "A synthetic man who came from the Mind Stone. Thanos killed him, he was rebuilt as White Vision, and then he got his own show, VisionQuest.",
   "s": ""
  },
  {
@@ -86,7 +86,7 @@
   "m": "Captain America: The Winter Soldier (mid-credits)",
   "p": "film-captain-america-the-winter-soldier",
   "t": "avengers",
-  "d": "A chaos-magic reality-bender. Doom wakes her in the VisionQuest finale.",
+  "d": "She uses chaos magic to bend reality. Doom wakes her up in the VisionQuest finale.",
   "s": "In Doomsday"
  },
  {
@@ -96,7 +96,7 @@
   "m": "Ant-Man (2015)",
   "p": "film-ant-man",
   "t": "avengers",
-  "d": "A former thief who shrinks and grows. His escape from the Quantum Realm made the Time Heist possible.",
+  "d": "He used to be a thief, and now he shrinks and grows. The Time Heist only happened because he got out of the Quantum Realm.",
   "s": "In Doomsday"
  },
  {
@@ -146,7 +146,7 @@
   "m": "Captain Marvel (2019)",
   "p": "film-captain-marvel",
   "t": "avengers",
-  "d": "An Air Force pilot with cosmic power from the Space Stone. The Brand New Day re-release names her among the people Doom is taking.",
+  "d": "An Air Force pilot who got cosmic power from the Space Stone. The Brand New Day re-release names her as one of the people Doom is taking.",
   "s": "In Doomsday"
  },
  {
@@ -166,7 +166,7 @@
   "m": "Captain America: Civil War",
   "p": "film-captain-america-civil-war",
   "t": "avengers",
-  "d": "After No Way Home, nobody remembers who he is. Brand New Day (2026) picks up his story. He is in Doomsday.",
+  "d": "After No Way Home, nobody remembers who he is. Brand New Day (2026) picks up his story.",
   "s": "In Doomsday"
  },
  {
@@ -346,7 +346,7 @@
   "m": "Guardians of the Galaxy",
   "p": "film-guardians-of-the-galaxy",
   "t": "cosmic",
-  "d": "A half-human space outlaw. He left the Guardians and went home to Earth after Vol. 3.",
+  "d": "A half-human outlaw from space. He left the Guardians and went home to Earth after Vol. 3.",
   "s": ""
  },
  {
@@ -356,7 +356,7 @@
   "m": "Guardians of the Galaxy",
   "p": "film-guardians-of-the-galaxy",
   "t": "cosmic",
-  "d": "Thanos's adopted daughter. Our Gamora died on Vormir, and a 2014 variant now lives with the Ravagers.",
+  "d": "Thanos's adopted daughter. Our Gamora died on Vormir, and a variant from 2014 now lives with the Ravagers.",
   "s": ""
  },
  {
@@ -366,7 +366,7 @@
   "m": "Guardians of the Galaxy",
   "p": "film-guardians-of-the-galaxy",
   "t": "cosmic",
-  "d": "An engineered raccoon genius who now leads the Guardians.",
+  "d": "A genius raccoon who was engineered that way. He leads the Guardians now.",
   "s": ""
  },
  {
@@ -386,7 +386,7 @@
   "m": "Guardians of the Galaxy",
   "p": "film-guardians-of-the-galaxy",
   "t": "cosmic",
-  "d": "A literal-minded warrior who swore revenge on Thanos.",
+  "d": "He takes everything literally, and he swore revenge on Thanos.",
   "s": ""
  },
  {
@@ -396,7 +396,7 @@
   "m": "Guardians of the Galaxy",
   "p": "film-guardians-of-the-galaxy",
   "t": "cosmic",
-  "d": "Gamora's sister, rebuilt by Thanos piece by piece, now a hero.",
+  "d": "Gamora's sister. Thanos rebuilt her piece by piece, and now she's a hero.",
   "s": ""
  },
  {
@@ -456,7 +456,7 @@
   "m": "Moon Knight",
   "p": "series-moon-knight",
   "t": "street",
-  "d": "The avatar of the Egyptian god Khonshu, sharing his body with other identities.",
+  "d": "He's the avatar of the Egyptian god Khonshu, and he shares his body with other identities.",
   "s": ""
  },
  {
@@ -496,7 +496,7 @@
   "m": "Hawkeye",
   "p": "series-hawkeye",
   "t": "next",
-  "d": "Clint's protégé and a natural archer. Hailee Steinfeld is on Marvel's Doomsday cast list.",
+  "d": "Clint trained her, and she's a natural archer. Hailee Steinfeld is on Marvel's Doomsday cast list.",
   "s": "In Doomsday"
  },
  {
@@ -506,7 +506,7 @@
   "m": "Ms. Marvel",
   "p": "series-ms-marvel",
   "t": "next",
-  "d": "A teenage superfan with light-based powers. She's recruiting young heroes at the end of The Marvels. She is in Doomsday.",
+  "d": "A teenage superfan with light-based powers. She's recruiting young heroes at the end of The Marvels.",
   "s": "In Doomsday"
  },
  {
@@ -546,7 +546,7 @@
   "m": "Black Widow (2021)",
   "p": "film-black-widow",
   "t": "new",
-  "d": "The Soviet answer to Captain America and Yelena's father figure.",
+  "d": "The Soviet version of Captain America, and a father figure to Yelena.",
   "s": "In Doomsday"
  },
  {
@@ -556,7 +556,7 @@
   "m": "The Falcon and the Winter Soldier",
   "p": "series-the-falcon-and-the-winter-soldier",
   "t": "new",
-  "d": "The government's replacement Captain America, now a New Avenger.",
+  "d": "The government picked him to replace Captain America. Now he's a New Avenger.",
   "s": "In Doomsday"
  },
  {
@@ -566,7 +566,7 @@
   "m": "Ant-Man and the Wasp",
   "p": "film-ant-man-and-the-wasp",
   "t": "new",
-  "d": "Can phase through solid objects.",
+  "d": "She can walk through solid objects.",
   "s": "In Doomsday"
  },
  {
@@ -576,7 +576,7 @@
   "m": "Thunderbolts*",
   "p": "film-thunderbolts",
   "t": "new",
-  "d": "An incredibly powerful man with a dark side called the Void.",
+  "d": "He's incredibly powerful, but he has a dark side called the Void.",
   "s": "In Doomsday"
  },
  {
@@ -586,7 +586,7 @@
   "m": "Thor (2011)",
   "p": "film-thor",
   "t": "tva",
-  "d": "Thor's adopted brother. A villain who became a hero and ended up holding the timelines together.",
+  "d": "Thor's adopted brother. He was a villain, then a hero, and he ended up holding the timelines together.",
   "s": "In Doomsday"
  },
  {
@@ -626,7 +626,7 @@
   "m": "The Fantastic Four: First Steps",
   "p": "film-the-fantastic-four-first-steps",
   "t": "ff",
-  "d": "The genius leader of the team. He can stretch his body like rubber.",
+  "d": "He's the genius who leads the team, and he can stretch his body like rubber.",
   "s": "In Doomsday"
  },
  {
@@ -636,7 +636,7 @@
   "m": "The Fantastic Four: First Steps",
   "p": "film-the-fantastic-four-first-steps",
   "t": "ff",
-  "d": "Can turn invisible and create force fields. Mother of Franklin.",
+  "d": "She can turn invisible and create force fields. She's Franklin's mom.",
   "s": "In Doomsday"
  },
  {
@@ -656,7 +656,7 @@
   "m": "The Fantastic Four: First Steps",
   "p": "film-the-fantastic-four-first-steps",
   "t": "ff",
-  "d": "Super-strong with orange rock skin. The team's heart.",
+  "d": "He's super strong with orange rock skin. He's the heart of the team.",
   "s": "In Doomsday"
  },
  {
@@ -666,7 +666,7 @@
   "m": "The Fantastic Four: First Steps",
   "p": "film-the-fantastic-four-first-steps",
   "t": "ff",
-  "d": "Reed and Sue's son, born with power Galactus wanted. Doom has taken an interest in him.",
+  "d": "Reed and Sue's son. He was born with a power that Galactus wanted, and Doom is interested in him too.",
   "s": ""
  },
  {
@@ -706,7 +706,7 @@
   "m": "X-Men (2000)",
   "p": "poster-xmen",
   "t": "x",
-  "d": "Leader in the field, firing energy beams from his eyes.",
+  "d": "He leads the team in the field and fires energy beams from his eyes.",
   "s": "In Doomsday"
  },
  {
@@ -746,7 +746,7 @@
   "m": "Deadpool & Wolverine",
   "p": "film-deadpool-wolverine",
   "t": "x",
-  "d": "Charges objects with explosive energy.",
+  "d": "He charges objects with explosive energy.",
   "s": "In Doomsday"
  },
  {
@@ -756,7 +756,7 @@
   "m": "X-Men (2000) · Deadpool & Wolverine",
   "p": "film-deadpool-wolverine",
   "t": "x",
-  "d": "Healing factor and adamantium claws. He is in Doomsday.",
+  "d": "He heals fast, and he has adamantium claws.",
   "s": "In Doomsday"
  },
  {
@@ -766,7 +766,7 @@
   "m": "Deadpool & Wolverine",
   "p": "film-deadpool-wolverine",
   "t": "x",
-  "d": "A wisecracking mercenary who knows he's in a movie. He is in Doomsday.",
+  "d": "A mercenary who jokes about everything and knows he's in a movie.",
   "s": "In Doomsday"
  }
 ]

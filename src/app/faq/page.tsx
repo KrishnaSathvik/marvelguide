@@ -63,7 +63,7 @@ export default function FaqPage() {
           <SectionHead
             title="Your questions,"
             accent="answered"
-            lede="Short answers to what fans ask most. The ones that give Doomsday away stay hidden until you press Show answer."
+            lede="Here are short answers to what fans ask most. If an answer gives away Doomsday, it stays hidden until you press Show answer."
           />
           <div id="qas">
             <FaqAnswers />

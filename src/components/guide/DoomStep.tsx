@@ -20,7 +20,7 @@ export function DoomStep() {
       <SectionHead
         title="Why"
         accent="Doom did it"
-        lede="He lost his family, he blames Steve Rogers, and he wants one world that he controls. Here is what the movie tells us."
+        lede="Doom lost his family, and he blames Steve Rogers for it. Now he wants one world that he controls. Here's what the movie tells us."
       />
       <Cards items={DOOM_REVEALED} />
       <h2 className="h3" id="not-confirmed">

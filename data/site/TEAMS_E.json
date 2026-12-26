@@ -3,7 +3,7 @@
   "n": "The Avengers",
   "e": "Est. 2012",
   "c": "#e2231a",
-  "p": "Earth's Mightiest Heroes, assembled by Nick Fury to face threats no single hero could.",
+  "p": "Nick Fury put them together to face threats that no single hero could. People call them Earth's Mightiest Heroes.",
   "m": "Iron Man · Captain America · Thor · Hulk · Black Widow · Hawkeye",
   "tg": "canon",
   "id": "team-the-avengers"
@@ -12,7 +12,7 @@
   "n": "The New Avengers",
   "e": "Est. 2025",
   "c": "#16864a",
-  "p": "Reformed antiheroes revealed to the world as its new team at the end of Thunderbolts*.",
+  "p": "They're antiheroes who changed. At the end of Thunderbolts*, the world finds out they're its new team.",
   "m": "Yelena · Bucky · Red Guardian · Ghost · U.S. Agent · Sentry",
   "tg": "canon",
   "id": "team-the-new-avengers"
@@ -21,7 +21,7 @@
   "n": "Guardians of the Galaxy",
   "e": "Est. 2014",
   "c": "#0f8b8d",
-  "p": "A ragtag cosmic crew protecting the galaxy, now led by Rocket.",
+  "p": "A mixed-up crew that protects the galaxy. Rocket leads them now.",
   "m": "Star-Lord · Gamora · Rocket · Groot · Drax · Nebula · Mantis",
   "tg": "canon",
   "id": "team-guardians-of-the-galaxy"
@@ -30,7 +30,7 @@
   "n": "The Fantastic Four",
   "e": "Est. 2025",
   "c": "#ff6a2b",
-  "p": "Marvel's First Family, arriving from Earth-828 with cosmic powers.",
+  "p": "Marvel's First Family. They come from Earth-828, and they have cosmic powers.",
   "m": "Mister Fantastic · Invisible Woman · Human Torch · The Thing",
   "tg": "canon",
   "id": "team-the-fantastic-four"
@@ -39,7 +39,7 @@
   "n": "The X-Men",
   "e": "Multiverse",
   "c": "#1d64d8",
-  "p": "Mutants sworn to protect a world that fears them, entering the MCU through the multiverse.",
+  "p": "Mutants who protect a world that's afraid of them. They came into the MCU through the multiverse.",
   "m": "Professor X · Magneto · Cyclops · Mystique · Nightcrawler · Beast · Gambit",
   "tg": "canon",
   "id": "team-the-x-men"
@@ -48,7 +48,7 @@
   "n": "The Illuminati",
   "e": "Earth-838",
   "c": "#111",
-  "p": "A secret council of heroes from another universe who judged Doctor Strange in Multiverse of Madness.",
+  "p": "A secret group of heroes from another universe. They judged Doctor Strange in Multiverse of Madness.",
   "m": "Professor X (838) · Captain Carter · Captain Marvel (Maria Rambeau) · Black Bolt · Mister Fantastic (838)",
   "tg": "canon",
   "id": "team-the-illuminati"

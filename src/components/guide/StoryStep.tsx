@@ -4,8 +4,8 @@ import { Lead, Row, SectionHead } from "@/components/ui";
 import { C, STORY } from "@/content";
 
 const CHAPTER_STILL: Record<string, { src: string; alt: string }> = {
-  "The warning arrives": { src: ENCORE_STILL, alt: "Steve Rogers and Peggy Carter in Avengers: Endgame: Encore" },
-  "The Scarlet Witch awakens": { src: WANDA_STILL, alt: "Wanda Maximoff waking in the VisionQuest finale" },
+  "Loki finds Steve": { src: ENCORE_STILL, alt: "Steve Rogers and Peggy Carter in Avengers: Endgame: Encore" },
+  "Doom wakes Wanda up": { src: WANDA_STILL, alt: "Wanda Maximoff waking in the VisionQuest finale" },
 };
 
 export function StoryStep() {
@@ -14,7 +14,7 @@ export function StoryStep() {
       <SectionHead
         title="The story"
         accent="so far"
-        lede="From Endgame to Doomsday in nine short chapters. It stops before the movie, so nothing in Doomsday is given away."
+        lede="Here's what happened from Endgame to Doomsday, in nine short parts. It stops before the movie, so there are no Doomsday spoilers."
       />
       <div className="chaps">
         {STORY.map((s, i) => (

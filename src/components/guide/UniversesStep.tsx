@@ -9,7 +9,7 @@ export function UniversesStep() {
       <SectionHead
         title="Three universes,"
         accent="one movie"
-        lede="Marvel gives every universe a number. Doomsday brings together heroes from three of them. Here is who lives where."
+        lede="Marvel gives every universe a number, and Doomsday has heroes from three of them. Here's who lives where."
       />
       <div className="chaps">
         {UNIS.map((u, i) => (
@@ -43,8 +43,8 @@ export function UniversesStep() {
         Why universes crash
       </h2>
       <p className="lede">
-        When two universes get too close, their Earths appear in each other&apos;s sky and collide. Marvel calls this an incursion.
-        One or both worlds are destroyed, so even heroes can end up on opposite sides.
+        When two universes get too close, their Earths show up in each other&apos;s sky and crash. Marvel calls this an incursion.
+        One or both worlds get destroyed, so even heroes can end up on opposite sides.
       </p>
       <div className="collide" id="collide-box">
         <h3>How it got this bad</h3>

@@ -67,7 +67,7 @@ export const FATES: Fate[] = [
     sequel: "named-on-screen",
     certainty: "mcu-canon",
     summary:
-      "He wins. Doom rules the new world, and the last card says he returns in Secret Wars.",
+      "He wins. He rules the new world now, and the last card says he'll return in Secret Wars.",
     detail:
       "He wins. The end card says God Emperor Doom will return in Avengers: Secret Wars. The film shows Tony Stark's face under the mask and does not explain it. Kevin Feige has said Doom is Victor von Doom, not a Tony Stark variant. That resemblance stays unanswered.",
   },
@@ -80,7 +80,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Alive, and the only one shown remembering the old worlds. He is last seen walking into an arena to fight.",
+      "He's alive, and he's the only one we see who remembers the old worlds. The last time we see him, he's walking into an arena to fight.",
     detail:
       "Alive, and the film treats him as the one who still remembers. Some outlets call the arena fighter Nomad, others The Captain, after the comics. Reed's sermon names the fighting pits of Helios. The film does not put Steve in that sentence. Mjolnir no longer comes when he calls. Why is a reading, not a stated rule.",
   },
@@ -93,7 +93,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Not the Tony who died in Endgame. His pod crash-lands on Doom's world during the credits and he opens his eyes.",
+      "He's not the Tony who died in Endgame. His pod crash-lands on Doom's world during the credits, and he opens his eyes.",
     detail:
       "Not the Tony who died in Endgame. A Stark Solutions pod crash-lands on the new world and he wakes up. Some viewers heard the opening distress call say Earth-1438. That number is not on a title card, so it stays a report. How he fits against Doom is the point of the credits scene, and it is not explained.",
   },
@@ -106,7 +106,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Alive, in white robes, preaching for Doom. He believes Doom saved everyone.",
+      "He's alive, but now he wears white robes and preaches for Doom. He thinks Doom saved everyone.",
     detail:
       "Alive, in white, leading a congregation that believes Doom saved them. He is not shown opposing Doom. In the 2015 comic, a different Reed spends the story trying to stop him. The film has not given this Reed that role.",
   },
@@ -119,7 +119,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Alive, now with white hair. She believes Doom's story too and does not remember the fight.",
+      "She's alive, with white hair now. She believes Doom's story too, and she doesn't remember the fight.",
     detail: "Alive, with white hair, sharing the court's rewritten memories. She is not shown remembering the fight.",
   },
   {
@@ -131,7 +131,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Alive, with his flame burning inside him. His memories have been changed.",
+      "He's alive, and his flame burns inside him now. His memories have been changed.",
     detail: "Alive. His flame is burning inside his body, and he believes the new story.",
   },
   {
@@ -143,7 +143,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Alive, but his stone has turned black with glowing cracks. His memories have been changed.",
+      "He's alive, but his stone has turned black with glowing cracks. His memories have been changed too.",
     detail: "Alive, stone gone black with molten cracks, with the same rewritten memories as the rest of the Four.",
   },
   {
@@ -170,7 +170,7 @@ export const FATES: Fate[] = [
     certainty: "mcu-canon",
     crossedOff: true,
     summary:
-      "Already dead when Steve and Thor find him. The World Heart is gone from his chest.",
+      "He's already dead when Steve and Thor find him, and the World Heart is gone from his chest.",
     detail:
       "Dead before Steve and Thor arrive. The World Heart, the thing holding the branches of the World Tree in place, has been ripped out of his chest. The TVA around the tree is already wrecked. Marvel's Loki Instagram account lists Valhalla. That is official marketing, not a resurrection in the film.",
   },
@@ -211,7 +211,7 @@ export const FATES: Fate[] = [
     certainty: "mcu-canon",
     crossedOff: true,
     summary:
-      "Hurt during the escape. He dies on the X-Men's jet as their world falls apart.",
+      "He gets hurt during the escape and dies on the X-Men's jet while their world falls apart.",
     detail: "Wounded in the escape. Sam closes his eyes on the jet as Earth-10005 comes apart.",
   },
   {
@@ -223,7 +223,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Steve and Peggy's son. Doom uses his life to create the new world.",
+      "He's Steve and Peggy's son. Doom uses his life to make the new world.",
     detail:
       "Doom sacrifices Steve and Peggy's son, not Steve. James turns into light that flows into the World Heart as the last two Earths collide. A rescue, with his soul still inside the Heart, is a theory. The film plays the moment as loss.",
   },
@@ -235,7 +235,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Doom's wife. She and their son die in his lab before the story begins. Doom blames Steve.",
+      "She's Doom's wife. She and their son die in his lab before the story starts, and Doom blames Steve.",
     detail:
       "Doom's wife. She and their son die in a lab accident at the moment Steve arrives in their universe. Doom blames that arrival. Reports name the actor Sandra Hüller. The son is called Malachi in cast lists, not in a title card we are treating as dialogue.",
   },
@@ -248,7 +248,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "A witch attacks his mind while he is helping Sentry. The directors have said it was meant as an ending for him, but the movie never shows a body.",
+      "A witch attacks his mind while he's helping Sentry. The directors said it was meant to be an ending for him, but the movie never shows a body.",
     detail:
       "A witch attacks him through the link he opened to steady Sentry. The movie never shows a body. Joe Russo told Collider on December 24 that it was always intended to be an ending for the character in this iteration, and that there are surprises in the next movie. The credits dedicate the film to Patrick Stewart.",
   },
@@ -275,7 +275,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "The jet leaves without her as her world breaks apart. Her death is not shown.",
+      "The jet leaves without her while her world breaks apart. We don't see her die.",
     detail: "The jet leaves without her. No body is shown. A shapeshifter left off screen is a door the film did not close.",
   },
   {
@@ -287,7 +287,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "His world burns in the opening. He is not seen again, and his death is not shown.",
+      "His world burns in the opening. We don't see him after that, but we don't see him die either.",
     detail:
       "He disarms the bomb. Magneto arms it again. Xavier watches that world burn. No body is shown, and he is not among the people Doom has collected. Presume he died with the world, and leave the door open.",
   },
@@ -313,7 +313,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Taken by Doom with James. The movie does not show where she ends up.",
+      "Doom takes her along with James. The movie doesn't show where she ends up.",
     detail:
       "Taken, and shown frozen with an arm in front of James before the sacrifice. She is not the arena prisoner. Whether she remembers any of it in the new world is not shown.",
   },
@@ -326,7 +326,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "Reed and Sue's son. Doom has him and talks about teaching him. He is not seen on the new world.",
+      "He's Reed and Sue's son. Doom has him and talks about teaching him. We don't see him on the new world.",
     detail:
       "Doom already has him, and says he is thinking about what he can teach him. Franklin is not shown in the new world. In the comics, Franklin helps rebuild the multiverse. The film has not said he will.",
   },
@@ -339,7 +339,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "Doom's prisoner. He says she gave him the most trouble. She is not seen on the new world.",
+      "She's Doom's prisoner, and he says she gave him the most trouble. We don't see her on the new world.",
     detail:
       "Shown suspended while Doom says her power gave him the most trouble. She is not established as the ruler of anywhere. \"Witch-breed of Avalon\" is a line in Reed's sermon, not a caption over Wanda.",
   },
@@ -352,7 +352,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "One of Doom's prisoners. He is not one of the Red Hulks in the credits.",
+      "He's one of Doom's prisoners. He isn't one of the Red Hulks in the credits.",
     detail: "Among the people Doom has already taken. Not shown in the new world, and not the same image as the Red Hulks in the Infinity Vision scene.",
   },
   {
@@ -364,7 +364,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "One of Doom's prisoners. He is not seen on the new world.",
+      "He's one of Doom's prisoners. We don't see him on the new world.",
     detail: "Shown with the collected heroes. Reports tie an earlier capture tease to the Brand New Day re-release. He is not shown as Doom's sheriff. That role is the 2015 comic.",
   },
   {
@@ -376,7 +376,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "Held with Doctor Strange among Doom's prisoners.",
+      "He's one of Doom's prisoners too, and he's held with Doctor Strange.",
     detail: "Shown with Strange among the people Doom has taken.",
   },
   {
@@ -388,7 +388,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "Listed among Doom's prisoners. Her helmet stays on, so her face is not seen.",
+      "She's listed as one of Doom's prisoners. Her helmet stays on, so we don't see her face.",
     detail: "Listed with the people Doom already has. Reports say the helmet stays on, so the face is hard to be sure of.",
   },
   {
@@ -400,7 +400,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "Listed among Doom's prisoners, next to Carol. Her hands cover her face.",
+      "She's listed as a prisoner too, next to Carol. Her hands cover her face.",
     detail: "Listed with Carol. Reports say her hands cover her face. The Marvels left her in an X-Men universe. That may not be the Earth-10005 this film destroys.",
   },
   {
@@ -412,7 +412,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "A masked Spider-Man is among Doom's prisoners. The directors say the suit looks like Tom Holland's.",
+      "There's a masked Spider-Man with Doom's prisoners. The directors say the suit looks like Tom Holland's.",
     detail:
       "A masked Spider-Man is in the room, which lines up with Peter standing the Thunderbolts up. He was not on Marvel's cast list beforehand. Anthony Russo told Variety the suit certainly looks like Tom Holland's Spider-Man suit, which is not a casting announcement.",
   },
@@ -425,7 +425,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He is in the opening battle, then shows up among Doom's prisoners.",
+      "He's in the opening battle, and later he's one of Doom's prisoners.",
     detail:
       "On screen in the opening, left for dead with Wolverine, then shown among the people Doom collected. He was not on the pre-release cast list.",
   },
@@ -438,7 +438,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He fights beside Deadpool in the opening, then shows up among Doom's prisoners.",
+      "He fights next to Deadpool in the opening, and later he's a prisoner too.",
     detail: "On screen in the opening with Deadpool, then shown in Doom's collection. Not on the pre-release cast list.",
   },
   {
@@ -450,7 +450,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He follows Joaquin into the black cloud over Latveria and is later seen as a prisoner.",
+      "He follows Joaquin into the black cloud over Latveria. Later, we see him as a prisoner.",
     detail: "He goes into the black cloud after Joaquin and is later shown with the people Doom has taken. One outlet describes that group. It is not a roster card at the end.",
   },
   {
@@ -462,7 +462,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He flies into the black cloud and stops answering. He is later seen as a prisoner.",
+      "He flies into the black cloud and stops answering. Later, we see him as a prisoner.",
     detail: "He flies into the cloud and stops answering. Shown afterward with Sam among Doom's prisoners.",
   },
   {
@@ -474,7 +474,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "Pulled out of the final battle by Doom. She is not seen on the new world.",
+      "Doom pulls her out of the final battle. We don't see her on the new world.",
     detail: "Shown with the group Doom pulls out of the fight. Not shown in the new world.",
   },
   {
@@ -486,7 +486,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "Taken from the final battle along with Shuri.",
+      "Doom takes him from the final battle along with Shuri.",
     detail: "Grouped with Shuri among the people Doom has taken.",
   },
   {
@@ -498,7 +498,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "Taken from the final battle with the other Avengers.",
+      "Doom takes him from the final battle with the other Avengers.",
     detail: "Shown with the captured Avengers. Not the arena fighter. That is Steve.",
   },
   {
@@ -510,7 +510,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "Reported among the heroes Doom takes from the final battle.",
+      "Reports say he's one of the heroes Doom takes from the final battle.",
     detail: "Reported among the people pulled out of the fight.",
   },
   {
@@ -522,7 +522,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "She fights at the cannon in Talokan and is later reported as a prisoner.",
+      "She fights at the cannon in Talokan. Reports say she's a prisoner after that.",
     detail: "In the cannon fight in Talokan, and later reported among Doom's prisoners.",
   },
   {
@@ -534,7 +534,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He fights beside Johnny and Scott and is later reported as a prisoner.",
+      "He fights next to Johnny and Scott. Reports say he's a prisoner after that.",
     detail: "With Johnny and Scott at the Earth-828 cannon, then reported among the prisoners.",
   },
   {
@@ -546,7 +546,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "He holds the last two Earths apart until a witch reaches his mind. He is last seen falling.",
+      "He holds the last two Earths apart until a witch gets into his mind. The last time we see him, he's falling.",
     detail:
       "He holds the worlds apart, then a witch reaches him through Xavier and the glow goes out. Last seen falling. He is not in Doom's court. A Void takeover is hinted at by the setup of the character, not stated by the film.",
   },
@@ -559,7 +559,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "She fights off a witch at Bob's old house. The movie does not come back to her.",
+      "She fights off a witch at Bob's old house, and the movie doesn't come back to her after that.",
     detail: "She puts a knife through a witch's mask. Reports differ on how badly she and Gambit are hurt. Not shown dying, and not shown in the new world.",
   },
   {
@@ -571,7 +571,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He is in the same fight as Yelena. He may be hurt, but he is not shown dying.",
+      "He's in the same fight as Yelena. He may be hurt, but we don't see him die.",
     detail: "Injured in the witch fight in at least one account. Not confirmed dead. Not shown captured.",
   },
   {
@@ -583,7 +583,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He tries to hold the last two Earths apart until the Ten Rings give out. His fate is not shown.",
+      "He tries to hold the last two Earths apart until the Ten Rings give out. We don't see what happens to him.",
     detail:
       "The Ten Rings give out while he, Magneto, and Namor try to hold the planets apart. Nobody shows them dying. Outlets have guessed the collision kills them. The film does not. Marvel's Shang-Chi Instagram account lists Battleworld. That is official marketing, not a movie confirmation that he is there.",
   },
@@ -596,7 +596,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He helps hold the last two Earths apart. His fate is not shown.",
+      "He helps hold the last two Earths apart. We don't see what happens to him.",
     detail: "Last seen holding the worlds apart with Shang-Chi and Namor. His Earth's destruction is shown earlier. His own death is not.",
   },
   {
@@ -608,7 +608,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He lifts the ocean to help hold the last two Earths apart. His fate is not shown.",
+      "He lifts the ocean to help hold the last two Earths apart. We don't see what happens to him.",
     detail: "Last seen drawing a column of ocean up to help hold the planets. One report says Doom took him. Others never say. The movie itself doesn't.",
   },
   {
@@ -620,7 +620,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "She is home with Cassie and Kamala when Scott calls. She is not seen after that.",
+      "She's at home with Cassie and Kamala when Scott calls. We don't see her after that.",
     detail: "On screen when Scott calls Cassie. Not shown again before the collision. Missing is not the same as dead.",
   },
   {
@@ -632,7 +632,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "She hears her dad's goodbye. She is not seen after that.",
+      "She hears her dad say goodbye. We don't see her after that.",
     detail: "She gets the goodbye. She is not shown in the collision or in the new world.",
   },
   {
@@ -644,7 +644,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "She is with Kate and Cassie when Scott calls. She is not seen after that.",
+      "She's with Kate and Cassie when Scott calls. We don't see her after that.",
     detail:
       "She is with Kate and Cassie when Scott calls. She is not shown again before the collision. Missing is not the same as dead. Marvel's Ms. Marvel Instagram account lists Battleworld. That is official marketing, not a movie confirmation that she is there.",
   },
@@ -657,7 +657,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "mcu-canon",
     summary:
-      "Thor makes her stay behind and promises to come back. Her fate is not shown.",
+      "Thor makes her stay behind and promises to come back. We don't see what happens to her.",
     detail: "Thor makes her stay, then dies promising he will come back. Her fate in the new world is not shown.",
   },
   {
@@ -669,7 +669,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "He fights at the cannon in Talokan. He is not seen after the ocean floods it.",
+      "He fights at the cannon in Talokan. We don't see him after the ocean floods it.",
     detail: "Named on Disney's cast list and present for the cannon. Not shown after the ocean floods the gun.",
   },
   {
@@ -681,7 +681,7 @@ export const FATES: Fate[] = [
     sequel: "unconfirmed",
     certainty: "reported",
     summary:
-      "She fights beside Attuma in Talokan. She is not seen after the cannon falls.",
+      "She fights next to Attuma in Talokan. We don't see her after the cannon falls.",
     detail: "In the film with Attuma. Not shown after the cannon is destroyed.",
   },
 ];
@@ -703,18 +703,18 @@ export const EXPLAINED: ExplainedChapter[] = [
     title: "The worlds are already crashing",
     pic: { src: "/ending/worlds.webp", alt: "One Earth explodes beside another in space" },
     paras: [
-      "Doomsday opens near the end of the disaster. Two Earths tear each other apart, and one small pod gets away. Then the X-Men's Earth meets another one. Magneto turns a bomb back on, and the other world burns.",
-      "On Earth-828, the Fantastic Four's home, Reed Richards looks up and sees two more Earths coming. He has 36 hours.",
+      "When Doomsday starts, most of the damage is already done. Two Earths tear each other apart, and one small pod gets away. Then the X-Men's Earth runs into another one. Magneto turns a bomb back on, and the other world burns.",
+      "On Earth-828, where the Fantastic Four live, Reed Richards looks up and sees two more Earths coming. He has 36 hours.",
     ],
-    still: "Who was in the pod? The credits answer that.",
+    still: "Who was in the pod? You find out in the credits.",
   },
   {
     id: "reed-plan",
     title: "Reed's plan to save three worlds",
     pic: { src: "/ending/plan.webp", alt: "The Fantastic Four stand in front of a screen with linked Earths while the other heroes listen" },
     paras: [
-      "Only three Earths are left. Reed wants to fire a giant cannon from each one at the same moment and push them apart. Every team takes a job, and Doom agrees to help.",
-      "The plan could have worked. It fails because Doom never wanted to save all three.",
+      "There are only three Earths left. Reed wants to fire a giant cannon from each one at the same moment and push them apart. Every team gets a job, and Doom says he'll help.",
+      "The plan could've worked. It fails because Doom never wanted to save all three.",
     ],
   },
   {
@@ -722,8 +722,8 @@ export const EXPLAINED: ExplainedChapter[] = [
     title: "The life Steve was living",
     pic: { src: "/ending/bike.webp", alt: "Steve Rogers teaches his son to ride a bike" },
     paras: [
-      "After Endgame, Loki hid Steve and Peggy on Earth-828, a world that never had a Steve or a Peggy. They lived there quietly for twelve years with their son, James.",
-      "Reed finds them because they don't belong to his universe. He also says their arrival did not start the crashes.",
+      "After Endgame, Loki hid Steve and Peggy on Earth-828. That world never had a Steve or a Peggy of its own. They lived there quietly for twelve years with their son, James.",
+      "Reed finds them because they don't belong in his universe. But he also says the crashes didn't start because they came there.",
     ],
   },
   {
@@ -731,37 +731,37 @@ export const EXPLAINED: ExplainedChapter[] = [
     title: "Why Doom blames Steve",
     pic: { src: "/ending/painting.webp", alt: "Doctor Doom reaches up to a huge painting of a mother and her son" },
     paras: [
-      "The moment Steve arrived on Earth-828, a shock hit Doom's lab and killed his wife and son. Doom decides that a multiverse that lets this happen should not exist, and that Steve will help him end it.",
+      "The moment Steve arrived on Earth-828, a shock hit Doom's lab and killed his wife and son. So Doom decides that a multiverse where this can happen shouldn't exist, and that Steve is going to help him end it.",
     ],
-    still: "Why does Doom have Tony Stark's face? Marvel says he is Victor von Doom, not another Tony. The movie never explains the face.",
+    still: "Why does Doom have Tony Stark's face? Marvel says he's Victor von Doom, not another Tony, but the movie never explains the face.",
   },
   {
     id: "betrayal",
     title: "Doom turns on everyone",
     pic: { src: "/ending/witches.webp", alt: "Doctor Doom walks down the steps of his hall, with three masked witches behind him" },
     paras: [
-      "Steve works out that Doom is behind the crashes. Doom's witches take over the cannons, and he fires the X-Men's cannon at their own planet. Beast dies trying to stop him.",
-      "Doom needed one of the three Earths gone, because his spell only works when the last two collide. Working together was the trap.",
+      "Steve figures out that Doom is behind the crashes. Doom's witches take over the cannons, and he fires the X-Men's cannon at their own planet. Beast dies trying to stop him.",
+      "Doom needed one of the three Earths gone, because his spell only works when the last two crash. So the whole plan to work together was a trap.",
     ],
-    still: "How did Doom get the World Heart? Loki is found dead without it. The movie never shows who took it.",
+    still: "How did Doom get the World Heart? Loki is dead when they find him, and it's already gone. The movie never shows who took it.",
   },
   {
     id: "failure",
     title: "The heroes lose",
     pic: { src: "/ending/axe.webp", alt: "Doctor Doom stops Thor's axe with one hand" },
     paras: [
-      "Scott Lang dies destroying one cannon. Sentry holds the last two Earths apart until a witch gets into his mind. Thor pulls off Doom's mask, sees Tony's face, hesitates, and is killed.",
-      "Steve offers his own life. Doom takes James instead, because the spell needs a pure soul.",
+      "Scott Lang dies destroying one of the cannons. Sentry holds the last two Earths apart until a witch gets into his mind. Thor pulls off Doom's mask, sees Tony's face and hesitates, and Doom kills him.",
+      "Steve offers his own life, but Doom takes James instead, because the spell needs a pure soul.",
     ],
-    still: "Many heroes are not shown dying. Who's left has the full list.",
+    still: "We don't see a lot of the heroes die. The full list is on Who's left.",
   },
   {
     id: "new-world",
     title: "The world Doom makes",
     pic: { src: "/ending/tower.webp", alt: "Doctor Doom looks out over the land from his tower" },
     paras: [
-      "The last two Earths collide and become one planet, with Doom as its god. Reed preaches for him. Sue, Johnny and Ben believe he saved them. Steve walks into an arena with a blade, and he still remembers everything.",
-      "Fans call this planet Battleworld, after the comics. The movie never uses the name, but director Joe Russo has.",
+      "The last two Earths crash and become one planet, and Doom is its god. Reed preaches for him now. Sue, Johnny and Ben think he saved them. Steve walks into an arena with a blade, and he still remembers everything.",
+      "Fans call this planet Battleworld, like in the comics. The movie never says that name, but director Joe Russo has.",
     ],
     still: "Does anyone else remember? Can the spell be broken?",
   },
@@ -770,8 +770,8 @@ export const EXPLAINED: ExplainedChapter[] = [
     title: "What it sets up",
     pic: { src: "/ending/throne.webp", alt: "Doctor Doom sits alone on his throne" },
     paras: [
-      "A different Tony Stark lands on Doom's world, and the last card says God Emperor Doom will return in Avengers: Secret Wars on December 17, 2027.",
-      "Kevin Feige calls Secret Wars the end of the Multiverse Saga. After it, he says, the movies go back to one universe.",
+      "A different Tony Stark lands on Doom's world. Then the last card says God Emperor Doom will return in Avengers: Secret Wars, and that's out December 17, 2027.",
+      "Kevin Feige says Secret Wars is the end of the Multiverse Saga, and that the movies go back to one universe after it.",
     ],
     still: "Does this Tony know anything about Doom?",
   },
@@ -783,17 +783,17 @@ export const CREDITS: CreditScene[] = [
   {
     id: "dedication",
     title: "For Patrick Stewart",
-    body: "The credits open with a dedication to Patrick Stewart, who played Professor X. He died in October 2026, and this is his last film.",
+    body: "The credits start with a dedication to Patrick Stewart, who played Professor X. He died in October 2026, and this is his last film.",
   },
   {
     id: "stark",
     title: "Another Tony Stark",
-    body: "The pod from the opening falls onto the new world. The side reads Stark Solutions. Tony Stark opens his eyes, and \"Back in Black\" starts playing. This is not the Tony who died in Endgame.",
+    body: "The pod from the opening falls onto the new world. It says Stark Solutions on the side. Tony Stark opens his eyes, and \"Back in Black\" starts playing. He's not the Tony who died in Endgame.",
   },
   {
     id: "vision",
     title: "Red Hulks on dinosaurs",
-    body: "An army of Red Hulks rides dinosaurs through a jungle. At first only some premium screens had this scene. Since December 21, other theaters can show it too.",
+    body: "An army of Red Hulks rides dinosaurs through a jungle. At first, only some premium screens had this scene, but since December 21 other theaters can show it too.",
   },
 ];
 
@@ -827,7 +827,7 @@ export const REVIEW_SNAPSHOT = {
     {
       label: "Opening night grade",
       value: "B",
-      detail: "Given by people leaving theaters. The first Avengers movie below an A.",
+      detail: "That's what people gave it on their way out of the theater. It's the first Avengers movie to get below an A.",
       href: "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/",
       source: "CinemaScore, via The Hollywood Reporter",
     },
@@ -843,21 +843,21 @@ export const REVIEW_SNAPSHOT = {
     {
       label: "US and Canada so far",
       value: "$519.7 million",
-      detail: "Through December 24, its first week.",
+      detail: "Through December 24, so that's its first week.",
       href: "https://www.the-numbers.com/movie/Avengers-Doomsday-(2026)",
       source: "The Numbers",
     },
     {
       label: "Opening weekend",
       value: "$365 million",
-      detail: "US and Canada. The biggest opening weekend ever there.",
+      detail: "In the US and Canada. No movie has ever had a bigger opening weekend there.",
       href: "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
       source: "Deadline",
     },
     {
       label: "Opening day",
       value: "$180 million",
-      detail: "US and Canada, with Thursday night shows. Also a record.",
+      detail: "In the US and Canada, with Thursday night shows. That's a record too.",
       href: "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
       source: "Deadline",
     },
@@ -871,42 +871,42 @@ export const DOOM_REVEALED: MotiveCard[] = [
   {
     id: "grief",
     h: "He lost his wife and son",
-    p: "Valeria and their son died in his lab at the moment Steve Rogers arrived on Earth-828. For years Doom kept writing birthday cards his son would never read.",
+    p: "Valeria and their son died in his lab at the moment Steve Rogers arrived on Earth-828. Doom kept writing birthday cards for his son for years after that.",
   },
   {
     id: "stolen-steve",
     h: "He blames Steve",
-    p: "Steve was supposed to return the Infinity Stones and go home. He stayed with Peggy instead. Doom says Steve stole that life, and that his own family paid for it.",
+    p: "Steve was supposed to return the Infinity Stones and go home, but he stayed with Peggy. Doom says Steve stole that life, and that his own family paid for it.",
   },
   {
     id: "copies",
     h: "He wants one world, not thousands",
-    p: "Doom tells Reed that the people who die are only copies, and asks why there should be thousands of versions of anyone. He wants a single world with the people he picks.",
+    p: "Doom tells Reed that the people who die are only copies. He asks why there should be thousands of versions of anyone. He wants one world with the people he picks.",
   },
   {
     id: "three",
     h: "He needed the last two Earths to crash",
-    p: "His spell only works when the last two worlds collide. Three were left, so he joined Reed's plan to make sure one was destroyed.",
+    p: "His spell only works when the last two worlds crash. There were three left, so he joined Reed's plan to make sure one of them got destroyed.",
   },
   {
     id: "collect",
     h: "He took anyone who could stop him",
-    p: "Doom spent years hunting gods and sorcerers. He says Wanda gave him the most trouble. He also has Reed's son, Franklin, and wants to teach him.",
+    p: "He spent years hunting gods and sorcerers, and he says Wanda gave him the most trouble. He also has Reed's son, Franklin, and wants to teach him.",
   },
   {
     id: "pure-soul",
     h: "He needed James",
-    p: "Making the new world takes the World Heart and a pure soul. Steve offers himself. Doom takes his son instead, on the birthday Doom's own boy never reached.",
+    p: "To make the new world, he needs the World Heart and a pure soul. Steve offers himself, but Doom takes his son instead. He does it on the birthday that his own son never got to.",
   },
   {
     id: "court",
     h: "He keeps the people he picks",
-    p: "Reed, Sue, Johnny and Ben wake up believing Doom saved them. Steve is left remembering, which looks like his punishment.",
+    p: "Reed, Sue, Johnny and Ben wake up thinking Doom saved them. Steve still remembers, and that looks like his punishment.",
   },
   {
     id: "comics",
     h: "How the comics are different",
-    p: "In the 2015 comic, Doom is jealous of Reed and takes his family for himself. In the movie, his anger is at Steve.",
+    p: "In the 2015 comic, Doom is jealous of Reed and takes his family for himself. In the movie, he's angry at Steve.",
   },
 ];
 
@@ -915,21 +915,21 @@ export const DOOM_UNANSWERED: MotiveCard[] = [
   {
     id: "tony",
     h: "Why does he look like Tony Stark?",
-    p: "Thor sees Tony's face under the mask, and Doom says he has buried thousands of Starks. Kevin Feige says he is Victor von Doom, not another Tony. The movie never explains it.",
+    p: "Thor sees Tony's face under the mask, and Doom says he's buried thousands of Starks. Kevin Feige says he's Victor von Doom, not another Tony, but the movie never explains it.",
   },
   {
     id: "steve-caused",
     h: "Did Steve cause the crashes?",
-    p: "Reed says no. If he had, the worlds would have collided the day he arrived. One of the directors has also said Doom may have made up his proof against Steve.",
+    p: "Reed says no. If he had, the worlds would've crashed the day he got there. One of the directors also said Doom may have made up his proof against Steve.",
   },
   {
     id: "beyonders",
     h: "Where did his power come from?",
-    p: "Doom says he took it from gods, sorcerers and the Beyonders. In the comics, the Beyonders are the ones destroying the multiverse. The movie doesn't show them.",
+    p: "Doom says he took it from gods, sorcerers and the Beyonders. In the comics, the Beyonders are the ones destroying the multiverse, but the movie doesn't show them.",
   },
   {
     id: "vault",
     h: "What happened to his prisoners?",
-    p: "Wanda, Hulk, Strange, Wong, Captain Marvel, Spider-Man, Deadpool and Wolverine are all held. The movie doesn't show where they end up.",
+    p: "He's holding Wanda, Hulk, Strange, Wong, Captain Marvel, Spider-Man, Deadpool and Wolverine. The movie doesn't show where they end up.",
   },
 ];

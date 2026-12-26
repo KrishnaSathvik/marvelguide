@@ -15,21 +15,21 @@
  },
  {
   "n": "Kang the Conqueror",
-  "p": "Variants set out to conquer all timelines",
+  "p": "His variants want to conquer every timeline",
   "sc": "universal",
   "w": 94,
   "id": "villain-kang-the-conqueror"
  },
  {
   "n": "Dormammu",
-  "p": "Would consume the universe",
+  "p": "Wants to consume the universe",
   "sc": "universal",
   "w": 90,
   "id": "villain-dormammu"
  },
  {
   "n": "Galactus",
-  "p": "Devourer of worlds, defeated on Earth-828",
+  "p": "Eats planets. Beaten on Earth-828",
   "sc": "cosmic",
   "w": 86,
   "id": "villain-galactus"
@@ -43,14 +43,14 @@
  },
  {
   "n": "Scarlet Witch",
-  "p": "Grief-driven rampage across the multiverse",
+  "p": "Hurt people across the multiverse out of grief",
   "sc": "cosmic",
   "w": 78,
   "id": "villain-scarlet-witch"
  },
  {
   "n": "The High Evolutionary",
-  "p": "Set out to engineer a perfect species",
+  "p": "Tried to make a perfect species",
   "sc": "cosmic",
   "w": 70,
   "id": "villain-the-high-evolutionary"
@@ -71,21 +71,21 @@
  },
  {
   "n": "Red Skull",
-  "p": "HYDRA world domination",
+  "p": "Wanted HYDRA to rule the world",
   "sc": "global",
   "w": 46,
   "id": "villain-red-skull"
  },
  {
   "n": "Green Goblin",
-  "p": "Set out to break Spider-Man",
+  "p": "Wanted to break Spider-Man",
   "sc": "street",
   "w": 34,
   "id": "villain-green-goblin"
  },
  {
   "n": "Kingpin",
-  "p": "Rules New York's underworld",
+  "p": "Runs crime in New York",
   "sc": "street",
   "w": 26,
   "id": "villain-kingpin"

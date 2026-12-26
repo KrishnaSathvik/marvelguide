@@ -10,7 +10,7 @@
   "i": "crown",
   "k": "Marvel.com",
   "b": "Avengers: Secret Wars",
-  "s": "Marvel's page for the next one, out December 17, 2027.",
+  "s": "Marvel's page for the next one. It comes out December 17, 2027.",
   "u": "https://www.marvel.com/movies/avengers-secret-wars"
  },
  {
@@ -24,7 +24,7 @@
   "i": "ticket",
   "k": "Fandango",
   "b": "Get tickets",
-  "s": "Showtimes near you.",
+  "s": "Find showtimes near you.",
   "u": "https://www.fandango.com/avengersdoomsday"
  },
  {
@@ -38,7 +38,7 @@
   "i": "library",
   "k": "TMDB",
   "b": "The Movie Database",
-  "s": "Where our posters and cast lists come from. This product uses the TMDB API but is not endorsed or certified by TMDB.",
+  "s": "Our posters and cast lists come from here. This product uses the TMDB API but is not endorsed or certified by TMDB.",
   "u": "https://www.themoviedb.org/"
  }
 ]

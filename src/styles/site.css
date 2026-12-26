@@ -2125,3 +2125,9 @@ a.quiz-flag {
     min-height: 0;
   }
 }
+/* A group with an odd number of questions ends on a full-width answer, so there is no empty gap. */
+@media (min-width: 641px) {
+  #qas .qa:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}

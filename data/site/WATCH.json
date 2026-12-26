@@ -6,7 +6,7 @@
   "t": "Film",
   "m": 104,
   "lane": "blue",
-  "why": "Where it started for Professor X, Magneto, Cyclops and Mystique. Their old argument matters again in Doomsday.",
+  "why": "This is where Professor X, Magneto, Cyclops and Mystique start. Their old argument comes up again in Doomsday.",
   "ch": [
    "Professor X",
    "Magneto",
@@ -88,7 +88,7 @@
   "t": "Film",
   "m": 181,
   "lane": "gold",
-  "why": "How the first Avengers team ends. Steve gives the shield to Sam and stays with Peggy. The Encore cut on Disney+ adds scenes that lead into Doomsday.",
+  "why": "This is how the first Avengers team ends. Steve gives the shield to Sam and stays with Peggy. The Encore cut on Disney+ adds scenes that lead into Doomsday.",
   "ch": [
    "Steve Rogers",
    "Sam Wilson",
@@ -105,7 +105,7 @@
   "t": "Series · 12 eps",
   "m": 570,
   "lane": "purple",
-  "why": "Explains how timelines branch, and ends with Loki holding the whole multiverse together.",
+  "why": "It explains how timelines branch, and it ends with Loki holding the whole multiverse together.",
   "ch": [
    "Loki"
   ],
@@ -133,7 +133,7 @@
   "t": "Film",
   "m": 148,
   "lane": "purple",
-  "why": "The first time heroes from other universes cross into the MCU.",
+  "why": "It's the first time heroes from other universes cross into the MCU.",
   "ch": [
    "Multiverse crossover"
   ],
@@ -178,7 +178,7 @@
   "t": "Film",
   "m": 128,
   "lane": "blue",
-  "why": "Links the old X-Men films to the MCU, and gives Channing Tatum his turn as Gambit.",
+  "why": "It links the old X-Men films to the MCU, and Channing Tatum finally gets to play Gambit.",
   "ch": [
    "Gambit",
    "Multiverse crossover"
@@ -193,7 +193,7 @@
   "t": "Film",
   "m": 126,
   "lane": "purple",
-  "why": "Explains incursions: what happens when two universes collide.",
+  "why": "It explains incursions, which is what happens when two universes collide.",
   "ch": [
    "Incursions"
   ],
@@ -273,7 +273,7 @@
   "t": "Series · 6 eps",
   "m": 330,
   "lane": "green",
-  "why": "Sam decides whether to pick up the shield, Bucky confronts his past, and John Walker first takes the Captain America title and disgraces it.",
+  "why": "Sam decides if he wants the shield, and Bucky faces his past. John Walker becomes Captain America first, and he disgraces the name.",
   "ch": [
    "Sam Wilson",
    "Bucky",
@@ -290,7 +290,7 @@
   "t": "Film",
   "m": 125,
   "lane": "green",
-  "why": "The latest on Scott Lang and his grown-up daughter, Cassie.",
+  "why": "It's the latest on Scott Lang and his grown-up daughter, Cassie.",
   "ch": [
    "Scott Lang",
    "Cassie Lang"
@@ -336,7 +336,7 @@
   "t": "Film · extended",
   "m": null,
   "lane": "gold",
-  "why": "Endgame with new scenes: Loki visits Steve and Peggy, and Doom comes for Banner.",
+  "why": "It's Endgame with new scenes. Loki visits Steve and Peggy, and Doom comes for Banner.",
   "ch": [
    "Steve Rogers",
    "Peggy Carter",

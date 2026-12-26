@@ -145,7 +145,7 @@ function Teams() {
           </div>
         ))}
       </div>
-      <Why label="Also">The Defenders (Daredevil, Jessica Jones, Luke Cage, Iron Fist) operate at street level.</Why>
+      <Why label="One more team">There are also the Defenders (Daredevil, Jessica Jones, Luke Cage, Iron Fist), who fight crime at street level.</Why>
     </>
   );
 }
@@ -317,7 +317,7 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
   "e-mcu": {
     title: "What is the MCU?",
     seo: "What Is the MCU? Marvel's Movie Universe Explained",
-    lede: "The Marvel Cinematic Universe is one long story told across Marvel Studios' movies and shows. Here is how it works.",
+    lede: "The Marvel Cinematic Universe is one long story told across Marvel Studios' movies and shows. Here's how it works.",
   },
   "e-phases": {
     title: "Phases and sagas",
@@ -327,7 +327,7 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
   "e-films": {
     title: "Every MCU film",
     seo: "All MCU Movies in Order of Release",
-    lede: "All 40 movies in the order they came out. Filter by saga or phase.",
+    lede: "Here are all 40 movies in the order they came out. You can filter by saga or phase.",
   },
   "e-series": {
     title: "Every Disney+ series",
@@ -337,12 +337,12 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
   "e-stones": {
     title: "The Infinity Stones",
     seo: "The 6 Infinity Stones Explained",
-    lede: "What each of the six stones does, where it shows up, and where it ends up.",
+    lede: "Here's what each of the six stones does, where it shows up and where it ends up.",
   },
   "e-infinity": {
     title: "Thanos and the Snap",
     seo: "Thanos, the Snap and the Blip Explained",
-    lede: "How Thanos wiped out half of all life, the five years after, and how the Avengers brought everyone back.",
+    lede: "Here's how Thanos wiped out half of all life, what the five years after were like, and how the Avengers brought everyone back.",
   },
   "e-heroes": {
     title: "All characters",
@@ -352,42 +352,42 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
   "e-villains": {
     title: "The villains",
     seo: "MCU Villains Ranked and Explained",
-    lede: "Who they were, what they wanted, and how it ended. Our ranking of the most dangerous is at the bottom.",
+    lede: "Here's what each villain wanted and how it ended for them. Our ranking of the most dangerous ones is at the bottom.",
   },
   "e-teams": {
     title: "The teams",
     seo: "Every MCU Team: Avengers, X-Men, Fantastic Four and More",
-    lede: "Who fights with whom, from the Avengers to the X-Men.",
+    lede: "Here's who's on which team, from the Avengers to the X-Men.",
   },
   "e-power": {
     title: "Who's strongest?",
     seo: "Strongest MCU Characters, Ranked",
-    lede: "Our own ranking, based on what each character has done on screen. Feel free to disagree.",
+    lede: "This is our own ranking, based on what each character has done on screen. You can disagree.",
   },
   "e-tva": {
     title: "The TVA and timelines",
     seo: "The TVA and the Sacred Timeline Explained",
-    lede: "Who guards time, what a variant is, and what Loki changed.",
+    lede: "Here's who guards time, what a variant is and what Loki changed.",
   },
   "e-multiverse": {
     title: "The multiverse",
     seo: "The MCU Multiverse Explained: Every Known Earth",
-    lede: "Every universe we've seen so far, and how people cross between them.",
+    lede: "Here's every universe we've seen so far, and how people get from one to another.",
   },
   "e-time": {
     title: "Time travel",
     seo: "How Time Travel Works in the MCU",
-    lede: "The rules from Endgame, made simple. You can't change your own past.",
+    lede: "These are the rules from Endgame, made simple. The main one is that you can't change your own past.",
   },
   "e-tech": {
     title: "Gear and magic objects",
     seo: "MCU Tech and Magic Objects Explained",
-    lede: "The things the story keeps coming back to: Iron Man's suits, vibranium, Cap's shield, Thor's hammer and more.",
+    lede: "These are the things the story keeps coming back to: Iron Man's suits, vibranium, Cap's shield, Thor's hammer and more.",
   },
   "e-orders": {
     title: "Watch orders",
     seo: "Best Order to Watch the MCU",
-    lede: "There is no wrong order. Pick the one that fits the time you have.",
+    lede: "There's no wrong order. Just pick the one that fits the time you have.",
   },
 };
 
@@ -415,8 +415,8 @@ export const CHAPTER_BODY: Record<string, () => ReactNode> = {
     <>
       <EncRows rows={ENC["e-stones"]} />
       <Why label="Where are the Stones now?">
-        Thanos destroyed the six Stones in the main timeline. The Avengers later borrowed earlier versions during the
-        Time Heist, and Steve returned those borrowed Stones to their original points in history.
+        Thanos destroyed all six Stones in the main timeline. The Avengers borrowed older ones during the Time Heist, and
+        then Steve took those back to the times they came from.
       </Why>
     </>
   ),
