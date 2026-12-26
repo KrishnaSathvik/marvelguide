@@ -604,11 +604,7 @@ section.alt{background:var(--white)}
 .tier .tl small{font-family:var(--label);font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.9}
 .tier .who{padding:12px 16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 /* map */
-.map{margin-top:30px;background:var(--white);border:var(--bw) solid var(--ink);box-shadow:var(--sh)}
-.map svg{width:100%;height:auto;display:block}
-.map .edge{stroke-dasharray:6 6;animation:dash 1.5s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-24}}
-.map .node{transition:transform .2s}
 /* checklist */
 .chk8{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
 @media(max-width:760px){.chk8{grid-template-columns:1fr}}

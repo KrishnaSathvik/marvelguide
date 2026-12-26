@@ -20,6 +20,7 @@ export function Art({
   className,
   sizes = "(max-width: 640px) 100vw, 50vw",
   fit = "cover",
+  focus,
 }: {
   artKey: string;
   alt: string;
@@ -34,8 +35,11 @@ export function Art({
    * blurred copy of it, for frames whose shape follows the text beside them (side-by-side rows on desktop).
    */
   fit?: "cover" | "contain";
+  /** Part of the picture to keep in view. Defaults to the focus saved with the picture. */
+  focus?: string;
 }) {
   const art = useArt(artKey);
+  const position = focus ?? art?.focus;
   const style = color ? ({ "--c": `${color}55`, "--c2": color } as CSSProperties) : undefined;
   return (
     <div
@@ -50,10 +54,10 @@ export function Art({
       {art ? (
         <Image
           src={art.src}
-          alt={alt}
+          alt={art.alt ?? alt}
           fill
           sizes={sizes}
-          style={art.focus ? { objectPosition: art.focus } : undefined}
+          style={position ? { objectPosition: position } : undefined}
         />
       ) : (
         <div className="ph" role="img" aria-label={alt}>

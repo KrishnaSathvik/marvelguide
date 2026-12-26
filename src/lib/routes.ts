@@ -82,7 +82,6 @@ const CHAPTER_SLUG: Record<string, string> = {
   "e-multiverse": "multiverse",
   "e-time": "time-travel",
   "e-tech": "tech",
-  "e-map": "connection-map",
   "e-orders": "watch-orders",
 };
 
@@ -150,6 +149,8 @@ export function legacyHashTarget(hash: string): string | null | undefined {
     edit: null,
     theories: "/guide/doom",
     "e-road": "/secret-wars",
+    "e-map": "/mcu/basics/phases",
+    cmap: "/mcu/basics/phases",
   };
   if (id in fixed) return fixed[id];
   const step = GUIDE_STEPS.find((s) => s.legacyId === id);

@@ -17,9 +17,10 @@
    ]
   ],
   "lead": [
-   "Now",
-   "By the end of his series he is a hero, holding every timeline together."
-  ]
+   "After his series",
+   "He is a hero, holding every timeline together."
+  ],
+  "spoiler": "Loki is dead when Steve and Thor find him. The World Heart, which kept the timelines in place, is gone from his chest."
  },
  {
   "id": "villain-row-ultron",
@@ -105,8 +106,8 @@
    ]
   ],
   "lead": [
-   "Watch for",
-   "Clea, introduced in Multiverse of Madness, is tied to the Dark Dimension in the comics."
+   "Good to know",
+   "In the comics, Clea is from the Dark Dimension too. She shows up at the end of Multiverse of Madness."
   ]
  },
  {
@@ -128,7 +129,7 @@
   ],
   "lead": [
    "Now",
-   "Marvel dropped Kang as the saga's main villain in 2024."
+   "Marvel dropped Kang in 2024 and made Doctor Doom the main villain."
   ]
  },
  {
@@ -150,8 +151,9 @@
   ],
   "lead": [
    "Why he matters",
-   "He showed how powerful Franklin is, and that's exactly what Doom seems interested in."
-  ]
+   "He showed how powerful Franklin is."
+  ],
+  "spoiler": "Doom has taken Franklin and talks about teaching him."
  },
  {
   "id": "villain-row-doom",
@@ -166,13 +168,14 @@
     "Victor von Doom, ruler of Latveria, a genius scientist and sorcerer, and one of Marvel's greatest villains. Robert Downey Jr. plays him."
    ],
    [
-    "What we know",
-    "He appeared to Franklin on Earth-828 in First Steps. He is not another version of Tony Stark."
+    "First look",
+    "He visits Franklin on Earth-828 at the end of First Steps. He is not another version of Tony Stark."
    ]
   ],
   "lead": [
    "Next",
    "He's the villain of both Doomsday and Secret Wars."
-  ]
+  ],
+  "spoiler": "Doom wins. He kills Thor, crashes the last two Earths together and turns them into one planet, with himself as its god."
  }
 ]

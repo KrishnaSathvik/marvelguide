@@ -118,6 +118,8 @@ export type EncRow = {
   sub?: string;
   blocks: [string, string][];
   lead?: [string, string];
+  /** What Doomsday does with it. Always behind a "Show spoiler" button. */
+  spoiler?: string;
   swatch?: string;
 };
 export const ENC = ENC_ as unknown as Record<string, EncRow[]>;
@@ -160,7 +162,7 @@ export const DIRT = DIRT_ as Record<string, string>;
 export const VILLAINS = VILLAINS_ as { id: string; n: string; p: string; sc: "universal" | "cosmic" | "global" | "street"; w: number }[];
 export const TEAMS_E = TEAMS_E_ as { id: string; n: string; e: string; c: string; p: string; m: string; tg: string }[];
 export const TIERS = TIERS_ as [string, string, string, string[]][];
-export const EARTHS = EARTHS_ as { id: string; n: string; t: string; p: string; c: string; tg: string }[];
+export const EARTHS = EARTHS_ as { id: string; n: string; t: string; p: string; c: string; tg: string; spoiler?: string }[];
 export const ORDERS = ORDERS_ as { id: string; n: string; s: string; c: string; p: string }[];
 export const EIGHT = EIGHT_ as { id: string; n: string; p: string; tg: string }[];
 

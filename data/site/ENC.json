@@ -41,7 +41,7 @@
    ],
    "lead": [
     "Good to know",
-    "“Marvel movies” made by other studios, like Sony's Venom films or Fox's X-Men films, weren't originally MCU. Some of them are now being pulled in through the multiverse."
+    "Movies made by other studios, like Fox's X-Men films or Sony's Venom films, weren't part of the MCU at first. No Way Home, Deadpool & Wolverine and Doomsday later brought some of those characters in."
    ]
   },
   {
@@ -63,7 +63,7 @@
    ],
    "lead": [
     "Why it matters",
-    "That's why the Fantastic Four only arrived in 2025 and the original X-Men cast is joining now. Doctor Doom came with the Fox deal too."
+    "That's why the Fantastic Four only arrived in 2025, and the X-Men had to wait until Deadpool & Wolverine and Doomsday. Doctor Doom came with the Fox deal too."
    ]
   },
   {
@@ -85,7 +85,7 @@
    ],
    "lead": [
     "Tip",
-    "You don't need every series. Our watch list picks the ones that matter most."
+    "You don't need every series. Loki and WandaVision matter most to the movies."
    ]
   }
  ],
@@ -234,7 +234,7 @@
     ],
     [
      "What happens",
-     "The Fantastic Four arrive from Earth-828, Doom makes his move, and heroes from three universes collide."
+     "The Fantastic Four join the story from Earth-828. Then heroes from three universes meet in Doomsday, with Doctor Doom waiting for them."
     ],
     [
      "Main villain",
@@ -244,7 +244,8 @@
    "lead": [
     "How it ends",
     "Avengers: Secret Wars (Dec 17, 2027) ends the Multiverse Saga."
-   ]
+   ],
+   "spoiler": "Doom wins. The last two Earths crash together, and he turns them into one planet with himself as its god."
   }
  ],
  "e-stones": [
@@ -568,46 +569,43 @@
    "blocks": [
     [
      "What it is",
-     "An agency that exists outside of time and keeps history running on one approved path. It's staffed by agents like Mobius and Hunter B-15, with the cheerful cartoon clock Miss Minutes as its mascot."
-    ],
-    [
-     "How powerful it is",
-     "Very. Infinity Stones are useless there: agents keep them in desk drawers and use them as paperweights."
+     "An agency outside of time that kept history on one path. Mobius and Hunter B-15 work there, and a cartoon clock called Miss Minutes is the mascot."
     ],
     [
      "The twist",
-     "The agents were told the Time-Keepers created them. They were actually variants taken from their own timelines, with their memories wiped."
+     "The agents were told they were made for the job. They were really people taken from their own timelines, with their memories wiped."
+    ],
+    [
+     "After Loki season 2",
+     "The TVA stopped cutting every branch of time and started watching over them."
     ]
    ],
    "lead": [
-    "Where it stands now",
-    "After Loki season 2, the TVA still exists, but it no longer automatically prunes every branch. It monitors the expanding multiverse instead."
-   ]
+    "Fun fact",
+    "Infinity Stones don't work there. Agents use them as paperweights."
+   ],
+   "spoiler": "Steve and Thor find the TVA in ruins. The Mobius they meet is a witch in disguise, and the real one is never found."
   },
   {
    "id": "tva-sacred-timeline",
    "img": "bd-what-if",
    "badge": "The rules",
    "tag": "canon",
-   "title": "The Sacred Timeline and nexus events",
-   "sub": "Loki",
+   "title": "The Sacred Timeline",
+   "sub": "And how a branch starts",
    "blocks": [
     [
-     "The Sacred Timeline",
-     "The Sacred Timeline was the timeline structure the old TVA maintained under He Who Remains. Earth-616 is the main MCU universe we follow. They are not two names for the same thing."
+     "What it is",
+     "The one path of history that the TVA protected. It isn't the same thing as Earth-616, the world where most of the movies happen."
     ],
     [
-     "Nexus events",
-     "A Nexus Event is a deviation that can create a branching timeline. Under the old TVA, branches that threatened the approved timeline were pruned."
+     "Branches",
+     "When someone did something that wasn't meant to happen, time could split and a new branch would grow. The TVA calls that moment a nexus event."
     ],
     [
      "Pruning",
-     "The TVA cut those branches off with reset charges and arrested the people who caused them. Pruned people weren't killed: they were dumped in the Void at the end of time."
+     "The TVA cut the branch off and arrested the person who caused it. Pruned people weren't killed. They were sent to the Void, a wasteland at the end of time."
     ]
-   ],
-   "lead": [
-    "Why it matters",
-    "After Loki's choice, those branches are allowed to keep growing. A branch is not automatically a separate numbered universe the moment it forms."
    ]
   },
   {
@@ -619,21 +617,17 @@
    "sub": "Loki · What If…? · Multiverse of Madness",
    "blocks": [
     [
-     "What a variant is",
-     "Another version of the same person from a different timeline. Same core, different life."
+     "What it is",
+     "Another version of the same person, from a different timeline."
     ],
     [
      "Examples",
-     "Sylvie, Classic Loki, Kid Loki and even an alligator Loki are all Loki variants. Multiverse of Madness has several Doctor Stranges. He Who Remains and every Kang are variants of each other."
+     "Sylvie, Classic Loki, Kid Loki and even an alligator are all versions of Loki. No Way Home has three Peter Parkers."
     ],
     [
-     "Where the line gets blurry",
-     "Robert Downey Jr. plays Doom even though he played Tony Stark. Marvel says Doom is not a Tony variant: “He's Victor Von Doom.”"
+     "Is Doom a Tony Stark variant?",
+     "No. Robert Downey Jr. plays both, but Marvel says Doom is Victor Von Doom, a different man."
     ]
-   ],
-   "lead": [
-    "Watch for",
-    "Doomsday brings in heroes from three universes, and not all of them are the versions you know."
    ]
   },
   {
@@ -646,20 +640,16 @@
    "blocks": [
     [
      "Who he was",
-     "The person at the end of time running the TVA. A 31st-century scientist found other universes, his variants did too, and they went to war. He won, then built the TVA to keep only one timeline so it could never happen again."
+     "The man who secretly ran the TVA from the end of time. His variants had gone to war with each other, so he kept only one timeline to stop it from happening again."
     ],
     [
      "What happened",
-     "Sylvie killed him at the end of Loki season 1. Timelines exploded outward, and the TVA started tracking the variants he'd warned about."
+     "Sylvie killed him at the end of Loki season 1, and time started to branch."
     ],
     [
      "Kang",
-     "Quantumania introduced Kang the Conqueror and a whole Council of Kangs. Marvel later moved away from Kang and made Doctor Doom the saga's villain."
+     "One of his variants, Kang the Conqueror, fought Ant-Man in Quantumania. Marvel later dropped Kang and made Doctor Doom the main villain."
     ]
-   ],
-   "lead": [
-    "Status",
-    "Kang's thread is on hold. Doom has taken over as the threat at the center of the multiverse."
    ]
   },
   {
@@ -667,48 +657,46 @@
    "img": "story-2",
    "badge": "Loki season 2",
    "tag": "canon",
-   "title": "The Temporal Loom and Loki's choice",
+   "title": "Loki's choice",
    "sub": "Loki season 2 finale",
    "blocks": [
     [
      "The problem",
-     "The Temporal Loom was the machine that wove all those branches into usable time. With infinite branches, it was overloading and about to destroy every timeline."
+     "A machine at the TVA, the Temporal Loom, held time together. There were too many branches for it, and it was about to break and destroy them all."
     ],
     [
      "Loki's choice",
-     "Loki destroyed the Loom and held the dying branches himself, weaving them into a living tree at the end of time, like Yggdrasil."
-    ],
-    [
-     "What it means",
-     "Every timeline now survives, and Loki sits on a throne at the center, keeping them alive."
+     "He destroyed the machine and held the branches together himself. They grew into a tree, with Loki on a throne at its center."
     ]
    ],
    "lead": [
     "Why it matters",
-    "Loki is back in Doomsday. What happens to him matters to every universe."
-   ]
+    "From then on, every timeline depended on him."
+   ],
+   "spoiler": "Steve and Thor find Loki dead at the World Tree. The World Heart, which kept the branches in place, has been torn out of his chest. The movie never shows who took it."
   },
   {
    "id": "tva-anchor",
    "img": "bd-dw",
    "badge": "Deadpool & Wolverine",
    "tag": "canon",
-   "title": "Anchor beings and the Time Ripper",
+   "title": "Anchor beings",
    "sub": "Deadpool & Wolverine (2024)",
    "blocks": [
     [
-     "What Paradox says",
-     "Paradox explains that Earth-10005 had an Anchor Being, Logan, and that his death caused that universe to begin deteriorating. Marvel has not established whether every universe has one."
+     "What it is",
+     "A TVA agent named Paradox says a universe can depend on one person. On Earth-10005, that was Logan, so his world slowly started to die after he did."
     ],
     [
-     "The Time Ripper",
-     "A rogue TVA agent, Paradox, tried to speed things up with a machine called the Time Ripper. Deadpool and a Wolverine variant stopped him, and that Wolverine became the new anchor."
+     "What happened",
+     "Paradox built a machine to end that world faster. Deadpool and another Wolverine stopped him."
     ]
    ],
    "lead": [
     "Open question",
-    "Marvel has not said whether Earth-616 has an anchor being, or whether the rule applies anywhere else."
-   ]
+    "Marvel hasn't said if other universes work this way."
+   ],
+   "spoiler": "Earth-10005 doesn't last. Doom fires the X-Men's cannon at their own planet, and it breaks apart."
   }
  ],
  "e-multiverse-rows": [
@@ -722,21 +710,18 @@
    "blocks": [
     [
      "What it is",
-     "An incursion occurs when two universes begin colliding. If it continues, one or both realities can be destroyed."
+     "Two universes crash into each other. One or both can be destroyed."
     ],
     [
      "Where we saw it",
-     "The Illuminati of Earth-838 explained that their own Strange caused one by misusing dark magic. In the mid-credits scene, Clea tells our Strange that he has caused one too."
-    ],
-    [
-     "In the comics",
-     "Incursions destroyed universe after universe, and the story ended with Doctor Doom building Battleworld out of the pieces in Secret Wars (2015)."
+     "The Illuminati said their own Doctor Strange caused one with dark magic. After the credits, Clea tells our Strange that he has caused one too."
     ]
    ],
    "lead": [
     "Why it matters",
-    "Crashing universes are the big danger in Doomsday."
-   ]
+    "Doomsday is built on this idea."
+   ],
+   "spoiler": "Only three Earths are left when the heroes meet. At the end, the last two crash together and become Doom's planet."
   },
   {
    "id": "mv-cross",
@@ -748,20 +733,20 @@
    "blocks": [
     [
      "Magic",
-     "Strange's spell in No Way Home pulled villains and two other Spider-Men across. Wanda used the Darkhold to dreamwalk into other universes."
+     "Strange's spell in No Way Home pulled in villains and two other Spider-Men. Wanda used the Darkhold to control her other selves."
     ],
     [
      "Powers",
-     "America Chavez can punch star-shaped portals between universes."
+     "America Chavez can punch open star-shaped portals between universes."
     ],
     [
      "Technology",
-     "The TVA uses TemPads and time doors. Reed Richards worked on the math of crossing between dimensions in First Steps."
+     "The TVA has time doors that can open in any universe."
     ]
    ],
    "lead": [
-    "Watch for",
-    "Doom has already crossed to Earth-828. How he travels isn't fully explained."
+    "Doctor Doom",
+    "He shows up on Earth-828 at the end of First Steps."
    ]
   }
  ],
@@ -776,20 +761,16 @@
    "blocks": [
     [
      "What it is",
-     "A subatomic realm where space and time behave differently from the normal world. Hank Pym's particles let people shrink down into it."
+     "A tiny world inside our own, where time works differently. Hank Pym's particles let people shrink down into it."
     ],
     [
      "Why it matters",
-     "Because time moves differently there, Tony could turn a trip through the Quantum Realm into time travel."
+     "Tony used it to turn a trip through the Quantum Realm into time travel."
     ],
     [
      "What's down there",
-     "Quantumania showed a whole world, with its own people, and the place Kang was exiled."
+     "Quantumania showed a whole world with its own people. Kang was trapped there."
     ]
-   ],
-   "lead": [
-    "Where you saw it",
-    "Ant-Man, Ant-Man and the Wasp, Endgame and Quantumania."
    ]
   },
   {
@@ -801,22 +782,23 @@
    "sub": "Avengers: Endgame",
    "blocks": [
     [
-     "Rule 1",
-     "You can't change your own past. Going back and killing someone doesn't change the world you came from."
+     "You can't change your own past",
+     "Whatever you do back then, the world you came from stays the same."
     ],
     [
-     "Rule 2",
-     "Traveling into the past does not rewrite the present you came from. Changes made there can create branching timelines instead."
+     "A change starts a new branch",
+     "When Loki got away with the Tesseract in 2012, that made a new branch of time."
     ],
     [
-     "Rule 3",
-     "Steve returned the borrowed Infinity Stones to the points they were taken from. That prevented the damage the Ancient One warned would come from leaving those timelines without their Stones. Other changes, like Loki escaping with the Tesseract, could still create branches."
+     "Put back what you take",
+     "Steve returned the borrowed Infinity Stones, so those other timelines didn't lose theirs."
     ]
    ],
    "lead": [
-    "Fans still argue about",
-    "Did Steve grow old in our timeline or in another one? The writers and directors have given different answers. Doomsday finally shows that life."
-   ]
+    "The big question",
+    "Did Steve grow old in our world or in another one? Fans argued about it for years."
+   ],
+   "spoiler": "It was another one. Loki hid Steve and Peggy on Earth-828, and they lived there for twelve years with their son, James."
   }
  ],
  "e-tech": [
@@ -830,20 +812,20 @@
    "blocks": [
     [
      "What it is",
-     "A miniature clean-energy reactor. Tony built the first one in a cave to keep shrapnel away from his heart, then used it to power his armor."
+     "A small reactor that makes clean energy. Tony built the first one in a cave to keep metal pieces out of his heart, then used it to power his armor."
     ],
     [
-     "How the suits evolved",
-     "From the scrap-metal Mark I to suits that fly in pieces to his body, to nanotech armor in Infinity War that forms around him and shapes weapons on demand."
+     "The suits",
+     "The first was scrap metal. Later ones flew onto him in pieces, and the Infinity War suit forms around him in seconds."
     ],
     [
-     "Legacy",
-     "Riri Williams builds her own armor in Ironheart, and Tony's tech is still all over the MCU."
+     "Who's next",
+     "Riri Williams builds her own armor in Ironheart."
     ]
    ],
    "lead": [
     "Fun fact",
-    "Tony built well over 80 suits. The Mark 85 is the one he wears in Endgame."
+    "Tony built more than 80 suits. He wears the Mark 85 in Endgame."
    ]
   },
   {
@@ -856,20 +838,16 @@
    "blocks": [
     [
      "What it is",
-     "A metal from a meteorite that struck Wakanda long ago. It absorbs energy and is nearly indestructible."
+     "A metal from a meteorite that hit Wakanda long ago. It soaks up energy and is almost impossible to break."
     ],
     [
      "Where you see it",
-     "Wakanda's technology and Black Panther suits, Captain America's shield, Vision's body and Bucky's arm."
+     "Black Panther's suit, Captain America's shield, Vision's body and Bucky's arm."
     ],
     [
      "Not just Wakanda",
-     "Wakanda Forever revealed that Talokan, Namor's underwater kingdom, has its own supply."
+     "Talokan, Namor's underwater kingdom, has its own supply."
     ]
-   ],
-   "lead": [
-    "Why it matters",
-    "Whoever controls vibranium has power. That's why Brave New World centers on a new metal, adamantium, from the Celestial in the Indian Ocean."
    ]
   },
   {
@@ -878,76 +856,65 @@
    "badge": "The First Avenger (2011)",
    "tag": "canon",
    "title": "Captain America's shield",
-   "sub": "A vibranium disc",
+   "sub": "A vibranium shield",
    "blocks": [
     [
      "Who made it",
-     "Howard Stark, Tony's father, built it for Steve during World War II."
+     "Tony's father, Howard Stark, built it for Steve during World War II."
     ],
     [
      "Who carried it",
-     "Steve handed it to Sam at the end of Endgame. Sam gave it to the government, which passed it to John Walker. Sam took it back and became Captain America in The Falcon and the Winter Soldier."
+     "Steve gave it to Sam at the end of Endgame. Sam gave it up, John Walker used it for a while, and Sam took it back in The Falcon and the Winter Soldier."
     ],
     [
      "What it can do",
-     "It absorbs impacts, bounces back when thrown and can block almost anything."
+     "It soaks up hits, blocks almost anything and comes back when it's thrown."
     ]
    ],
    "lead": [
-    "Doomsday",
-    "Sam leads the Avengers as Captain America, while Steve returns too."
+    "In Doomsday",
+    "Sam is Captain America, and Steve is back too."
    ]
   },
   {
    "id": "tech-mjolnir",
    "img": "bd-thor",
-   "badge": "Thor (2011)",
+   "badge": "Avengers: Endgame (2019)",
    "tag": "canon",
    "title": "Mjolnir and Stormbreaker",
    "sub": "Thor's weapons",
    "blocks": [
     [
      "Mjolnir",
-     "A hammer forged in the heart of a dying star. Only someone worthy can lift it. Hela crushed it in Ragnarok, and it was later rebuilt for Jane Foster in Love and Thunder."
+     "Thor's hammer. Only someone worthy can lift it. Hela broke it in Ragnarok, and it came back together for Jane Foster in Love and Thunder."
     ],
     [
      "Stormbreaker",
-     "The axe Thor forged in Infinity War. It can summon the Bifrost and nearly killed Thanos."
+     "The axe Thor made in Infinity War. It can open the Bifrost, the bridge between worlds, and it nearly killed Thanos."
     ],
     [
-     "Worthy",
-     "Steve Rogers lifted Mjolnir in Endgame. Vision could too."
+     "Who else lifted the hammer",
+     "Vision in Age of Ultron, and Steve in Endgame."
     ]
    ],
-   "lead": [
-    "Doomsday",
-    "Steve lifts Mjolnir again in Doomsday."
-   ]
+   "spoiler": "Steve lifts Mjolnir again. Doom stops Thor's axe with one hand and kills him."
   },
   {
    "id": "tech-mystic",
    "img": "bd-doctor-strange",
-   "badge": "Doctor Strange (2016)",
+   "badge": "Multiverse of Madness (2022)",
    "tag": "canon",
-   "title": "The Mystic Arts and the Darkhold",
-   "sub": "Kamar-Taj",
+   "title": "Magic and the Darkhold",
+   "sub": "Doctor Strange and Wanda",
    "blocks": [
     [
-     "The Mystic Arts",
-     "Sorcerers trained at Kamar-Taj use sling rings to open portals and spells to bend space. Wong is now the Sorcerer Supreme."
+     "Magic",
+     "Sorcerers train at Kamar-Taj. They open portals with sling rings and cast spells. Wong is their leader, the Sorcerer Supreme."
     ],
     [
      "The Darkhold",
-     "A book of evil magic. It corrupted Wanda in WandaVision and Multiverse of Madness, and let her reach into other universes. She destroyed every copy at Mount Wundagore."
-    ],
-    [
-     "Why it matters",
-     "Magic is one of the main ways to cross between universes, and it's what started the incursion problem."
+     "A book of dark magic. It took hold of Wanda in WandaVision and Multiverse of Madness, until she destroyed every copy."
     ]
-   ],
-   "lead": [
-    "Where to start",
-    "Doctor Strange, WandaVision, Multiverse of Madness, Agatha All Along."
    ]
   },
   {
@@ -960,46 +927,39 @@
    "blocks": [
     [
      "What they are",
-     "Ten ancient rings that gave Wenwu immense power and a thousand-year life. His son Shang-Chi now wields them."
+     "Ten old rings that made Wenwu very strong and let him live for a thousand years. His son Shang-Chi has them now."
     ],
     [
      "The mystery",
-     "The mid-credits scene shows they're sending out a signal that nobody can identify. Their origin hasn't been explained."
+     "After the credits, we learn they are sending out a signal. Nobody knows who it's for."
     ],
     [
-     "Not the same as",
-     "The Ten Rings terrorist group in Iron Man, which was Wenwu's organization."
+     "Same name, different thing",
+     "Wenwu's army is also called the Ten Rings. That's the group from Iron Man."
     ]
    ],
-   "lead": [
-    "Doomsday",
-    "Shang-Chi brings the rings to Doomsday."
-   ]
+   "spoiler": "Shang-Chi uses the rings to try to hold the last two Earths apart, until they give out."
   },
   {
    "id": "tech-tva",
    "img": "bd-loki",
    "badge": "Loki (2021)",
    "tag": "canon",
-   "title": "TVA technology",
-   "sub": "Loki",
+   "title": "TVA gadgets",
+   "sub": "Used by the agents in Loki",
    "blocks": [
     [
      "TemPads",
-     "Devices that open time doors to any point in time or any timeline."
+     "Small devices that open doors to any time or timeline."
     ],
     [
-     "Reset charges and pruning",
-     "Tools for deleting branches and arresting variants. The pruned end up in the Void."
+     "Pruning sticks",
+     "One touch sends a person to the Void."
     ],
     [
-     "Time-slipping",
-     "In Loki season 2, Loki was thrown back and forth through time. Learning to control it is how he ended up holding the timelines."
+     "Reset charges",
+     "Bombs that erase a branch of time."
     ]
-   ],
-   "lead": [
-    "Status",
-    "The TVA still exists and now helps watch the multiverse instead of cutting it down."
    ]
   }
  ]

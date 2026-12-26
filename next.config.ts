@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/guide/theories", destination: "/guide/doom", permanent: true },
+      { source: "/mcu/toolkit/connection-map", destination: "/mcu/basics/phases", permanent: true },
       { source: "/mcu/toolkit/road-to-doomsday", destination: "/secret-wars", permanent: true },
       { source: "/doomsday/credits", destination: "/doomsday/explained#credits", permanent: true },
     ];

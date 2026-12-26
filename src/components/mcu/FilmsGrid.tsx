@@ -56,7 +56,7 @@ export function FilmsGrid() {
             ) : film.id === "film-spider-man-brand-new-day" ? (
               <span className="soon">
                 <Icon name="ticket" />
-                Rent or buy digitally
+                Rent or buy now. On Netflix from Dec 29 (US)
               </span>
             ) : (
               <a className="wbtn dplus" href={dpl(film.id)} target="_blank" rel="noopener noreferrer">

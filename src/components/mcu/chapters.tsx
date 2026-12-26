@@ -1,5 +1,6 @@
 import { Fragment, type CSSProperties, type ReactNode } from "react";
 import { Art } from "@/components/Art";
+import { Spoiler } from "@/components/Spoiler";
 import { Lead, Row, SectionHead, Tag } from "@/components/ui";
 import {
   C,
@@ -13,7 +14,7 @@ import {
   VROWS,
   type EncRow,
 } from "@/content";
-import { ConnectionMap, SacredTimeline } from "./Diagrams";
+import { SacredTimeline } from "./Diagrams";
 import { Directory } from "./Directory";
 import { FilmsGrid } from "./FilmsGrid";
 import { SeriesGrid } from "./SeriesGrid";
@@ -30,7 +31,7 @@ function EncRows({ rows }: { rows: EncRow[] }) {
           className="erow"
           media={
             <>
-              <Art fit={WHOLE.test(r.id) ? "contain" : "cover"} artKey={`enc-${r.id}`} alt={r.sub ? `${r.title}: ${r.sub}` : r.title} label={r.title} icon="film" color={C.red} />
+              <Art artKey={`enc-${r.id}`} alt={r.sub ? `${r.title}: ${r.sub}` : r.title} label={r.title} icon="film" color={C.red} />
               {r.swatch && <span className="swatch" style={{ background: r.swatch }} />}
               <span className="cyr">{r.badge}</span>
             </>
@@ -50,14 +51,24 @@ function EncRows({ rows }: { rows: EncRow[] }) {
             </Fragment>
           ))}
           {r.lead && <Lead title={r.lead[0]}>{r.lead[1]}</Lead>}
+          {r.spoiler && <InDoomsday>{r.spoiler}</InDoomsday>}
         </Row>
       ))}
     </div>
   );
 }
 
-/** Logos and collages lose their point when cropped, so they are shown whole. Film stills fill the frame. */
-const WHOLE = /^(mcu-|phase-|tva-variants|time-rules|inf-heist|tva-anchor)/;
+/** What Doomsday does with this. Hidden until the visitor asks for it. */
+function InDoomsday({ children }: { children: ReactNode }) {
+  return (
+    <div className="in-doomsday">
+      <h3 className="mini">What happens in Doomsday</h3>
+      <Spoiler>
+        <p>{children}</p>
+      </Spoiler>
+    </div>
+  );
+}
 
 function Why({ label, children }: { label: string; children: ReactNode }) {
   return (
@@ -139,6 +150,31 @@ function Teams() {
   );
 }
 
+/** Names in the ranking → picture key, and which part of it to show. The rest use `tier-<name>`. */
+const TIER_ART: Record<string, [string, string?]> = {
+  "Galactus (world-eater)": ["enc-villain-row-galactus"],
+  "Scarlet Witch": ["dir-scarlet-witch"],
+  "Doctor Doom": ["enc-villain-row-doom"],
+  "Kang variants": ["enc-villain-row-kang"],
+  Dormammu: ["enc-villain-row-dormammu"],
+  "Captain Marvel": ["dir-captain-marvel"],
+  Thanos: ["enc-villain-row-thanos", "34% 50%"],
+  Hela: ["enc-villain-row-hela"],
+  Thor: ["dir-thor"],
+  "Doctor Strange": ["dir-doctor-strange"],
+  Vision: ["dir-vision"],
+  Hulk: ["dir-hulk"],
+  "Captain America": ["dir-captain-america"],
+  "Spider-Man": ["dir-spider-man"],
+  "Black Panther": ["dir-black-panther-t-challa"],
+  Wolverine: ["dir-wolverine"],
+  "Shang-Chi": ["dir-shang-chi"],
+  "Iron Man (armor)": ["dir-iron-man"],
+  "Black Widow": ["dir-black-widow"],
+  Hawkeye: ["dir-hawkeye"],
+  Daredevil: ["dir-daredevil"],
+};
+
 function Power() {
   return (
     <>
@@ -155,11 +191,15 @@ function Power() {
               <small>{sub}</small>
             </div>
             <div className="who">
-              {who.map((n) => (
-                <span key={n} className="pill">
-                  {n}
-                </span>
-              ))}
+              {who.map((n) => {
+                const [artKey, focus] = TIER_ART[n] ?? [`tier-${slug(n)}`];
+                return (
+                  <figure key={n} className="tier-face">
+                    <Art artKey={artKey} focus={focus} alt={n} label="" icon="users" color={col} sizes="(max-width: 640px) 33vw, 190px" />
+                    <figcaption>{n}</figcaption>
+                  </figure>
+                );
+              })}
             </div>
           </div>
         ))}
@@ -183,6 +223,7 @@ function Multiverse() {
               </div>
               <h4 style={{ marginTop: 8 }}>{e.t}</h4>
               <p>{e.p}</p>
+              {e.spoiler && <InDoomsday>{e.spoiler}</InDoomsday>}
             </div>
           );
         })}
@@ -192,17 +233,78 @@ function Multiverse() {
   );
 }
 
+const poster = (title: string): [string, string] => [`film-${slug(title)}`, title];
+
+/** Eight posters for each way to watch, in the order you'd watch them. */
+const ORDER_POSTERS: Record<string, [string, string][]> = {
+  "order-absolute-beginner": [
+    "Iron Man",
+    "The Avengers",
+    "Captain America: The Winter Soldier",
+    "Guardians of the Galaxy",
+    "Avengers: Infinity War",
+    "Avengers: Endgame",
+    "Spider-Man: No Way Home",
+    "Deadpool & Wolverine",
+  ].map(poster),
+  "order-release-order": [
+    "Iron Man",
+    "The Incredible Hulk",
+    "Iron Man 2",
+    "Thor",
+    "Captain America: The First Avenger",
+    "The Avengers",
+    "Iron Man 3",
+    "Thor: The Dark World",
+  ].map(poster),
+  "order-chronological": [
+    "Captain America: The First Avenger",
+    "Captain Marvel",
+    "Iron Man",
+    "Iron Man 2",
+    "The Incredible Hulk",
+    "Thor",
+    "The Avengers",
+    "Thor: The Dark World",
+  ].map(poster),
+  "order-family-friendly": [
+    "The Avengers",
+    "Guardians of the Galaxy",
+    "Ant-Man",
+    "Captain America: Civil War",
+    "Spider-Man: Homecoming",
+    "Black Panther",
+    "Captain Marvel",
+    "Spider-Man: Far From Home",
+  ].map(poster),
+  "order-ultimate-completionist": [
+    poster("Captain America: The First Avenger"),
+    poster("Doctor Strange"),
+    poster("Black Panther"),
+    poster("Avengers: Endgame"),
+    ["series-loki-s1-2", "Loki"],
+    ["series-what-if", "What If…?"],
+    ["series-wandavision", "WandaVision"],
+    poster("Shang-Chi and the Legend of the Ten Rings"),
+  ],
+};
+
 function Orders() {
   return (
     <>
-      <div className="grid g3">
+      <div className="orders">
         {ORDERS.map((o) => (
           <div key={o.id} className="box" id={o.id} style={{ borderTop: `10px solid ${o.c}` }}>
             <div className="top">
-              <h4>{o.n}</h4>
+              <h2 className="order-name">{o.n}</h2>
               <span className="sub">{o.s}</span>
             </div>
             <p>{o.p}</p>
+            <div className="order-posters">
+              {ORDER_POSTERS[o.id]?.map(([artKey, title]) => (
+                <Art key={artKey} artKey={artKey} alt={`${title} poster`} label={title} icon="film" color={o.c} sizes="(max-width: 700px) 25vw, 140px" />
+              ))}
+            </div>
           </div>
         ))}
       </div>
@@ -282,11 +384,6 @@ export const CHAPTER_META: Record<string, { title: string; seo: string; lede: st
     seo: "MCU Tech and Magic Objects Explained",
     lede: "The things the story keeps coming back to: Iron Man's suits, vibranium, Cap's shield, Thor's hammer and more.",
   },
-  "e-map": {
-    title: "How it all connects",
-    seo: "How the MCU Movies Connect: One Simple Map",
-    lede: "One map of the big events, from Iron Man to Doomsday. Follow the numbers.",
-  },
   "e-orders": {
     title: "Watch orders",
     seo: "Best Order to Watch the MCU",
@@ -337,12 +434,6 @@ export const CHAPTER_BODY: Record<string, () => ReactNode> = {
   "e-multiverse": () => <Multiverse />,
   "e-time": () => <EncRows rows={ENC["e-time"]} />,
   "e-tech": () => <EncRows rows={ENC["e-tech"]} />,
-  "e-map": () => (
-    <>
-      <ConnectionMap />
-      <p className="note">Each event sets up the next one. The Time Heist cracks time open, and that opens the door to the multiverse.</p>
-    </>
-  ),
   "e-orders": () => <Orders />,
 };
 

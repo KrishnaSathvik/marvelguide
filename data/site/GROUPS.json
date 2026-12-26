@@ -67,15 +67,15 @@
   "id": "g-multiverse",
   "n": "Multiverse",
   "i": "orbit",
-  "d": "The TVA, timelines, variants, anchor beings, incursions and time travel.",
+  "d": "Every known Earth, the TVA, variants and how time travel works.",
   "ch": [
-   [
-    "e-tva",
-    "The TVA and timelines"
-   ],
    [
     "e-multiverse",
     "The multiverse"
+   ],
+   [
+    "e-tva",
+    "The TVA and timelines"
    ],
    [
     "e-time",
@@ -87,15 +87,11 @@
   "id": "g-toolkit",
   "n": "Extras",
   "i": "route",
-  "d": "Famous gear and magic objects, how the big events connect, and the best watch orders.",
+  "d": "Famous gear and magic objects, and the best watch orders.",
   "ch": [
    [
     "e-tech",
     "Gear and magic objects"
-   ],
-   [
-    "e-map",
-    "How it all connects"
    ],
    [
     "e-orders",

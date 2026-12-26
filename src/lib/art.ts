@@ -1,15 +1,16 @@
 import { cacheLife, cacheTag } from "next/cache";
+import { LOCAL_ART } from "./local-art";
 
 /**
  * Image key → { src, focus }. Keys are the legacy `data-art` keys (AGENTS.md §6).
  *
- * The only source is the Supabase `art` table (Storage bucket `art`). It is read once and cached
+ * The source is the Supabase `art` table (Storage bucket `art`), plus the few files in ./local-art.ts. It is read once and cached
  * ('use cache', tag "art"); the Phase 4 admin calls revalidateTag("art") after a change.
  * There is deliberately no fallback: the result is cached for the life of a deployment, so a silent
  * "no images" would ship a site of empty frames. If the table can't be read the build fails instead,
  * and the previous deployment stays live.
  */
-export type ArtEntry = { src: string; focus?: string };
+export type ArtEntry = { src: string; focus?: string; /** What the picture shows. */ alt?: string };
 export type ArtMap = Record<string, ArtEntry>;
 
 export async function getArtMap(): Promise<ArtMap> {
@@ -27,5 +28,6 @@ export async function getArtMap(): Promise<ArtMap> {
   if (!r.ok) throw new Error(`[art] Could not read the art table: HTTP ${r.status}`);
   const rows = (await r.json()) as { key: string; url: string; focus: string | null }[];
   if (!rows.length) throw new Error("[art] The art table is empty.");
-  return Object.fromEntries(rows.map((x) => [x.key, { src: x.url, ...(x.focus ? { focus: x.focus } : {}) }]));
+  const stored = Object.fromEntries(rows.map((x) => [x.key, { src: x.url, ...(x.focus ? { focus: x.focus } : {}) }]));
+  return { ...stored, ...LOCAL_ART };
 }

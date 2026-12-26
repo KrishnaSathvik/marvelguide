@@ -355,7 +355,6 @@ main {
 .fact,
 .sure,
 .tsvg,
-.map,
 .feature,
 .watched,
 .tier {
@@ -1874,15 +1873,80 @@ a.quiz-flag {
     grid-template-columns: 240px 1fr;
   }
 }
+/* The TVA drawing: across on a computer, top to bottom on a phone. */
+.tl-tall {
+  display: none;
+}
 @media (max-width: 700px) {
-  /* Diagrams keep a readable size and slide sideways. */
-  .wide-pic {
-    overflow-x: auto;
+  .tsvg svg.tl-wide {
+    display: none;
   }
-  .wide-pic svg {
-    width: 760px;
-    max-width: none;
+  .tsvg svg.tl-tall {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
   }
+}
+/* Who's strongest: a photo for every name. */
+.tier .who {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  padding: 14px;
+  align-items: start;
+}
+.tier-face {
+  margin: 0;
+}
+.tier-face .art {
+  aspect-ratio: 4/5;
+  border: 2px solid var(--ink);
+}
+.tier-face figcaption {
+  margin-top: 7px;
+  font: 600 15px/1.25 var(--body);
+}
+@media (max-width: 700px) {
+  .tier .who {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .tier-face figcaption {
+    font-size: 14px;
+  }
+}
+/* Watch orders: eight posters for each one. */
+.orders {
+  display: grid;
+  gap: 20px;
+  margin-top: 26px;
+}
+.order-name {
+  font-family: var(--head);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.06;
+  text-transform: uppercase;
+}
+.order-posters {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.order-posters .art {
+  aspect-ratio: 2/3;
+  border: 2px solid var(--ink);
+}
+@media (max-width: 700px) {
+  .order-posters {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+}
+.in-doomsday {
+  margin-top: 16px;
 }
 .wrap > .why {
   background: var(--paper);

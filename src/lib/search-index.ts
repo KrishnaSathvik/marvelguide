@@ -212,15 +212,7 @@ function build(): SearchItem[] {
   TEAMS_E.forEach((t) => add("Team", t.n, `${t.e} — ${t.p} Members: ${t.m}`, mcu("e-teams"), t.id, "shield"));
   EARTHS.forEach((e) => add("Universe", `${/^\d/.test(e.n) ? "Earth-" + e.n : e.n} — ${e.t}`, e.p, mcu("e-multiverse"), e.id, "globe"));
   TIERS.forEach((t, i) => add("Ranking", `${t[0]} (${t[1]})`, t[3].join(", "), mcu("e-power"), `tier-${6 - i}`, "gauge"));
-  add(
-    "Diagram",
-    "How it all connects",
-    "Iron Man → The Avengers → Thanos → Time Heist → The Multiverse → Doomsday, across the Infinity and Multiverse Sagas",
-    mcu("e-map"),
-    "cmap",
-    "network",
-  );
-  add("Diagram", "The Sacred Timeline", "Before, Loki's break, and the branching multiverse", mcu("e-tva"), "tsvg", "git-branch");
+  add("Diagram", "The Sacred Timeline", "One timeline, Loki's choice, then many branches", mcu("e-tva"), "tsvg", "git-branch");
   ORDERS.forEach((o) => add("Watch order", o.n, `${o.s} — ${o.p}`, mcu("e-orders"), o.id, "route"));
 
   /* News: straight from the stories, without the spoiler text. */
