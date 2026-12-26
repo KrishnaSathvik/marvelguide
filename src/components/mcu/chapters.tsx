@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Fragment, type CSSProperties, type ReactNode } from "react";
 import { Art } from "@/components/Art";
 import { Lead, Row, SectionHead, Tag } from "@/components/ui";
