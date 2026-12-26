@@ -1928,3 +1928,7 @@ a.quiz-flag {
   color: var(--red-deep, #b01010);
   text-decoration: underline;
 }
+/* The bars used to fill on scroll. They now show straight away. */
+.vbar i {
+  width: var(--w);
+}

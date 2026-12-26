@@ -46,7 +46,7 @@ export function StoryStep() {
             <span className="w">{s.w}</span>
             <p>{s.what}</p>
             <p>{s.why}</p>
-            <Lead title="How it leads to Doomsday">{s.lead}</Lead>
+            <Lead title={i === STORY.length - 1 ? "What comes next" : "How it leads to Doomsday"}>{s.lead}</Lead>
           </Row>
         ))}
       </div>

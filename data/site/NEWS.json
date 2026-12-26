@@ -290,6 +290,24 @@
   ]
  },
  {
+  "id": "news-theory-planet-hulk",
+  "date": "2026-12",
+  "tag": "Fan theory",
+  "title": "Is the arena taken from Planet Hulk?",
+  "body": [
+   "Fans think the next movie will borrow from a 2015 comic set on Battleworld."
+  ],
+  "spoiler": [
+   "In that comic, a Captain America fights in an arena for the Red King, near a land of Hulks and dinosaurs. Doomsday ends with Steve in an arena and Red Hulks on dinosaurs. Marvel hasn't said the two are linked."
+  ],
+  "links": [
+   {
+    "name": "More on Secret Wars",
+    "url": "/secret-wars"
+   }
+  ]
+ },
+ {
   "id": "news-fury",
   "date": "2026-12",
   "tag": "Report",
@@ -360,26 +378,8 @@
   ]
  },
  {
-  "id": "news-wanda",
-  "when": "Before the movie",
-  "tag": "Confirmed",
-  "title": "VisionQuest's last scene wakes the Scarlet Witch",
-  "body": [
-   "The final episode has a credits scene that leads into Doomsday."
-  ],
-  "spoiler": [
-   "Doom lifts the rubble off Wanda and tells her that her power will be his. She opens her eyes."
-  ],
-  "links": [
-   {
-    "name": "Variety",
-    "url": "https://variety.com/2026/film/news/visionquest-elizabeth-olsen-avengers-doomsday-scarlet-witch-1235365599/"
-   }
-  ]
- },
- {
   "id": "news-one-doom",
-  "when": "Before the movie",
+  "date": "2026-11-12",
   "tag": "Confirmed",
   "title": "There is only one Doctor Doom",
   "body": [
@@ -398,20 +398,20 @@
   ]
  },
  {
-  "id": "news-theory-planet-hulk",
-  "when": "After the movie",
-  "tag": "Fan theory",
-  "title": "Is the arena taken from Planet Hulk?",
+  "id": "news-wanda",
+  "date": "2026-11-10",
+  "tag": "Confirmed",
+  "title": "VisionQuest's last scene wakes the Scarlet Witch",
   "body": [
-   "Fans think the next movie will borrow from a 2015 comic set on Battleworld."
+   "The final episode has a credits scene that leads into Doomsday."
   ],
   "spoiler": [
-   "In that comic, a Captain America fights in an arena for the Red King, near a land of Hulks and dinosaurs. Doomsday ends with Steve in an arena and Red Hulks on dinosaurs. Marvel hasn't said the two are linked."
+   "Doom lifts the rubble off Wanda and tells her that her power will be his. She opens her eyes."
   ],
   "links": [
    {
-    "name": "More on Secret Wars",
-    "url": "/secret-wars"
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/news/visionquest-elizabeth-olsen-avengers-doomsday-scarlet-witch-1235365599/"
    }
   ]
  }
