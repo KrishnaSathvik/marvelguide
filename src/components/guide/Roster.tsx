@@ -2,21 +2,16 @@
 
 import { useState, type CSSProperties } from "react";
 import { Art } from "@/components/Art";
-import { Icon } from "@/components/Icon";
 import { CH, DPLUS, TEAMS } from "@/content";
 import { useSearchReveal } from "@/lib/search-events";
 
-/** Disney+ title pages and the Marvel brand page both read "Stream on Disney+". */
+/** Disney+ title pages and the Marvel brand page both read "Watch on Disney+". */
 const isDisneyPlus = (url: string) => url === DPLUS || url.startsWith("https://www.disneyplus.com/");
 
 const tc = Object.fromEntries(TEAMS.map((t) => [t.k, t]));
-/* Confirmed first, then set up on screen, rumored last. */
-const CARDS = [...CH.filter((h) => !h.rm && !h.tz), ...CH.filter((h) => h.tz), ...CH.filter((h) => h.rm)];
-const CHIPS = [
-  { k: "all", n: `All (${CH.length})`, c: "#111" },
-  ...TEAMS,
-  ...(CH.some((h) => h.rm) ? [{ k: "rm", n: "Rumored", c: "#888" }] : []),
-];
+/** `inf` marks a surprise appearance. Those stay on the Who's left page, so this page is safe before the movie. */
+const CARDS = CH.filter((h) => !h.inf);
+const CHIPS = [{ k: "all", n: "Everyone", c: "#111" }, ...TEAMS];
 
 export function Roster() {
   const [k, setK] = useState("all");
@@ -40,39 +35,30 @@ export function Roster() {
       <div className="rgrid">
         {CARDS.map((h) => {
           const t = tc[h.tm];
-          const hidden = k === "rm" ? !h.rm : k !== "all" && h.tm !== k;
+          const hidden = k !== "all" && h.tm !== k;
           return (
             <article
               key={h.id}
               id={`char-${h.id}`}
-              className="tc rv"
+              className="tc"
               data-hide={hidden ? "" : undefined}
               style={{ "--tc": t.c } as CSSProperties}
             >
               <div className="team">
                 <span>{t.n}</span>
-                <Icon name="shield" />
               </div>
-              <Art artKey={`char-${h.id}`} alt={h.n} label="Character art" icon="users" color={t.c} sizes="(max-width: 640px) 50vw, 20vw" />
+              <Art artKey={`char-${h.id}`} alt={h.n} label={h.n} icon="users" color={t.c} sizes="(max-width: 640px) 50vw, 20vw" />
               <div className="tx">
-                {h.rm ? (
-                  <span className="rmtag">Rumored</span>
-                ) : h.tz ? (
-                  <span className="rmtag tz">Canon setup</span>
-                ) : h.inf ? (
-                  <span className="rmtag tz">In the film</span>
-                ) : null}
-                <b className="nm">{h.n}</b>
+                <h2 className="nm">{h.n}</h2>
                 <div className="ac">
                   {h.a}
                   {h.s ? " · " + h.s : ""}
                 </div>
                 <div className="mt">
-                  Meet them in: <em>{h.meet}</em>
+                  First, watch: <em>{h.meet}</em>
                 </div>
                 <a className="lk" href={h.l} target="_blank" rel="noopener noreferrer">
-                  <Icon name="external-link" />
-                  {h.lp ? "Official profile" : isDisneyPlus(h.l) ? "Stream on Disney+" : "Official film page"}
+                  {h.lp ? "On Marvel.com" : isDisneyPlus(h.l) ? "Watch on Disney+" : "On Marvel.com"}
                 </a>
               </div>
             </article>

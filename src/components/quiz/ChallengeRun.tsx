@@ -24,7 +24,7 @@ export function ChallengeRun({ challenges, next }: { challenges: Challenge[]; ne
     <article className="nc q-card">
       <div className="top">
         <small className="d">
-          {index + 1} / {challenges.length}
+          {index + 1} of {challenges.length}
         </small>
         <span className="tag soft">{labelFor(challenge.type)}</span>
       </div>
@@ -240,7 +240,7 @@ function Clues({
                 else setNote("Not yet. Take another clue, or try a different name.");
               }}
             >
-              That's them
+              That&apos;s my guess
             </button>
             {shown < challenge.clues.length && (
               <button
@@ -251,7 +251,7 @@ function Clues({
                   setNote("");
                 }}
               >
-                Another clue
+                Give me another clue
               </button>
             )}
             {shown === challenge.clues.length && !hit && (
@@ -374,8 +374,8 @@ function ChallengeScore({
   });
   void saved;
   return (
-    <article className="nc big">
-      <small className="d">Challenges</small>
+    <article className="nc">
+      <small className="d">Your score</small>
       <h2 className="q-ask">
         {rank.title}
         <span className="r">
@@ -386,7 +386,7 @@ function ChallengeScore({
       <p>{rank.line}</p>
       {next && (
         <Link className="btn red" href={next.href}>
-          {next.href === "/quizzes" ? "Quiz hub" : `Next: ${next.title}`}
+          {next.href === "/quizzes" ? "All quizzes" : `Next: ${next.title}`}
         </Link>
       )}
     </article>

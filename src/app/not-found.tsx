@@ -1,14 +1,22 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { PageStub } from "@/components/PageStub";
+import { SectionHead } from "@/components/ui";
+
+export const metadata: Metadata = { title: "Page not found" };
 
 export default function NotFound() {
   return (
-    <PageStub kicker="404" title="Not in this universe">
-      <p className="mt-6">
-        <Link href="/" className="font-label font-bold tracking-wider text-red uppercase">
-          Back to home
-        </Link>
-      </p>
-    </PageStub>
+    <main>
+      <section>
+        <div className="wrap">
+          <SectionHead title="Not in" accent="this universe" lede="That page doesn't exist, or it has moved." />
+          <p style={{ marginTop: 24 }}>
+            <Link href="/" className="btn yellow">
+              Go to Home
+            </Link>
+          </p>
+        </div>
+      </section>
+    </main>
   );
 }

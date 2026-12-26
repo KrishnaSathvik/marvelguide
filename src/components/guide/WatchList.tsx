@@ -1,10 +1,10 @@
 "use client";
 
-import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import { Art } from "@/components/Art";
 import { ENCORE_POSTER, PosterFrame } from "@/components/EncorePosters";
 import { Icon } from "@/components/Icon";
-import { C, CAST, LANE, OFFICIAL, TRACKS, WATCH, type TrackKey } from "@/content";
+import { C, CAST, OFFICIAL, TRACKS, WATCH, type TrackKey } from "@/content";
 import { useSearchReveal } from "@/lib/search-events";
 
 /* Same storage keys as the legacy site. */
@@ -39,9 +39,9 @@ const subscribe = (l: () => void) => {
 const useStored = (k: string) => useSyncExternalStore(subscribe, () => read(k), () => null);
 
 const TABS: { k: TrackKey; b: string; s: string }[] = [
-  { k: "weekend", b: "Weekend sprint", s: "6 titles · includes Doomsday" },
-  { k: "official", b: "Official Disney+ 15", s: "14 films + Loki · ~41 hrs" },
-  { k: "deep", b: "Deep cuts", s: "7 extras, including Encore" },
+  { k: "weekend", b: "One weekend", s: "6 titles" },
+  { k: "official", b: "Disney+ list", s: "15 titles, about 41 hours" },
+  { k: "deep", b: "Extras", s: "7 titles" },
 ];
 
 const byId = Object.fromEntries(WATCH.map((x) => [x.id, x]));
@@ -51,17 +51,13 @@ const fmt = (m: number) => {
   return h ? `${h}h ${String(mm).padStart(2, "0")}m` : `${mm}m`;
 };
 
-function isTrack(value: string | undefined): value is TrackKey {
-  return value === "weekend" || value === "official" || value === "deep";
-}
 
 function artKey(id: string) {
   if (id === "doom") return "film-avengers-doomsday";
   return `poster-${id}`;
 }
 
-export function WatchList({ list }: { list?: string }) {
-  const requested = isTrack(list) ? list : null;
+export function WatchList() {
   const rawDone = useStored(KEY);
   const rawTrack = useStored(TRACK_KEY);
   const done = useMemo<Record<string, 1>>(() => {
@@ -72,7 +68,7 @@ export function WatchList({ list }: { list?: string }) {
     }
   }, [rawDone]);
   const stored: TrackKey = rawTrack && rawTrack in TRACKS ? (rawTrack as TrackKey) : "weekend";
-  const [chosen, setChosen] = useState<TrackKey | null>(requested);
+  const [chosen, setChosen] = useState<TrackKey | null>(null);
   const track: TrackKey = chosen ?? stored;
   const ids = TRACKS[track].ids;
   // Search result in another list: switch to the first list that contains it.
@@ -84,21 +80,6 @@ export function WatchList({ list }: { list?: string }) {
       write(TRACK_KEY, tr);
     }
   });
-
-  // Staggered card entrance, re-run when the track changes (legacy: 70ms per card).
-  const [shown, setShown] = useState<{ track: TrackKey; n: number }>({ track, n: 0 });
-  useEffect(() => {
-    if (!requested) return;
-    setChosen(requested);
-    write(TRACK_KEY, requested);
-  }, [requested]);
-
-  useEffect(() => {
-    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const timers = ids.map((_, i) => setTimeout(() => setShown({ track, n: i + 1 }), reduce ? 0 : 70 * i));
-    return () => timers.forEach(clearTimeout);
-  }, [track, ids]);
-  const visible = shown.track === track ? shown.n : 0;
 
   const setDone = (next: Record<string, 1>) => write(KEY, JSON.stringify(next));
   const toggle = (id: string) => {
@@ -138,14 +119,6 @@ export function WatchList({ list }: { list?: string }) {
         ))}
       </div>
       <p className="trackdesc">{TRACKS[track].d}</p>
-      <div className="legend">
-        {(Object.keys(LANE) as (keyof typeof LANE)[]).map((k) => (
-          <span key={k}>
-            <i style={{ background: `var(--${k})` }} />
-            {LANE[k]}
-          </span>
-        ))}
-      </div>
       <div className="meter">
         <div className="mbar">
           <i style={{ width: `${(n / ids.length) * 100}%` }} />
@@ -172,7 +145,7 @@ export function WatchList({ list }: { list?: string }) {
           )}
         </div>
         <button type="button" className="linkbtn" onClick={reset}>
-          Reset
+          Start over
         </button>
       </div>
       <div className="wgrid" data-n={ids.length}>
@@ -187,29 +160,26 @@ export function WatchList({ list }: { list?: string }) {
             <article
               key={id}
               id={`watch-${id}`}
-              className={["wc", done[id] ? "done" : "", i < visible ? "show" : ""].filter(Boolean).join(" ")}
+              className={done[id] ? "wc show done" : "wc show"}
             >
               <div className="pw">
                 {id === "encore" ? (
                   <PosterFrame src={ENCORE_POSTER} alt="Avengers: Endgame: Encore poster" />
                 ) : (
-                  <Art artKey={artKey(id)} alt={`${x.n} poster`} label="Poster" icon="film" color={c} sizes="(max-width: 640px) 100vw, 25vw" />
+                  <Art artKey={artKey(id)} alt={`${x.n} poster`} label={x.n} icon="film" color={c} sizes="(max-width: 640px) 100vw, 25vw" />
                 )}
-                <span className="num">{String(i + 1).padStart(2, "0")}</span>
+                <span className="num">{i + 1}</span>
                 {off && track !== "official" && (
                   <span className="off">
-                    <Icon name="star" /> Official list
+                    On the Disney+ list
                   </span>
                 )}
-                <span className="lane" style={{ background: c }}>
-                  {LANE[x.lane]}
-                </span>
                 <div className="stamp">
-                  <span>WATCHED</span>
+                  <span>Watched</span>
                 </div>
               </div>
               <div className="body">
-                <h3>{x.n}</h3>
+                <h2>{x.n}</h2>
                 <div className="meta">
                   <span>
                     <Icon name="calendar" />
@@ -227,7 +197,7 @@ export function WatchList({ list }: { list?: string }) {
                         ? (series ? "~" : "") + fmt(x.m)
                         : x.link?.includes("disneyplus.com")
                           ? "Disney+"
-                          : "Theatrical"}
+                          : "In theaters"}
                   </span>
                 </div>
                 {cast && (

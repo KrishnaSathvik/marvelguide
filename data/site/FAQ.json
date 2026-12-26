@@ -1,156 +1,134 @@
 [
  {
-  "g": "The basics",
-  "q": "Do I need to watch everything before Doomsday?",
-  "a": "No. Doomsday is already out, and you did not need all [40 films](/mcu/basics/films) to follow it. The same is true before Secret Wars. Disney+'s [official list](/guide/watch?list=official) is 15 titles, and our [Weekend Sprint](/guide/watch?list=weekend) covers the essentials, then Doomsday. If you only have a weekend, watch Endgame, X2, Deadpool & Wolverine, Thunderbolts*, The Fantastic Four: First Steps, and Doomsday."
+  "g": "Doomsday basics",
+  "q": "Do I need to watch everything first?",
+  "a": "No. If you only have a weekend, watch these six: Endgame, X2, Deadpool & Wolverine, Thunderbolts*, The Fantastic Four: First Steps, and then Doomsday. The [watch list](/guide/watch) has longer options too."
  },
  {
-  "g": "The basics",
+  "g": "Doomsday basics",
   "q": "When does it come out?",
-  "a": "It is out. Many countries opened December 16, 2026, and the US, Canada, and Japan opened December 18. The opening weekend was $365 million domestic and $977.2 million worldwide. The moving review scores are on the [reviews tracker](/doomsday/reviews)."
+  "a": "It is out now. Many countries got it on December 16, 2026, and it opened in the US, Canada and Japan on December 18."
  },
  {
-  "g": "The basics",
+  "g": "Doomsday basics",
   "q": "How long is Avengers: Doomsday?",
-  "a": "2 hours 30 minutes, per the Rotten Tomatoes listing. That matches Joe Russo's “about two and a half hours” and Omelete's earlier report of a 2h 29m 36s cut. It is about half an hour shorter than Endgame's 181 minutes. The [runtime note](/news#news-runtime) has the source."
+  "a": "2 hours and 30 minutes. That's about half an hour shorter than Endgame."
  },
  {
-  "g": "The basics",
-  "q": "Is it rated PG-13?",
-  "a": "Yes. The MPA rated it PG-13 for violence/action, bloody images, and language. It is the first Avengers film whose [rating card](/news#news-rating) calls out bloody images."
+  "g": "Doomsday basics",
+  "q": "Is it okay for kids?",
+  "a": "It is rated PG-13 for violence and action, bloody images and language."
  },
  {
-  "g": "The basics",
-  "q": "Does it end on a cliffhanger like Infinity War?",
-  "sp": 1,
-  "a": "Yes. The heroes do not stop the last collision. Doom is left ruling a new world, and the end card says he will return in Secret Wars. The walkthrough is [Doomsday explained](/doomsday/explained). The Russos had already said the two films were built as one story, and not as a straight repeat of Infinity War and Endgame."
+  "g": "Doomsday basics",
+  "q": "How many credits scenes are there?",
+  "a": "Two. One plays during the credits and one at the very end, so stay in your seat. [The credits scenes](/doomsday/explained#credits) explains both, with spoilers."
  },
  {
-  "g": "The villain",
-  "q": "Is Doctor Doom just Tony Stark from another universe?",
-  "a": "Kevin Feige says no. Robert Downey Jr. is playing Victor von Doom, not a Tony Stark variant. The film does not turn that into a confirmed variant. The scene people are asking about is on [What does Doom want?](/guide/doom)."
- },
- {
-  "g": "The villain",
-  "q": "Is Cillian Murphy also Doctor Doom?",
-  "a": "No. Joe Russo told Tg1 that Robert Downey Jr. is “the only Victor von Doom in the film.” The guess came from fans matching eyes in the trailers. The [full note](/news#news-one-doom) is on the news page."
- },
- {
-  "g": "The villain",
-  "q": "Why isn't Kang the villain anymore?",
-  "a": "[Kang](https://www.marvel.com/characters/kang) was set up as the big bad in Loki and Quantumania. After Jonathan Majors was convicted at the end of 2023, Marvel let him go. Feige has said they had already started to feel Kang wasn't as big a threat as Thanos. In 2024 The Kang Dynasty was retitled [Avengers: Doomsday](https://www.marvel.com/movies/avengers-doomsday), with [Doom](https://www.marvel.com/characters/doctor-doom-victor-von-doom) as the villain of both films."
- },
- {
-  "g": "The villain",
-  "q": "Why does Doom want Franklin Richards?",
-  "sp": 1,
-  "a": "He already has Franklin by the battle, and he talks about what he can teach him in the world he is about to make. Franklin is not shown again after that. Galactus wanted him in [First Steps](https://www.marvel.com/movies/the-fantastic-four-first-steps) for the same kind of power. Whether Doom uses it is still open. The fate note is on [where everyone ended up](/doomsday/fates)."
- },
- {
-  "g": "Who's in it",
-  "q": "Is Steve Rogers really back?",
-  "a": "Yes. Chris Evans returns as [Steve Rogers](https://www.marvel.com/characters/captain-america-steve-rogers). The trailer showed the life with Peggy and a son it addressed as Steven Grant Rogers. [The film names him James](/news#news-james). What happens to that family is on [where everyone ended up](/doomsday/fates)."
- },
- {
-  "g": "Who's in it",
-  "q": "Are Deadpool and Wolverine in Doomsday?",
-  "sp": 1,
-  "a": "Yes. They are in the opening together, and both show up again among the people Doom has collected. [Gambit](https://www.marvel.com/characters/gambit) is in the film too. His ending is not a confirmed death. All three are on [the fate tracker](/doomsday/fates)."
- },
- {
-  "g": "Who's in it",
-  "q": "Is Spider-Man in Doomsday?",
-  "sp": 1,
-  "a": "Tobey Maguire's Peter is in the opening, on a world that burns. A masked Spider-Man, read as Tom Holland's Peter, is among the people Doom has already taken. Tobey's death is presumed: no body, and he is not in that collection. Holland's appearance is reported from that scene. Both are on [the fate tracker](/doomsday/fates)."
- },
- {
-  "g": "Who's in it",
-  "q": "Is Wanda (the Scarlet Witch) in Doomsday?",
-  "sp": 1,
-  "a": "VisionQuest already showed Doom waking her. In the film she is among the people he has collected, and he says her power gave him the most trouble. She is not shown ruling a kingdom. [Where she ended up](/doomsday/fates)."
- },
- {
-  "g": "Who's in it",
-  "q": "Is Doctor Strange in Doomsday?",
-  "sp": 1,
-  "a": "Yes. The Variety interview, where he said Strange does not fit this chapter, is older than the film. He is among the people Doom has collected, with Wong. The Brand New Day re-release teased that capture. A Secret Wars role is still open. The [news page](/news#news-strange) has the old quote, and [where everyone ended up](/doomsday/fates) has the fate."
- },
- {
-  "g": "The multiverse",
-  "q": "What is an incursion?",
-  "a": "It's when two universes begin colliding. If that continues, one or both realities can be destroyed. Multiverse of Madness introduced the idea, and Clea told Strange he'd caused one. In the comics, incursions lead into [Secret Wars](https://www.marvel.com/movies/avengers-secret-wars). That comic ending is context, not a confirmed MCU plot."
- },
- {
-  "g": "The multiverse",
-  "q": "Are the old Fox X-Men part of the MCU now?",
-  "a": "Yes, as their own universe. Deadpool & Wolverine confirmed the Fox films take place on [Earth-10005](https://www.marvel.com/teams-and-groups/x-men), a real reality the TVA watches over. The original cast (Stewart, McKellen, Marsden, Romijn, Cumming, Grammer) is in the film. [Where each of them ends](/doomsday/fates) is on the fate tracker."
- },
- {
-  "g": "The multiverse",
-  "q": "Do I need to watch the old X-Men movies?",
-  "a": "[X-Men](https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d) and [X2](https://www.disneyplus.com/browse/entity-54748282-5bf7-496c-8db9-a9aa3b7f57ac) are on Disney+'s official list, and X2 is the one most guides say to pick if you only watch one. Days of Future Past is useful too, because it rewrote how the original trilogy ends."
- },
- {
-  "g": "The multiverse",
-  "q": "Is Loki required?",
-  "a": "It's the only series on the [official list](/guide/watch?list=official), and [season 2's ending](https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50) is about holding the multiverse together, so it's very useful. If you're short on time, at least watch the season 2 finale."
- },
- {
-  "g": "The multiverse",
-  "q": "Was that Fantastic Four ship in Thunderbolts* their ship?",
-  "a": "Still not confirmed. The Thunderbolts* ship has the [Fantastic Four](https://www.marvel.com/teams-and-groups/fantastic-four) logo and enters Earth's orbit from another dimension. Feige teased that he's “not sure they're the same ship” as the one they fly in [First Steps](https://www.marvel.com/movies/the-fantastic-four-first-steps). Doomsday shows that ship arriving from Earth-828. It never says it is the one from the stinger."
- },
- {
-  "g": "Extras",
-  "q": "What is Infinity Vision?",
-  "a": "Disney's premium large-format for theaters. [Doomsday tickets](https://www.fandango.com/avengersdoomsday) first went on sale on July 20, 2026, for those screens only. Opening weekend kept one credits scene on Infinity Vision. On December 21 Disney told theaters that scene can play on standard screens too."
- },
- {
-  "g": "Extras",
-  "q": "What is Avengers: Endgame – Encore?",
-  "a": "An extended re-release of Endgame with a new introduction, about four minutes of extra footage and a scene that leads into Doomsday. It played in theaters in September and arrived on [Disney+](https://www.disneyplus.com/browse/entity-28e07482-7213-4ce6-94ca-bd195963ca81) on November 13, 2026. Joe Russo has said those scenes are clues, and the film does not simply replay them. The [encore cards](/news#news-encore) are on the news page."
- },
- {
-  "g": "Extras",
-  "q": "How many post-credits scenes does it have?",
-  "a": "A dedication, then two scenes. Every screening gets the first, during the main credits. Opening weekend kept the second on Infinity Vision. On December 21 Disney told theaters it can play on standard screens too. What each one shows is on the [credits](/doomsday/explained#credits) section of the ending page."
- },
- {
-  "g": "Extras",
+  "g": "Doomsday basics",
   "q": "When will it be on Disney+?",
-  "a": "No date has been posted. Marvel has not said when Doomsday reaches Disney+, or when it will be available to rent or buy. It is in theaters now."
+  "a": "Marvel hasn't given a date yet. For now it is only in theaters."
  },
  {
-  "g": "After the film",
+  "g": "Doomsday basics",
+  "q": "Are the reviews good?",
+  "a": "Most critics didn't like it, but most of the audience did. The latest numbers are on [reviews and box office](/doomsday/reviews)."
+ },
+ {
+  "g": "After the movie",
   "q": "Who dies in Avengers: Doomsday?",
   "sp": 1,
-  "a": "Thor, Loki, and Scott Lang are played as deaths. Beast and Nightcrawler die with the X-Men's evacuation. James Rogers is the sacrifice Doom uses. Xavier, Cyclops, Mystique, and Tobey Maguire's Peter are presumed, and the reports do not all agree. A longer list, including the people whose fates are simply unknown, is on [where everyone ended up](/doomsday/fates)."
+  "a": "Thor, Loki, Scott Lang, Beast, Nightcrawler and James Rogers all die. Professor X, Cyclops, Mystique and Tobey Maguire's Peter Parker probably do too. [Who's left](/doomsday/fates) has everyone."
  },
  {
-  "g": "After the film",
+  "g": "After the movie",
+  "q": "Does it end on a cliffhanger?",
+  "sp": 1,
+  "a": "Yes. The heroes lose, the last two Earths collide, and Doom rules what's left. The story goes on in Secret Wars. Read [the ending explained](/doomsday/explained)."
+ },
+ {
+  "g": "After the movie",
   "q": "Why does Doctor Doom hate Steve Rogers?",
   "sp": 1,
-  "a": "When Steve arrives on Earth-828 to live out the life he chose at the end of Endgame, Doom's wife and son are killed in his lab. Doom blames that arrival. Reed says it did not start the incursions. The chapter is [why he blames Steve](/doomsday/explained#why-steve)."
+  "a": "Doom's wife and son died at the moment Steve arrived on Earth-828 to live with Peggy, so Doom blames him. Reed says Steve didn't cause the crashes. More on [why Doom did it](/guide/doom)."
  },
  {
-  "g": "After the film",
-  "q": "What is the world at the end of Doomsday?",
+  "g": "After the movie",
+  "q": "What is the world at the end?",
   "sp": 1,
-  "a": "One planet, stitched together, ruled by Doom, with Reed preaching that Doom saved them. Explainers call it Battleworld. The film does not say that word. Reed names Avalon, the Savage Land, and the fighting pits of Helios. [Secret Wars](/secret-wars) is where the comic comparison is written down."
+  "a": "It's one planet made from the pieces of the old ones, with Doom as its god. Fans call it Battleworld, the name from the comics. The movie never says the name, but one of its directors has."
  },
  {
-  "g": "After the film",
-  "q": "Is the Tomatometer an average score?",
-  "a": "No. It is the share of reviews counted as positive, not a score out of 100. On December 21, Rotten Tomatoes had 39% of 348 reviews counted positive, and 82% from verified audiences. Metacritic was 38 out of 100. Those numbers move. The [reviews tracker](/doomsday/reviews) has the dated snapshot."
+  "g": "After the movie",
+  "q": "Is Doctor Doom really Tony Stark?",
+  "a": "No. Kevin Feige says Robert Downey Jr. plays Victor von Doom, not another Tony Stark. The movie still leaves one big question open about it. See [why Doom did it](/guide/doom), with spoilers."
  },
  {
   "g": "Secret Wars",
   "q": "When is Avengers: Secret Wars?",
-  "a": "December 17, 2027. [Marvel.com](https://www.marvel.com/movies/avengers-secret-wars) still lists that date. Kevin Feige has said Marvel has already started work, that some Secret Wars shots were captured during Doomsday, and that the movie comes out next year. After opening weekend, Variety reported Joe Russo saying they have not shot a frame yet, and that production starts in London in the new year. Those comments do not match. A London fan-event report says cameras start January 6 at Pinewood. That January date is a report. Anthony Russo, asked whether the date is realistic, said all options are on the table. Feige has said he is confident it makes the date. The [news card](/news#news-sw-date) and the [Secret Wars](/secret-wars) page have the longer version."
+  "a": "December 17, 2027. Filming starts in the first week of January, and Kevin Feige says he is confident it will be ready on time. Follow the [news](/news)."
  },
  {
   "g": "Secret Wars",
-  "q": "What should I read before Secret Wars?",
-  "a": "Two comics, and the film is not a straight adaptation of either. The 1984 series is a contest on a patchwork planet. The 2015 series is the incursions and what Doom does with what is left. Both are on the [Secret Wars](/secret-wars) page, behind Show the comics."
+  "q": "What is Secret Wars about?",
+  "a": "Marvel hasn't shared the story. It continues straight from the end of Doomsday, and it shares its name with two famous comics. The [Secret Wars](/secret-wars) page tells you what we know."
+ },
+ {
+  "g": "Secret Wars",
+  "q": "Should I read the comics first?",
+  "a": "You don't have to. If you want to, read the 2015 Secret Wars series. Our [Secret Wars](/secret-wars) page has the short version."
+ },
+ {
+  "g": "Secret Wars",
+  "q": "What happens after Secret Wars?",
+  "a": "Kevin Feige says it ends the Multiverse Saga, and that the movies then go back to one universe. Three movies are planned for 2028."
+ },
+ {
+  "g": "Who's in it",
+  "q": "Is Steve Rogers really back?",
+  "a": "Yes. Chris Evans plays Steve again, living with Peggy and their son, James."
+ },
+ {
+  "g": "Who's in it",
+  "q": "Are Deadpool and Wolverine in it?",
+  "sp": 1,
+  "a": "Yes, both. They fight in the opening, and Doom has them prisoner later on. See [who's left](/doomsday/fates)."
+ },
+ {
+  "g": "Who's in it",
+  "q": "Is Spider-Man in it?",
+  "sp": 1,
+  "a": "Tobey Maguire's Peter is in the opening, on a world that burns. Later, a masked Spider-Man is one of Doom's prisoners. The directors say his suit looks like Tom Holland's, but they haven't said it's him. See [who's left](/doomsday/fates)."
+ },
+ {
+  "g": "Who's in it",
+  "q": "Are Wanda and Doctor Strange in it?",
+  "sp": 1,
+  "a": "Yes. Both are Doom's prisoners, and Doom says Wanda gave him the most trouble. The movie doesn't show where they end up. See [who's left](/doomsday/fates)."
+ },
+ {
+  "g": "Who's in it",
+  "q": "Why isn't Kang the villain anymore?",
+  "a": "Marvel let actor Jonathan Majors go after he was convicted at the end of 2023. The Kang Dynasty was then renamed Avengers: Doomsday, with Doom as the villain."
+ },
+ {
+  "g": "The multiverse",
+  "q": "What is an incursion?",
+  "a": "It's when two universes crash into each other. One or both are destroyed. Learn more about [the universes](/guide/universes#incursion)."
+ },
+ {
+  "g": "The multiverse",
+  "q": "Are the old X-Men part of the MCU now?",
+  "a": "Yes. Deadpool & Wolverine made their world, Earth-10005, part of the MCU. If you only watch one of the old movies, make it X2."
+ },
+ {
+  "g": "The multiverse",
+  "q": "Do I need to watch Loki?",
+  "a": "It helps a lot. If you're short on time, watch the last episode of season 2."
+ },
+ {
+  "g": "The multiverse",
+  "q": "What is Endgame: Encore?",
+  "a": "It's a longer cut of Endgame with new scenes that lead into Doomsday. It has been on Disney+ since November 13, 2026."
  }
 ]

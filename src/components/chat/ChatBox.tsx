@@ -110,7 +110,7 @@ function Working({ m }: { m?: UIMessage }) {
       {looking ? (
         <span className="cb-status">
           <span className="cb-spin" />
-          {tool.type === "tool-search_web" ? "Searching trusted sources…" : "Looking through the guide…"}
+          {tool.type === "tool-search_web" ? "Checking the news…" : "Looking through the guide…"}
         </span>
       ) : (
         <span className="cb-typing" aria-label="The Watcher is typing">
@@ -337,7 +337,7 @@ export function ChatBox({
                   send(input);
                 }
               }}
-              placeholder="Ask about the MCU…"
+              placeholder="Ask about Marvel"
               aria-label="Your question"
               maxLength={MAX_CHARS}
               rows={1}
@@ -353,7 +353,7 @@ export function ChatBox({
             )}
           </form>
         )}
-        <p className="cb-note">Unofficial fan guide · rumors labelled</p>
+        <p className="cb-note">The Watcher can make mistakes. It reads this guide and trusted news sites.</p>
       </div>
     </div>
   );

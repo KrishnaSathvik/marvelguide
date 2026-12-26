@@ -1,67 +1,76 @@
 import type { Metadata } from "next";
-import { Reveal } from "@/components/Reveal";
+import Link from "next/link";
+import { Art } from "@/components/Art";
+import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
 import { CREDITS, EXPLAINED } from "@/content/release";
-import { doomsdayStepLabel } from "@/lib/routes";
+import { doomsdayNeighbors } from "@/lib/routes";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
   title: "Avengers: Doomsday Ending Explained",
   description:
-    "What Avengers: Doomsday changes, from the incursions to the world Doom leaves behind, the credits scenes, and what it sets up for Secret Wars.",
+    "The ending of Avengers: Doomsday in plain words: why the worlds crash, what Doom wins, both credits scenes, and how it leads to Secret Wars.",
   path: "/doomsday/explained",
 });
 
 export default function ExplainedPage() {
   return (
     <main>
+      <SpoilerNote />
       <section>
         <div className="wrap">
-          <Reveal />
-          <Crumb href="/guide/story" parent="Doomsday" label={doomsdayStepLabel("/doomsday/explained")} path="/doomsday/explained" />
+          <Crumb href="/guide/story" parent="Doomsday" label="Ending explained" path="/doomsday/explained" />
           <SectionHead
-            icon="book-open"
-            kicker="After the film"
-            title="Doomsday"
-            accent="explained"
-            lede="What happened, why it matters, the credits scenes, and what it leaves for Secret Wars. The movie never says the word Battleworld."
+            title="Doomsday's"
+            accent="ending, explained"
+            lede="Doom wins. The last two Earths collide, and he turns what's left into one world that he rules. Here is how it gets there, in eight short parts."
           />
-          <div className="explain">
+          <ul className="jumps" aria-label="On this page">
+            <li>
+              <a href="#new-world">Skip to the ending</a>
+            </li>
+            <li>
+              <a href="#credits">Credits scenes</a>
+            </li>
+          </ul>
+          <div className="chapters">
             {EXPLAINED.map((ch, i) => (
-              <article key={ch.id} id={ch.id} className="box">
-                <small>
-                  {String(i + 1).padStart(2, "0")}
-                </small>
-                <h2>{ch.title}</h2>
-                <h3>What happened</h3>
-                <p>{ch.happened}</p>
-                <h3>Why it matters</h3>
-                <p>{ch.matters}</p>
-                <h3>Who&apos;s in it</h3>
-                <p>{ch.who}</p>
-                <h3>Unanswered</h3>
-                <p>{ch.open}</p>
-                <h3>The next movie</h3>
-                <p>{ch.next}</p>
+              <article key={ch.id} id={ch.id}>
+                {ch.art && <Art artKey={ch.art.key} alt={ch.art.alt} label={ch.title} icon="film" sizes="(max-width: 700px) 100vw, 300px" />}
+                <div>
+                  <h2>
+                    {i + 1}. {ch.title}
+                  </h2>
+                  {ch.paras.map((p) => (
+                    <p key={p}>{p}</p>
+                  ))}
+                  {ch.still && (
+                    <p className="still">
+                      <b>Still a mystery</b>
+                      {ch.still}
+                    </p>
+                  )}
+                </div>
               </article>
             ))}
           </div>
           <h2 className="h3" id="credits">
-            Credits scenes
+            The credits scenes
           </h2>
-          <p className="lede">A dedication, then two scenes. Opening weekend kept the dinosaur shot on Infinity Vision. On December 21 Disney told theaters it can play on standard screens too.</p>
-          <div className="grid g2">
+          <p className="lede">There is a dedication and two scenes, so stay until the very end.</p>
+          <div className="grid g3">
             {CREDITS.map((scene) => (
               <article key={scene.id} id={scene.id} className="box">
-                <h2>{scene.title}</h2>
-                <p>
-                  <b>{scene.who}.</b> {scene.body}
-                </p>
-                <p className="src">{scene.note}</p>
+                <h3>{scene.title}</h3>
+                <p>{scene.body}</p>
               </article>
             ))}
           </div>
-          <Pager prev={{ href: "/guide/doom", title: "What does Doom want?" }} next={{ href: "/doomsday/fates", title: "Where is everyone now?" }} />
+          <p className="lede">
+            Next: <Link href="/guide/doom">why Doom did it</Link>, or <Link href="/doomsday/fates">who&apos;s left</Link>.
+          </p>
+          <Pager {...doomsdayNeighbors("/doomsday/explained")} />
         </div>
       </section>
     </main>

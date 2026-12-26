@@ -146,7 +146,7 @@ export function QuizPlayer({
     const nextChoices = { ...(phase === "bonus" ? bonusChoices : choices), [question.id]: picked };
     if (phase === "bonus") setBonusChoices(nextChoices);
     else setChoices(nextChoices);
-    // Saved now, so Mistake review has it even if the score screen is never reached.
+    // Saved now, so Try again has it even if the score screen is never reached.
     recordAnswer(question.id, picked === question.correctOptionId);
     setLocked(true);
   }
@@ -174,7 +174,7 @@ export function QuizPlayer({
         <div className="top">
           <small className="d">
             {"trackTitle" in question && question.trackTitle ? `${question.trackTitle} · ` : ""}
-            {index + 1} / {list.length}
+            {index + 1} of {list.length}
             {phase === "bonus" ? " · Comics bonus" : ""}
           </small>
           {isComicsQuestion(question) && <span className="tag theory">Comics</span>}
@@ -296,14 +296,14 @@ function Results({
   const weakNames = trackRows.filter((row) => weak.has(row.id)).map((row) => row.title);
   const line =
     recs.length > 0 && weakNames.length > 0
-      ? `Worth another look: ${weakNames.slice(0, 2).join(" and ")}. Your rewatch list is below.`
+      ? `Worth another look: ${weakNames.slice(0, 2).join(" and ")}. Pages that help are below.`
       : rank.line;
   const missed = total - correct;
   const shareUrl = `${SITE.url}${sharePath}?score=${correct}-${total}`;
 
   async function share() {
     const trackLines = trackRows.map((row) => `${row.title}: ${row.correct}/${row.total}`).join("\n");
-    const text = [`Marvel Guide · ${rank.title}`, `${correct} of ${total}`, trackLines, shareUrl]
+    const text = [`Marvel Guide: ${rank.title}`, `${correct} of ${total}`, trackLines, shareUrl]
       .filter(Boolean)
       .join("\n");
     setShareText("");
@@ -316,7 +316,7 @@ function Results({
         return;
       } catch (error) {
         if (error instanceof DOMException && error.name === "AbortError") {
-          setShareNote("Share closed. Tap again, or copy the text below.");
+          setShareNote("Nothing was shared. You can copy the text below.");
           setShareText(text);
           return;
         }
@@ -325,16 +325,14 @@ function Results({
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);
-      setShareNote("Copied — paste it anywhere. The link carries your score, not the answers.");
+      setShareNote("Copied. Paste it anywhere.");
     } catch {
       setShareNote("Copy this:");
       setShareText(text);
     }
   }
 
-  const watcherPrompt = `Give me a five-minute recap before Avengers: Doomsday covering ${
-    weakNames.length ? weakNames.join(", ") : "the MCU stories that lead into the movie"
-  }. No Doomsday plot spoilers.`;
+  const watcherPrompt = `Give me a short recap of ${weakNames.length ? weakNames.join(" and ") : "the story so far"}, so I'm ready for Secret Wars.`;
 
   return (
     <div className="q-results">
@@ -349,7 +347,7 @@ function Results({
         {missed > 0 && (
           <p>
             {missed === 1 ? "Your miss is" : `Your ${missed} misses are`} saved in{" "}
-            <Link href="/quizzes/review">Mistake review</Link>.
+            <Link href="/quizzes/review">Try again</Link>.
           </p>
         )}
         {trackRows.length > 0 && (
@@ -366,20 +364,20 @@ function Results({
         )}
         {bonusPlayed && bonus && (
           <p>
-            Comics bonus: {bonusCorrect} of {bonus.length}. It stays off the main score.
+            Comics bonus: {bonusCorrect} of {bonus.length}.
           </p>
         )}
         <div className="q-actions">
           {next && (
             <Link className="btn red" href={next.href}>
-              {next.href === "/quizzes" ? "Quiz hub" : `Next: ${next.title}`}
+              {next.href === "/quizzes" ? "All quizzes" : `Next: ${next.title}`}
             </Link>
           )}
           <button type="button" className="btn" onClick={share} aria-describedby="q-share-note">
             {copied ? "Copied ✓" : "Share score"}
           </button>
           <button type="button" className="btn" onClick={onRetake}>
-            Retake
+            Play again
           </button>
           <button
             type="button"
@@ -395,7 +393,7 @@ function Results({
           )}
           {recs.length === 0 && missed > 0 && (
             <Link className="btn" href="/guide/watch">
-              Watch guide
+              What to watch
             </Link>
           )}
         </div>
@@ -414,11 +412,10 @@ function Results({
       </article>
       {recs.length > 0 && (
         <div>
-          <h3 className="h3">Your Doomsday rewatch</h3>
+          <h3 className="h3">Worth another look</h3>
           <div className="grid g3">
             {recs.map((rec) => (
               <Link key={rec.href + rec.trackId} href={rec.href} className="nc quiz-card">
-                <small className="d">Rewatch</small>
                 <h3>{rec.title}</h3>
                 <p>{rec.why}</p>
               </Link>

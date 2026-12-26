@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
-import { Icon } from "@/components/Icon";
+import { SectionHead } from "@/components/ui";
 import { LINKS } from "@/content";
-import { Reveal } from "@/components/Reveal";
+import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Official links",
-  description:
-    "Official Marvel links: Doomsday and Secret Wars on Marvel.com, the trailer, tickets, Disney+ and TMDB.",
+  title: "Official Marvel Links: Trailer, Tickets and Disney+",
+  description: "Official pages for Avengers: Doomsday and Secret Wars, the trailer, tickets, and where to watch on Disney+.",
   path: "/links",
 });
 
@@ -16,31 +14,16 @@ export default function LinksPage() {
     <main>
       <section id="official">
         <div className="wrap">
-          <Reveal />
-          <span className="kicker rv">
-            <Icon name="star" />
-            Straight from the source
-          </span>
-          <h1 className="h2 rv">
-            Official <span className="r">links</span>
-          </h1>
-          <p className="lede rv">Everything you need, in one place.</p>
-          <div className="grid g3">
+          <SectionHead title="Official" accent="links" lede="Straight to Marvel, tickets, and where to watch." />
+          <div className="links3">
             {LINKS.map((l, i) => (
-              <a key={l.u} className="lc rv" id={`link-${i}`} href={l.u} target="_blank" rel="noopener noreferrer">
-                <span className="ib">
-                  <Icon name={l.i} />
-                </span>
-                <small>{l.k}</small>
+              <a key={l.u} className="go" id={`link-${i}`} href={l.u} target="_blank" rel="noopener noreferrer">
                 <b>{l.b}</b>
                 <span>{l.s}</span>
-                <span className="u">
-                  Open <Icon name="external-link" />
-                </span>
+                <span>{l.k}</span>
               </a>
             ))}
           </div>
-          <p className="disclaimer rv">Unofficial fan project. Not affiliated with Marvel or Disney.</p>
         </div>
       </section>
     </main>

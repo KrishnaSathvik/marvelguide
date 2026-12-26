@@ -4,10 +4,10 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Marvel Guide",
     short_name: "Marvel Guide",
-    description: "Avengers: Doomsday watch guide and the MCU explained. Unofficial fan project.",
+    description: "A simple fan guide to Avengers: Doomsday, Secret Wars and the MCU.",
     start_url: "/",
     display: "standalone",
-    background_color: "#f5efe2",
+    background_color: "#f6f1e6",
     theme_color: "#111111",
     icons: [
       { src: "/android-chrome-192x192.png", sizes: "192x192", type: "image/png" },

@@ -9,7 +9,7 @@ import { useSearchReveal } from "@/lib/search-events";
 const FANDANGO = "https://www.fandango.com/avengersdoomsday";
 const PCOL: Record<number, string> = { 1: C.red, 2: C.orange, 3: C.gold, 4: C.teal, 5: C.blue, 6: C.purple };
 const CHIPS: [string, string][] = [
-  ["all", "All 40"],
+  ["all", "All"],
   ["inf", "Infinity Saga"],
   ["mul", "Multiverse Saga"],
   ...[1, 2, 3, 4, 5, 6].map((n): [string, string] => [String(n), "Phase " + n]),
@@ -25,7 +25,7 @@ export function FilmsGrid() {
   const shown = FILMS.filter((x) => match(f, x.ph)).length;
   return (
     <>
-      <div className="ftools rv">
+      <div className="ftools">
         <div className="fbar" style={{ marginTop: 0 }} role="group" aria-label="Filter films">
           {CHIPS.map(([k, label]) => (
             <button
@@ -69,19 +69,19 @@ export function FilmsGrid() {
             <article
               key={film.id}
               id={film.id}
-              className={film.up ? "box sc fm rv up" : "box sc fm rv"}
+              className={film.up ? "box sc fm up" : "box sc fm"}
               data-hide={match(f, film.ph) ? undefined : ""}
             >
               <Art
                 artKey={film.id}
                 alt={`${film.n} poster`}
-                label="Poster"
+                label=""
                 icon="film"
                 color={PCOL[film.ph]}
                 sizes="(max-width: 640px) 40vw, 240px"
               />
               <div className="sct">
-                <h4>{film.n}</h4>
+                <h2>{film.n}</h2>
                 <div className="scm">
                   <span className="sub" style={{ margin: 0 }}>
                     {film.y} · Phase {film.ph}
@@ -101,19 +101,6 @@ export function FilmsGrid() {
         })}
       </div>
       {shown === 0 && <p className="empty">No films match that filter.</p>}
-      <p
-        className="rv"
-        style={{
-          marginTop: 18,
-          fontFamily: "var(--label)",
-          fontSize: 13,
-          letterSpacing: ".06em",
-          textTransform: "uppercase",
-          color: "var(--mute)",
-        }}
-      >
-        ★ = major team-up or saga milestone · release order per Marvel Studios
-      </p>
     </>
   );
 }

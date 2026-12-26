@@ -3,42 +3,42 @@
   "i": "film",
   "k": "Marvel.com",
   "b": "Avengers: Doomsday",
-  "s": "The official film page: synopsis, cast and release info.",
+  "s": "Marvel's page for the movie.",
   "u": "https://www.marvel.com/movies/avengers-doomsday"
  },
  {
   "i": "crown",
   "k": "Marvel.com",
   "b": "Avengers: Secret Wars",
-  "s": "The official sequel page. Marvel still lists December 17, 2027.",
+  "s": "Marvel's page for the next one, out December 17, 2027.",
   "u": "https://www.marvel.com/movies/avengers-secret-wars"
  },
  {
   "i": "play",
   "k": "YouTube",
   "b": "Official trailer",
-  "s": "The final trailer, on Marvel Entertainment's channel.",
+  "s": "The final Doomsday trailer.",
   "u": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
  },
  {
   "i": "ticket",
   "k": "Fandango",
   "b": "Get tickets",
-  "s": "Showtimes and tickets while Doomsday is in theaters.",
+  "s": "Showtimes near you.",
   "u": "https://www.fandango.com/avengersdoomsday"
  },
  {
   "i": "tv",
   "k": "Disney+",
   "b": "Stream the MCU",
-  "s": "Every watch-list title, in the “Countdown to Avengers: Doomsday” collection.",
+  "s": "Marvel movies and shows on Disney+.",
   "u": "https://www.disneyplus.com/brand/marvel"
  },
  {
   "i": "library",
   "k": "TMDB",
   "b": "The Movie Database",
-  "s": "Where this site's posters, stills and cast lists come from. This product uses the TMDB API but is not endorsed or certified by TMDB.",
+  "s": "Where our posters and cast lists come from. This product uses the TMDB API but is not endorsed or certified by TMDB.",
   "u": "https://www.themoviedb.org/"
  }
 ]

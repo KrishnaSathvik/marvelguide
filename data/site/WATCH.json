@@ -6,7 +6,7 @@
   "t": "Film",
   "m": 104,
   "lane": "blue",
-  "why": "Where it started for Xavier, Magneto, Cyclops and Mystique. Their split over how mutants should live alongside humans is the core of a relationship Doomsday brings back.",
+  "why": "Where it started for Professor X, Magneto, Cyclops and Mystique. Their old argument matters again in Doomsday.",
   "ch": [
    "Professor X",
    "Magneto",
@@ -23,7 +23,7 @@
   "t": "Film",
   "m": 134,
   "lane": "blue",
-  "why": "Deepens the Xavier–Magneto rivalry and introduces Alan Cumming's Nightcrawler. If you only watch one legacy X-Men film, guides say make it this one.",
+  "why": "The best of the early X-Men films, and the first with Nightcrawler. If you only watch one, watch this.",
   "ch": [
    "Nightcrawler",
    "Professor X",
@@ -39,7 +39,7 @@
   "t": "Film",
   "m": 124,
   "lane": "gold",
-  "why": "Steve Rogers' origin and his story with Peggy Carter. Chris Evans and Hayley Atwell are both confirmed to return.",
+  "why": "How Steve Rogers became Captain America, and how he met Peggy Carter.",
   "ch": [
    "Steve Rogers",
    "Peggy Carter",
@@ -55,7 +55,7 @@
   "t": "Film",
   "m": 143,
   "lane": "gold",
-  "why": "The team assembles for the first time, and Thor and Loki clash on Earth. This is the original dynamic the new film builds against.",
+  "why": "The team comes together for the first time, and Thor faces Loki on Earth.",
   "ch": [
    "Thor",
    "Loki",
@@ -71,7 +71,7 @@
   "t": "Film",
   "m": 149,
   "lane": "gold",
-  "why": "The Russo brothers' previous Avengers event. Wakanda's battle and Thor's arc set up the heroes who are still standing.",
+  "why": "Thanos wins. It's the first half of the last big Avengers story, from the same directors as Doomsday.",
   "ch": [
    "Thor",
    "Bucky Barnes",
@@ -88,7 +88,7 @@
   "t": "Film",
   "m": 181,
   "lane": "gold",
-  "why": "Closes out the original team. Steve hands the shield to Sam and stays with Peggy. The Encore cut on Disney+ adds the new scenes that bridge that ending into Doomsday.",
+  "why": "How the first Avengers team ends. Steve gives the shield to Sam and stays with Peggy. The Encore cut on Disney+ adds scenes that lead into Doomsday.",
   "ch": [
    "Steve Rogers",
    "Sam Wilson",
@@ -105,7 +105,7 @@
   "t": "Series · 12 eps",
   "m": 570,
   "lane": "purple",
-  "why": "The only series on the official list. It explains how branching timelines work, and season 2's finale leaves Loki holding the multiverse together — the structure Doomsday threatens.",
+  "why": "Explains how timelines branch, and ends with Loki holding the whole multiverse together.",
   "ch": [
    "Loki"
   ],
@@ -119,7 +119,7 @@
   "t": "Film",
   "m": 132,
   "lane": "green",
-  "why": "The only full introduction to Simu Liu's Shang-Chi, who is confirmed for Doomsday.",
+  "why": "Meet Shang-Chi and the Ten Rings.",
   "ch": [
    "Shang-Chi"
   ],
@@ -133,7 +133,7 @@
   "t": "Film",
   "m": 148,
   "lane": "purple",
-  "why": "Proof that characters from other franchises' universes can cross into the MCU. Doomsday does the same thing on a much bigger scale.",
+  "why": "The first time heroes from other universes cross into the MCU.",
   "ch": [
    "Multiverse crossover"
   ],
@@ -147,7 +147,7 @@
   "t": "Film",
   "m": 161,
   "lane": "green",
-  "why": "Shuri takes up the Black Panther mantle, M'Baku steps up, and Namor's undersea kingdom of Talokan is revealed. All three characters are confirmed.",
+  "why": "Shuri becomes Black Panther, and Namor's undersea kingdom of Talokan appears.",
   "ch": [
    "Shuri",
    "M'Baku",
@@ -178,7 +178,7 @@
   "t": "Film",
   "m": 128,
   "lane": "blue",
-  "why": "The bridge between the Fox-era universe and the MCU, and where Channing Tatum finally plays Gambit, a role he returns to in Doomsday.",
+  "why": "Links the old X-Men films to the MCU, and gives Channing Tatum his turn as Gambit.",
   "ch": [
    "Gambit",
    "Multiverse crossover"
@@ -193,7 +193,7 @@
   "t": "Film",
   "m": 126,
   "lane": "purple",
-  "why": "The MCU's big look at the wider multiverse, and the film that explains incursions: two universes colliding, with one destroyed.",
+  "why": "Explains incursions: what happens when two universes collide.",
   "ch": [
    "Incursions"
   ],
@@ -207,7 +207,7 @@
   "t": "Film",
   "m": 127,
   "lane": "green",
-  "why": "Yelena, Bucky, Red Guardian, U.S. Agent, Ghost and Sentry form a team, and by the end they're publicly branded the New Avengers.",
+  "why": "Yelena, Bucky, Red Guardian, U.S. Agent, Ghost and Sentry become the New Avengers.",
   "ch": [
    "Yelena",
    "Bucky",
@@ -226,7 +226,7 @@
   "t": "Film",
   "m": 115,
   "lane": "orange",
-  "why": "Meet Reed, Sue, Johnny and Ben in their own retro-future universe. The mid-credits scene was the MCU's first tease of Doctor Doom.",
+  "why": "Meet Reed, Sue, Johnny and Ben on their own Earth, and see Doctor Doom for the first time.",
   "ch": [
    "Reed",
    "Sue",
@@ -244,7 +244,7 @@
   "t": "Film",
   "m": null,
   "lane": "green",
-  "why": "The last MCU movie before Doomsday. Kevin Feige has said it takes place before Doomsday, and Yelena appears in it. Not on Disney+'s list.",
+  "why": "The last MCU movie before Doomsday.",
   "ch": [
    "Yelena"
   ],
@@ -258,7 +258,7 @@
   "t": "Film",
   "m": 134,
   "lane": "green",
-  "why": "Introduces Yelena and Red Guardian, both confirmed, and their family history with Natasha. Makes Thunderbolts* hit harder.",
+  "why": "Meet Yelena and Red Guardian, and their family history with Natasha.",
   "ch": [
    "Yelena",
    "Red Guardian"
@@ -290,7 +290,7 @@
   "t": "Film",
   "m": 125,
   "lane": "green",
-  "why": "The latest look at Scott Lang and the grown-up Cassie (Kathryn Newton), both confirmed for Doomsday.",
+  "why": "The latest on Scott Lang and his grown-up daughter, Cassie.",
   "ch": [
    "Scott Lang",
    "Cassie Lang"
@@ -305,7 +305,7 @@
   "t": "Series · 8 eps",
   "m": null,
   "lane": "purple",
-  "why": "The final chapter of the WandaVision trilogy. Stay for the second post-credits scene in episode 8: Doom wakes Wanda and says her power will be his.",
+  "why": "Vision's story after WandaVision. Stay to the end: Doom wakes Wanda.",
   "ch": [
    "Vision",
    "Tommy",
@@ -322,7 +322,7 @@
   "t": "Film",
   "m": 105,
   "lane": "blue",
-  "why": "Worth it for the mid-credits scene, which brought Kelsey Grammer's Beast into the MCU as an early sign the X-Men were coming.",
+  "why": "Stay for the credits scene, which brings in Kelsey Grammer's Beast.",
   "ch": [
    "Beast"
   ],
@@ -336,7 +336,7 @@
   "t": "Film · extended",
   "m": null,
   "lane": "gold",
-  "why": "The same movie, plus new scenes: Loki at Steve and Peggy's door, Doom collecting Banner, and the TVA watching thousands of incursions, including Earth-1127.",
+  "why": "Endgame with new scenes: Loki visits Steve and Peggy, and Doom comes for Banner.",
   "ch": [
    "Steve Rogers",
    "Peggy Carter",
@@ -353,7 +353,7 @@
   "t": "Film",
   "m": null,
   "lane": "gold",
-  "why": "In theaters now. It opened December 16 internationally and December 18, 2026 in the US. This is the Avengers film Secret Wars continues. Marvel has not posted a Disney+ date.",
+  "why": "In theaters now. Secret Wars picks up where it ends.",
   "ch": [
    "Doctor Doom",
    "In theaters"

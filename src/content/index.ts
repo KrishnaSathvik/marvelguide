@@ -169,25 +169,38 @@ import FAQ_ from "@data/site/FAQ.json";
 import LINKS_ from "@data/site/LINKS.json";
 import NEWS_ from "@data/site/NEWS.json";
 
-/** A paragraph, or a labelled paragraph with an optional certainty tag ("What it means: … [Theory]"). */
-export type NewsPara = string | { label: string; text: string; tag?: string };
+export type NewsTag = "Confirmed" | "Report" | "Rumor" | "Fan theory" | "Not true";
+export type NewsImage = { src: string; alt: string; w: number; h: number };
 export type NewsItem = {
   id: string;
-  section: "latest" | "secretwars" | "trailer" | "visionquest" | "encore" | "crisis" | "rumors" | "debunked" | "release";
-  /** Dateline label, e.g. "The Hollywood Reporter" or "Release plan". Cards carry no dates (owner's call). */
-  source: string;
-  tag: "Official" | "Canon" | "Confirmed" | "Report" | "Unconfirmed" | "Rumor" | "Theory" | "Debunked";
+  /** "2026-12-25", or "2026-12" when only the month is known. */
+  date?: string;
+  /** Shown instead of a date when none is known, e.g. "Before the movie". */
+  when?: string;
+  tag: NewsTag;
   title: string;
-  body: NewsPara[];
-  spoiler?: NewsPara[];
-  spoilerList?: string[];
-  /** Cropped profile headers, shown with the spoiler text. */
-  images?: { src: string; alt: string; w: number; h: number }[];
+  body: string[];
+  /** Hidden until the reader presses "Show spoiler". */
+  spoiler?: string[];
+  /** Pictures anyone can see. */
+  images?: NewsImage[];
+  /** Pictures that stay with the spoiler text. */
+  spoilerImages?: NewsImage[];
+  /** The top story: full width. */
   big?: boolean;
   links: { name: string; url: string }[];
 };
+/** Newest first, in the order of the file. */
 export const NEWS = NEWS_ as NewsItem[];
 
 export type FaqItem = { g: string; q: string; a: string; sp?: number | boolean };
 export const FAQ = FAQ_ as FaqItem[];
 export const LINKS = LINKS_ as { i: string; k: string; b: string; s: string; u: string }[];
+
+const MONTHS = "January February March April May June July August September October November December".split(" ");
+/** "December 25, 2026", "December 2026", or the plain label. */
+export function newsDate(n: NewsItem): string {
+  if (!n.date) return n.when ?? "";
+  const [y, m, d] = n.date.split("-").map(Number);
+  return d ? `${MONTHS[m - 1]} ${d}, ${y}` : `${MONTHS[m - 1]} ${y}`;
+}

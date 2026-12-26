@@ -1,46 +1,60 @@
 import GROUPS from "@data/site/GROUPS.json";
 
-/** Header tabs. `short` is used on tablets and phones so the header never wraps. Posters, FAQ, and links sit under More. */
+/** Header tabs. Posters, FAQ and links sit under More on a computer, and in the menu on a phone. */
 export const TABS = [
-  { href: "/", label: "Home", short: "Home", homeOnly: true },
-  { href: "/guide/story", label: "Doomsday", short: "Doom" },
-  { href: "/secret-wars", label: "Secret Wars", short: "Wars" },
-  { href: "/mcu/basics/what-is-the-mcu", label: "MCU Explained", short: "MCU" },
-  { href: "/quizzes", label: "Quiz", short: "Quiz" },
-  { href: "/news", label: "News", short: "News" },
+  { href: "/", label: "Home" },
+  { href: "/guide/story", label: "Doomsday" },
+  { href: "/secret-wars", label: "Secret Wars" },
+  { href: "/mcu/basics/what-is-the-mcu", label: "MCU Explained" },
+  { href: "/quizzes", label: "Quiz" },
+  { href: "/news", label: "News" },
 ] as const;
 
 export const MORE_LINKS = [
   { href: "/posters", label: "Posters" },
   { href: "/faq", label: "FAQ" },
-  { href: "/links", label: "Links" },
-] as const;
-
-/** Pages that belong to Doomsday after the five guide steps. Credits live on Explained. */
-export const DOOMSDAY_EXTRA = [
-  { href: "/doomsday/explained", label: "Explained" },
-  { href: "/doomsday/fates", label: "Who's left" },
-  { href: "/doomsday/reviews", label: "Reviews" },
+  { href: "/links", label: "Official links" },
+  { href: "/privacy", label: "Privacy" },
 ] as const;
 
 export const GUIDE_STEPS = [
-  { slug: "story", legacyId: "story", label: "Story", title: "The story so far" },
-  { slug: "watch", legacyId: "watch", label: "Watch", title: "What to watch" },
-  { slug: "universes", legacyId: "universes", label: "Universes", title: "The 3 universes" },
-  { slug: "characters", legacyId: "roster", label: "Characters", title: "The players" },
-  { slug: "doom", legacyId: "doom", label: "Motive", title: "What does Doom want?" },
+  { slug: "story", legacyId: "story", label: "Story so far", title: "The story so far" },
+  { slug: "watch", legacyId: "watch", label: "Watch list", title: "What to watch" },
+  { slug: "universes", legacyId: "universes", label: "Universes", title: "The three universes" },
+  { slug: "characters", legacyId: "roster", label: "Characters", title: "Characters" },
+  { slug: "doom", legacyId: "doom", label: "Why Doom did it", title: "Why Doom did it" },
 ] as const;
 
-/** Numbered Doomsday flow used by the sub-nav and step crumbs. */
-export const DOOMSDAY_FLOW = [
-  ...GUIDE_STEPS.map((step) => ({ href: `/guide/${step.slug}`, label: step.label })),
-  ...DOOMSDAY_EXTRA,
-] as const;
+export type FlowItem = { href: string; label: string; title: string };
 
-export const doomsdayStepLabel = (href: string) => {
+/** Safe to read before the movie. */
+export const BEFORE_MOVIE: FlowItem[] = GUIDE_STEPS.filter((step) => step.slug !== "doom").map((step) => ({
+  href: `/guide/${step.slug}`,
+  label: step.label,
+  title: step.title,
+}));
+
+/** These give the movie away. Credits scenes live on the ending page. */
+export const AFTER_MOVIE: FlowItem[] = [
+  { href: "/doomsday/explained", label: "Ending", title: "The ending explained" },
+  { href: "/guide/doom", label: "Why Doom did it", title: "Why Doom did it" },
+  { href: "/doomsday/fates", label: "Who's left", title: "Who's left" },
+  { href: "/doomsday/reviews", label: "Reviews", title: "Reviews and box office" },
+];
+
+/** Doomsday pages in reading order, used by the section bar and the Back / Next links. */
+export const DOOMSDAY_FLOW: FlowItem[] = [...BEFORE_MOVIE, ...AFTER_MOVIE];
+
+/** Back and Next for a Doomsday page. The first page goes back to Home, the last goes on to Secret Wars. */
+export function doomsdayNeighbors(href: string) {
   const i = DOOMSDAY_FLOW.findIndex((item) => item.href === href);
-  return i >= 0 ? `Step ${i + 1} of ${DOOMSDAY_FLOW.length}` : "Doomsday";
-};
+  const prev = DOOMSDAY_FLOW[i - 1];
+  const next = DOOMSDAY_FLOW[i + 1];
+  return {
+    prev: prev ? { href: prev.href, title: prev.title } : { href: "/", title: "Home" },
+    next: next ? { href: next.href, title: next.title } : { href: "/secret-wars", title: "Secret Wars" },
+  };
+}
 
 export type GuideStep = (typeof GUIDE_STEPS)[number];
 
@@ -71,7 +85,6 @@ const CHAPTER_SLUG: Record<string, string> = {
   "e-tech": "tech",
   "e-map": "connection-map",
   "e-orders": "watch-orders",
-  "e-road": "road-to-doomsday",
 };
 
 export type McuChapter = { slug: string; legacyId: string; title: string };
@@ -137,6 +150,7 @@ export function legacyHashTarget(hash: string): string | null | undefined {
     official: "/links",
     edit: null,
     theories: "/guide/doom",
+    "e-road": "/secret-wars",
   };
   if (id in fixed) return fixed[id];
   const step = GUIDE_STEPS.find((s) => s.legacyId === id);

@@ -1,39 +1,31 @@
 import type { MetadataRoute } from "next";
-import { getArtMap } from "@/lib/art";
-import { doomPosterShots, posterPageCount, posterPageHref, posterShots } from "@/lib/posters";
 import { QUIZ_PAGES } from "@/lib/quiz/bank";
 import { GUIDE_STEPS, MCU_GROUPS } from "@/lib/routes";
 import { SITE } from "@/lib/seo";
 
-/** Content revision reflected in lastmod. Redirects are not listed. */
-const UPDATED = new Date("2026-12-18T23:00:00.000Z");
+/** When each part of the site last changed. Move a date forward when that part's words change, not on every deploy. */
+const CHANGED = {
+  release: "2026-12-26",
+  guide: "2026-12-26",
+  mcu: "2026-12-26",
+  posters: "2026-12-26",
+  quiz: "2026-12-26",
+} as const;
 
 /**
- * Every indexable page.
- * Left out on purpose: /guide, /mcu, and /mcu/[group] (they redirect),
- * /guide/theories (308 to /guide/doom), /doomsday/credits (308 to explained), /ask, /api, and /ingest.
+ * Every page worth finding in search, most important first. Left out on purpose: redirects, the chat,
+ * poster pages after the first (they hold only pictures), and quiz pages that change or depend on the visitor.
  */
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const posters = doomPosterShots(await getArtMap()).length + posterShots().length;
-  const paths = [
-    "/",
-    ...GUIDE_STEPS.map((s) => `/guide/${s.slug}`),
-    ...MCU_GROUPS.flatMap((g) => g.chapters.map((c) => `/mcu/${g.slug}/${c.slug}`)),
-    ...Array.from({ length: posterPageCount(posters) }, (_, i) => posterPageHref(i + 1)),
-    "/news",
-    "/quizzes",
-    ...QUIZ_PAGES.filter((page) => page.kind !== "review").map((page) => `/quizzes/${page.slug}`),
-    "/doomsday/quiz",
-    "/doomsday/predictions",
-    "/doomsday/explained",
-    "/doomsday/fates",
-    "/doomsday/reviews",
-    "/secret-wars",
-    "/faq",
-    "/links",
+export default function sitemap(): MetadataRoute.Sitemap {
+  const quizzes = QUIZ_PAGES.filter((page) => ["pack", "mix", "easy", "hard", "readiness", "daily"].includes(page.kind));
+  const groups: [keyof typeof CHANGED, string[]][] = [
+    ["release", ["", "/doomsday/explained", "/doomsday/fates", "/secret-wars", "/news", "/guide/doom", "/doomsday/reviews", "/faq"]],
+    ["guide", GUIDE_STEPS.filter((s) => s.slug !== "doom").map((s) => `/guide/${s.slug}`)],
+    ["quiz", ["/quizzes", "/doomsday/quiz", "/doomsday/predictions", ...quizzes.map((page) => `/quizzes/${page.slug}`)]],
+    ["mcu", MCU_GROUPS.flatMap((g) => g.chapters.map((c) => `/mcu/${g.slug}/${c.slug}`))],
+    ["posters", ["/posters", "/links", "/privacy"]],
   ];
-  return paths.map((p) => ({
-    url: `${SITE.url}${p === "/" ? "" : p}`,
-    lastModified: UPDATED,
-  }));
+  return groups.flatMap(([part, paths]) =>
+    paths.map((path) => ({ url: `${SITE.url}${path}`, lastModified: new Date(`${CHANGED[part]}T00:00:00.000Z`) })),
+  );
 }

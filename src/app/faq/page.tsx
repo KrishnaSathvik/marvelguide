@@ -2,16 +2,15 @@ import type { Metadata } from "next";
 import { pageMeta, jsonLd } from "@/lib/seo";
 import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
-import { Icon } from "@/components/Icon";
 import { Spoiler } from "@/components/Spoiler";
 import { FAQ } from "@/content";
 import { faqParts, faqPlain, isFaqLink, type FaqPart } from "@/lib/faq";
-import { Reveal } from "@/components/Reveal";
+import { SectionHead } from "@/components/ui";
 
 export const metadata: Metadata = pageMeta({
-  title: "Avengers: Doomsday FAQ",
+  title: "Avengers: Doomsday Questions, Answered",
   description:
-    "Answers about Avengers: Doomsday and the road to Secret Wars.",
+    "Who dies in Avengers: Doomsday? How many credits scenes are there? When is Secret Wars? Short answers to what fans ask most.",
   path: "/faq",
 });
 
@@ -61,17 +60,11 @@ export default function FaqPage() {
       <script type="application/ld+json">{jsonLd(faqSchema)}</script>
       <section id="faq">
         <div className="wrap">
-          <Reveal />
-          <span className="kicker rv">
-            <Icon name="circle-help" />
-            <em style={{ color: "#fff" }}>Fan questions</em>
-          </span>
-          <h1 className="h2 rv">
-            Your questions, <span className="r">answered</span>
-          </h1>
-          <p className="lede rv">
-            Doomsday is out. These are the questions people are asking now, including what the film left for Secret Wars.
-          </p>
+          <SectionHead
+            title="Your questions,"
+            accent="answered"
+            lede="Short answers to what fans ask most. The ones that give Doomsday away stay hidden until you press Show answer."
+          />
           <div id="qas">
             <FaqAnswers />
           </div>
@@ -85,15 +78,12 @@ function FaqAnswers() {
   const seen = new Set<string>();
   return groups.map((g) => (
     <Fragment key={g}>
-      <h2 className="qg rv">{g}</h2>
+      <h2 className="h3">{g}</h2>
       <div className="grid g2">
         {FAQ.map((q, i) =>
           q.g !== g ? null : (
-            <article key={q.q} className="qa rv" id={`faq-${i + 1}`}>
-              <h3 className="qh">
-                <Icon name="circle-help" />
-                <span>{q.q}</span>
-              </h3>
+            <article key={q.q} className="qa" id={`faq-${i + 1}`}>
+              <h3 className="qh">{q.q}</h3>
               <Answer q={q} seen={seen} />
             </article>
           ),
@@ -104,7 +94,7 @@ function FaqAnswers() {
 }
 
 /**
- * Spoiler answers stay blurred. Their links sit under the spoiler so a link is not nested inside the reveal button.
+ * Spoiler answers wait behind a button. Their links sit under it.
  * A destination already linked higher on the page is left out.
  */
 function Answer({ q, seen }: { q: (typeof FAQ)[number]; seen: Set<string> }) {
@@ -119,7 +109,7 @@ function Answer({ q, seen }: { q: (typeof FAQ)[number]; seen: Set<string> }) {
   const links = parts.filter(isFaqLink).filter((part) => firstTime(seen, part.href));
   return (
     <>
-      <Spoiler kind="doomsday" style={{ margin: "14px 18px 16px" }}>
+      <Spoiler label="Show answer" style={{ margin: "4px 18px 16px" }}>
         <p style={{ padding: 0 }}>{faqPlain(q.a)}</p>
       </Spoiler>
       {links.length > 0 && (

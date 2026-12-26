@@ -1,33 +1,31 @@
 import type { Metadata } from "next";
 import { FateBoard } from "@/components/release/FateBoard";
-import { Reveal } from "@/components/Reveal";
+import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
-import { doomsdayStepLabel } from "@/lib/routes";
+import { FATES } from "@/content/release";
+import { doomsdayNeighbors } from "@/lib/routes";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Who Dies in Avengers: Doomsday?",
-  description:
-    "Where the Avengers: Doomsday characters ended up: survived, captured, unknown, or gone. A death here does not decide Secret Wars.",
+  title: "Who Dies in Avengers: Doomsday? Every Character's Fate",
+  description: `Who lives, who dies and who Doom takes in Avengers: Doomsday. All ${FATES.length} characters, with a photo and a short answer for each.`,
   path: "/doomsday/fates",
 });
 
 export default function FatesPage() {
   return (
     <main>
+      <SpoilerNote />
       <section>
         <div className="wrap">
-          <Reveal />
-          <Crumb href="/guide/characters" parent="Doomsday" label={doomsdayStepLabel("/doomsday/fates")} path="/doomsday/fates" />
+          <Crumb href="/guide/story" parent="Doomsday" label="Who's left" path="/doomsday/fates" />
           <SectionHead
-            icon="users"
-            kicker="After the film"
-            title="Where is"
-            accent="everyone now?"
-            lede="Who lived, who died, and who the movie never comes back to. Dying here does not mean they're out of Secret Wars."
+            title="Who's"
+            accent="left?"
+            lede="Where everyone ends up after Doomsday. Only Doom is named for Secret Wars so far, and dying here doesn't rule anyone out."
           />
           <FateBoard />
-          <Pager prev={{ href: "/doomsday/explained", title: "Ending explained" }} next={{ href: "/doomsday/reviews", title: "Reviews" }} />
+          <Pager {...doomsdayNeighbors("/doomsday/fates")} />
         </div>
       </section>
     </main>

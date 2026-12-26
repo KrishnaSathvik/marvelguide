@@ -67,6 +67,6 @@ export function maskSearchItem<T extends Maskable>(item: T, prefs: SpoilerPrefs)
   return {
     ...item,
     title: item.safeTitle ?? (comics ? "Comic spoiler" : "Doomsday spoiler"),
-    text: comics ? "Hidden while comic spoilers are off." : "Hidden while Doomsday spoilers are off.",
+    text: comics ? "Comic spoilers" : "Doomsday spoilers",
   };
 }

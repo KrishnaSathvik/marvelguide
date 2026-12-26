@@ -4,7 +4,7 @@
   "editorialNote": "Original wording, not copied quiz collections. Film/show/issue titles are primary work references; web links are direct or general background, not individual verification for every item. Review source-specific facts, spoiler labels and catalog IDs before publishing. No unreleased movie plot answers. Predictions are separate, unscored until reviewed.",
   "questionCount": 130,
   "challengeCount": 12,
-  "predictionCount": 5,
+  "predictionCount": 0,
   "packs": [
     {
       "id": "infinity-saga",
@@ -2834,7 +2834,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Valentina publicly rebrands the group as the New Avengers.",
+      "explanation": "Valentina presents the group to the world as the New Avengers.",
       "sourceTitle": "Thunderbolts*",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3389,7 +3389,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "easy",
-      "question": "Who plays Victor von Doom in the announced cast?",
+      "question": "Who plays Victor von Doom?",
       "options": [
         {
           "id": "A",
@@ -3409,7 +3409,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Disney officially identifies Robert Downey Jr. as Victor von Doom.",
+      "explanation": "Robert Downey Jr. plays Victor von Doom.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3426,7 +3426,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "easy",
-      "question": "Which directing duo returns for Doomsday?",
+      "question": "Who directed Doomsday?",
       "options": [
         {
           "id": "A",
@@ -3446,7 +3446,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "The Russo brothers direct the film.",
+      "explanation": "The Russo brothers directed it.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3463,7 +3463,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "medium",
-      "question": "Who is officially announced as Steve Rogers?",
+      "question": "Who plays Steve Rogers?",
       "options": [
         {
           "id": "A",
@@ -3483,7 +3483,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Disney lists Evans as Steve Rogers.",
+      "explanation": "Chris Evans plays Steve Rogers.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3500,7 +3500,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "medium",
-      "question": "Who is listed as Sam Wilson in the announced cast?",
+      "question": "Who plays Sam Wilson?",
       "options": [
         {
           "id": "A",
@@ -3520,7 +3520,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Mackie returns as Sam Wilson.",
+      "explanation": "Anthony Mackie plays Sam Wilson.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3537,7 +3537,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "medium",
-      "question": "Who returns as Scott Lang?",
+      "question": "Who plays Scott Lang?",
       "options": [
         {
           "id": "A",
@@ -3557,7 +3557,7 @@
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Rudd reprises Scott Lang.",
+      "explanation": "Paul Rudd plays Scott Lang.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3574,7 +3574,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "medium",
-      "question": "Which actor is announced as Gambit?",
+      "question": "Who plays Gambit?",
       "options": [
         {
           "id": "A",
@@ -3594,7 +3594,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Tatum is listed among the returning Marvel actors.",
+      "explanation": "Channing Tatum plays Gambit.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3611,7 +3611,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "medium",
-      "question": "Which actor returns as Cyclops in the announced cast?",
+      "question": "Who plays Cyclops?",
       "options": [
         {
           "id": "A",
@@ -3631,7 +3631,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Marsden reprises the classic Cyclops role.",
+      "explanation": "James Marsden has played Cyclops since the first X-Men film.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3648,7 +3648,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "medium",
-      "question": "Which actor is announced as Beast?",
+      "question": "Who plays Beast?",
       "options": [
         {
           "id": "A",
@@ -3668,7 +3668,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Grammer returns as Hank McCoy, also called Beast.",
+      "explanation": "Kelsey Grammer plays Hank McCoy, also called Beast.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3685,7 +3685,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "medium",
-      "question": "Which actress is announced as Mystique?",
+      "question": "Who plays Mystique?",
       "options": [
         {
           "id": "A",
@@ -3705,7 +3705,7 @@
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Romijn returns as Mystique.",
+      "explanation": "Rebecca Romijn plays Mystique.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -3722,7 +3722,7 @@
       "pack": "doomsday-confirmed",
       "continuity": "Official pre-release information",
       "difficulty": "medium",
-      "question": "Which actor is announced as Joaquin Torres?",
+      "question": "Who plays Joaquin Torres, the new Falcon?",
       "options": [
         {
           "id": "A",
@@ -3742,7 +3742,7 @@
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Ramirez plays Joaquin Torres, the new Falcon.",
+      "explanation": "Danny Ramirez plays Joaquin Torres.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
@@ -4481,7 +4481,7 @@
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Earth-616 traditionally denotes Marvel's primary comics continuity.",
+      "explanation": "Earth-616 is the main Marvel Comics universe.",
       "sourceTitle": "Marvel Comics",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -4960,7 +4960,7 @@
     {
       "id": "match-02",
       "type": "matching",
-      "prompt": "Match the announced returning X-Men actor to the character.",
+      "prompt": "Match each X-Men actor to their character.",
       "pairs": [
         {
           "left": "Patrick Stewart",
@@ -4979,7 +4979,7 @@
           "right": "Beast"
         }
       ],
-      "explanation": "All four are listed in the official Doomsday cast guide.",
+      "explanation": "All four are in Doomsday.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters"
@@ -4990,7 +4990,7 @@
     {
       "id": "match-03",
       "type": "matching",
-      "prompt": "Match the MCU Infinity Stone to its original story container or form.",
+      "prompt": "Match each Infinity Stone to what holds it.",
       "pairs": [
         {
           "left": "Space Stone",
@@ -5009,7 +5009,7 @@
           "right": "Eye of Agamotto"
         }
       ],
-      "explanation": "These are the forms or containers seen in the Infinity Saga.",
+      "explanation": "These are the objects that carry each stone in the movies.",
       "sourceTitle": "Infinity Saga",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -5020,7 +5020,7 @@
     {
       "id": "clue-01",
       "type": "progressive_clues",
-      "prompt": "Identify the character.",
+      "prompt": "Who am I?",
       "clues": [
         "I am a scientist.",
         "I come from Earth-828 in First Steps.",
@@ -5041,7 +5041,7 @@
     {
       "id": "clue-02",
       "type": "progressive_clues",
-      "prompt": "Identify the character.",
+      "prompt": "Who am I?",
       "clues": [
         "I have appeared in multiple MCU stories.",
         "I work with the TVA.",
@@ -5062,7 +5062,7 @@
     {
       "id": "clue-03",
       "type": "progressive_clues",
-      "prompt": "Identify the character.",
+      "prompt": "Who am I?",
       "clues": [
         "My comics debut was in the 1960s.",
         "I combine technology and sorcery.",
@@ -5106,7 +5106,7 @@
     {
       "id": "select-02",
       "type": "multi_select",
-      "prompt": "Select all characters on Disney’s announced Doomsday X-Men list.",
+      "prompt": "Pick the X-Men who are in Doomsday.",
       "options": [
         "Cyclops",
         "Beast",
@@ -5118,7 +5118,7 @@
         "Beast",
         "Gambit"
       ],
-      "explanation": "Sentry is listed under the New Avengers.",
+      "explanation": "Sentry is with the New Avengers.",
       "sourceTitle": "Avengers: Doomsday",
       "referenceUrls": [
         "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters"
@@ -5140,53 +5140,7 @@
       "spoilerPolicy": "released-story"
     }
   ],
-  "predictionPolls": [
-    {
-      "id": "prediction-01",
-      "question": "Will the movie explicitly show Battleworld?",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "status": "unresolved"
-    },
-    {
-      "id": "prediction-02",
-      "question": "Will Doctor Doom and Reed Richards have a one-on-one confrontation?",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "status": "unresolved"
-    },
-    {
-      "id": "prediction-03",
-      "question": "Will the film end with a major unresolved multiverse crisis?",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "status": "unresolved"
-    },
-    {
-      "id": "prediction-04",
-      "question": "Will Loki and Thor share an on-screen scene?",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "status": "unresolved"
-    },
-    {
-      "id": "prediction-05",
-      "question": "Will a post-credit scene explicitly set up Avengers: Secret Wars?",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "status": "unresolved"
-    }
-  ],
+  "predictionPolls": [],
   "readiness": {
     "tracks": [
       {

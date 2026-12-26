@@ -1,7 +1,7 @@
 [
  {
-  "n": "Absolute beginner",
-  "s": "~8 films",
+  "n": "New to Marvel",
+  "s": "About 8 films",
   "c": "#e2231a",
   "p": "The greatest hits: Iron Man → The Avengers → The Winter Soldier → Guardians of the Galaxy → Infinity War → Endgame → No Way Home → Deadpool & Wolverine.",
   "id": "order-absolute-beginner"
@@ -15,9 +15,9 @@
  },
  {
   "n": "Chronological",
-  "s": "In-story time",
+  "s": "By story date",
   "c": "#1d64d8",
-  "p": "Follow the in-universe timeline: start with Captain America: The First Avenger (1940s) and Captain Marvel (1990s), then move forward.",
+  "p": "Follow the story's own dates. Start with Captain America: The First Avenger (1940s) and Captain Marvel (1990s), then move forward.",
   "id": "order-chronological"
  },
  {
@@ -28,14 +28,14 @@
   "id": "order-family-friendly"
  },
  {
-  "n": "Doomsday prep",
-  "s": "The shortcut",
+  "n": "Ready for Doomsday",
+  "s": "The short way",
   "c": "#6d43e8",
   "p": "Endgame → Loki S1–2 → No Way Home → Multiverse of Madness → Deadpool & Wolverine → Thunderbolts* → Fantastic Four → Doomsday.",
   "id": "order-doomsday-prep"
  },
  {
-  "n": "Ultimate completionist",
+  "n": "Watch it all",
   "s": "Everything",
   "c": "#111",
   "p": "Every film and series in timeline order, including the animated What If…? branches.",

@@ -1,12 +1,10 @@
 import Link from "next/link";
 import { Fragment, type CSSProperties, type ReactNode } from "react";
 import { Art } from "@/components/Art";
-import { Icon } from "@/components/Icon";
 import { Lead, Row, SectionHead, Tag } from "@/components/ui";
 import {
   C,
   EARTHS,
-  EIGHT,
   ENC,
   ORDERS,
   slug,
@@ -16,7 +14,6 @@ import {
   VROWS,
   type EncRow,
 } from "@/content";
-import { MCU_GROUPS } from "@/lib/routes";
 import { ConnectionMap, SacredTimeline } from "./Diagrams";
 import { Directory } from "./Directory";
 import { FilmsGrid } from "./FilmsGrid";
@@ -34,25 +31,22 @@ function EncRows({ rows }: { rows: EncRow[] }) {
           className="erow"
           media={
             <>
-              <Art fit="contain" artKey={`enc-${r.id}`} alt={r.sub ? `${r.title}: ${r.sub}` : r.title} label="Scene still" icon="film" color={C.red} />
+              <Art fit="contain" artKey={`enc-${r.id}`} alt={r.sub ? `${r.title}: ${r.sub}` : r.title} label={r.title} icon="film" color={C.red} />
               {r.swatch && <span className="swatch" style={{ background: r.swatch }} />}
               <span className="cyr">{r.badge}</span>
             </>
           }
         >
           <div className="etop">
-            <h3>{r.title}</h3>
+            <h2>{r.title}</h2>
             <Tag t={r.tag} />
           </div>
           {r.sub && (
-            <span className="w">
-              <Icon name="film" />
-              {r.sub}
-            </span>
+            <span className="w">{r.sub}</span>
           )}
           {r.blocks.map(([h, p]) => (
             <Fragment key={h}>
-              <h5>{h}</h5>
+              <h3 className="mini">{h}</h3>
               <p>{p}</p>
             </Fragment>
           ))}
@@ -65,7 +59,7 @@ function EncRows({ rows }: { rows: EncRow[] }) {
 
 function Why({ label, children }: { label: string; children: ReactNode }) {
   return (
-    <div className="why rv">
+    <div className="why">
       <b>{label}</b>
       {children}
     </div>
@@ -78,33 +72,30 @@ function Villains() {
   return (
     <>
       <EncRows rows={VROWS} />
-      <h3 className="h3 rv" style={{ marginTop: 46 }}>
-        <small>Editorial ranking</small>The threat index
-      </h3>
-      <div className="legend rv">
+      <h2 className="h3">
+        The most dangerous, ranked
+      </h2>
+      <div className="legend">
         <span>
           <i style={{ background: C.red }} />
-          Universal
+          Threatens everything
         </span>
         <span>
           <i style={{ background: C.purple }} />
-          Cosmic
+          Threatens planets
         </span>
         <span>
           <i style={{ background: C.orange }} />
-          Global
+          Threatens the world
         </span>
         <span>
           <i style={{ background: C.blue }} />
-          Street / personal
-        </span>
-        <span>
-          <Tag t="edit" />
+          Personal
         </span>
       </div>
       <div className="vlist">
         {VILLAINS.map((v, i) => (
-          <div key={v.id} className="vrow rv" id={v.id}>
+          <div key={v.id} className="vrow" id={v.id}>
             <span className="rk">{i + 1}</span>
             <div>
               <b>{v.n}</b>
@@ -153,7 +144,7 @@ function Power() {
         {TIERS.map(([name, sub, col, who], i) => (
           <div
             key={name}
-            className="tier rv"
+            className="tier"
             id={`tier-${6 - i}`}
             style={{ "--tc": col, transitionDelay: `${i * 0.06}s` } as CSSProperties}
           >
@@ -171,7 +162,6 @@ function Power() {
           </div>
         ))}
       </div>
-      <Why label="Editorial">Placement reflects feats shown on screen. Tiers overlap, and tech or artifacts can shift a matchup.</Why>
     </>
   );
 }
@@ -200,203 +190,111 @@ function Multiverse() {
   );
 }
 
-const caption: CSSProperties = {
-  marginTop: 14,
-  fontFamily: "var(--label)",
-  fontSize: 13,
-  letterSpacing: ".06em",
-  textTransform: "uppercase",
-  color: "var(--mute)",
-};
-
 function Orders() {
   return (
     <>
       <div className="grid g3">
         {ORDERS.map((o) => (
-          <div key={o.id} className="box rv" id={o.id} style={{ borderTop: `10px solid ${o.c}` }}>
+          <div key={o.id} className="box" id={o.id} style={{ borderTop: `10px solid ${o.c}` }}>
             <div className="top">
               <h4>{o.n}</h4>
-              <span className="tag edit">{o.s}</span>
+              <span className="sub">{o.s}</span>
             </div>
             <p>{o.p}</p>
           </div>
         ))}
       </div>
       <Why label="Only have a weekend?">
-        The Doomsday Guide&apos;s{" "}
         <Link href="/guide/watch" style={{ color: "var(--yellow)" }}>
-          watch list
-        </Link>{" "}
-        has the weekend sprint, which ends with Doomsday, and Disney+&apos;s official 15, with progress tracking.
+          Watch these six
+        </Link>
+        .
       </Why>
     </>
   );
 }
 
-function Road() {
-  return (
-    <>
-      <div className="chk8">
-        {EIGHT.map((e, i) => (
-          <div key={e.id} className="box rv" id={e.id}>
-            <span className="n">{String(i + 1).padStart(2, "0")}</span>
-            <div>
-              <div className="top">
-                <h4>{e.n}</h4>
-                <Tag t={e.tg} />
-              </div>
-              <p>{e.p}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-      <div className="feature rv" id="e-finale">
-        <Art artKey="feature-doom" alt="Doctor Doom" label="Doctor Doom key art" icon="crown" color={C.green} />
-        <div className="tx">
-          <span className="kicker" style={{ background: "var(--green)" }}>
-            <Icon name="layers" />
-            The two-film finale
-          </span>
-          <h4 style={{ marginTop: 12 }}>Avengers: Doomsday</h4>
-          <p>
-            <b>In theaters.</b> Opened December 18, 2026 in the US. The Avengers, the Fantastic Four and the X-Men against Doom.
-          </p>
-          <h4 style={{ marginTop: 18, fontSize: 30 }}>Avengers: Secret Wars</h4>
-          <p>
-            <b>December 17, 2027.</b> The finale of Phase Six and the entire Multiverse Saga.
-          </p>
-          <div className="stats3">
-            <div>
-              <b>3</b>
-              <small>Universes</small>
-            </div>
-            <div>
-              <b>45</b>
-              <small>On the roster</small>
-            </div>
-            <div>
-              <b>2h 30m</b>
-              <small>Fandango*</small>
-            </div>
-          </div>
-          <p style={{ fontSize: 12.5, marginTop: 8, color: "var(--mute)" }}>
-            *Fandango lists 2 hr 30 min. Disney has not posted one official runtime. Other listings still print 165.
-          </p>
-        </div>
-      </div>
-      <div className="feature rv" id="e-tony" style={{ gridTemplateColumns: "1.3fr 1fr" }}>
-        <div className="tx">
-          <span className="kicker">
-            <Icon name="star" />
-            Feature · character spotlight
-          </span>
-          <h4 style={{ marginTop: 12 }}>Tony Stark</h4>
-          <p>
-            A billionaire arms dealer is kidnapped, has a change of heart and builds a suit to escape. Over the next
-            decade he turns selfishness into sacrifice, from a suit hand-built from scrap in a cave to the nanotech Mark
-            85.
-          </p>
-          <p>
-            In Endgame, Tony snaps away Thanos and dies saving the universe. It&apos;s the emotional heart the whole MCU
-            keeps returning to.
-          </p>
-          <p>
-            Doomsday shows Tony Stark&apos;s face under Doom&apos;s mask and does not explain it. Feige has said this is Victor von Doom, not a Tony variant. <Tag t="canon" />
-          </p>
-        </div>
-        <Art artKey="feature-tony" alt="Tony Stark" label="Suit plate" icon="shield" color={C.red} />
-      </div>
-    </>
-  );
-}
-
-/** Chapter header (small kicker + title) and optional intro, from legacy CHT / CHL. */
-export const CHAPTER_META: Record<string, { kick: string; title: string; lede?: string }> = {
+/** Page heading and intro. `seo` is the search title when the heading alone is too short. */
+export const CHAPTER_META: Record<string, { title: string; seo: string; lede: string }> = {
   "e-mcu": {
-    kick: "The foundation",
     title: "What is the MCU?",
-    lede: "Marvel Studios' connected screen continuity. Most of it follows Earth-616. The rest is alternate timelines and universes that can cross into that story.",
+    seo: "What Is the MCU? Marvel's Movie Universe Explained",
+    lede: "The Marvel Cinematic Universe is one long story told across Marvel Studios' movies and shows. Here is how it works.",
   },
   "e-phases": {
-    kick: "The shape of the story",
-    title: "Phases & sagas",
-    lede: "The MCU's six phases, split into the Infinity Saga (2008–2019, through Endgame) and the Multiverse Saga (2021–2027, through Secret Wars).",
+    title: "Phases and sagas",
+    seo: "MCU Phases in Order: All 6 Phases Explained",
+    lede: "Marvel groups its movies into six phases. Phases 1 to 3 are the Infinity Saga. Phases 4 to 6 are the Multiverse Saga, which ends with Secret Wars.",
   },
   "e-films": {
-    kick: "On film",
     title: "Every MCU film",
-    lede: "Forty theatrical films across six phases, in release order. Filter by saga or phase.",
+    seo: "All MCU Movies in Order of Release",
+    lede: "All 40 movies in the order they came out. Filter by saga or phase.",
   },
   "e-series": {
-    kick: "On Disney+",
-    title: "The Disney+ series",
-    lede: "Since 2021 the streaming shows have been part of the story, plus three one-off Special Presentations. Animated shows like What If…?, Marvel Zombies and Your Friendly Neighborhood Spider-Man take place in alternate realities.",
+    title: "Every Disney+ series",
+    seo: "All Marvel Disney+ Series in Order",
+    lede: "The shows have been part of the story since 2021. Animated ones, like What If…?, take place in other universes.",
   },
   "e-stones": {
-    kick: "The six singularities",
     title: "The Infinity Stones",
-    lede: "The six Infinity Stones, where each one appears, and where they are now. Thanos destroyed them. Steve returned the borrowed copies.",
+    seo: "The 6 Infinity Stones Explained",
+    lede: "What each of the six stones does, where it shows up, and where it ends up.",
   },
   "e-infinity": {
-    kick: "The climax",
-    title: "Thanos, the Snap & the Blip",
-    lede: "Thanos, the Snap, the five years of the Blip, and the Time Heist that ends the Infinity Saga in Endgame.",
+    title: "Thanos and the Snap",
+    seo: "Thanos, the Snap and the Blip Explained",
+    lede: "How Thanos wiped out half of all life, the five years after, and how the Avengers brought everyone back.",
   },
   "e-heroes": {
-    kick: "Who's who",
-    title: "Character directory",
-    lede: "Seventy-seven heroes, allies and newcomers from all three universes. Filter by team or search by name or actor.",
+    title: "All characters",
+    seo: "MCU Characters List: 77 Heroes and Who Plays Them",
+    lede: "77 heroes and allies from three universes. Pick a team, or search by name or actor.",
   },
   "e-villains": {
-    kick: "The big bads",
-    title: "Villains",
-    lede: "The villains who shaped each phase, what they wanted and how it ended, plus our ranking of how dangerous they are.",
+    title: "The villains",
+    seo: "MCU Villains Ranked and Explained",
+    lede: "Who they were, what they wanted, and how it ended. Our ranking of the most dangerous is at the bottom.",
   },
   "e-teams": {
-    kick: "Who fights together",
     title: "The teams",
-    lede: "No hero wins alone. These are the alliances that shape every crisis, and the Multiverse Saga is building toward all of them fighting side by side.",
+    seo: "Every MCU Team: Avengers, X-Men, Fantastic Four and More",
+    lede: "Who fights with whom, from the Avengers to the X-Men.",
   },
   "e-power": {
-    kick: "Who would win",
-    title: "Power scale",
-    lede: "An editorial tier list, not a canon ranking. Feats shown on screen, from street-level fighters to cosmic beings. Tiers overlap.",
+    title: "Who's strongest?",
+    seo: "Strongest MCU Characters, Ranked",
+    lede: "Our own ranking, based on what each character has done on screen. Feel free to disagree.",
   },
   "e-tva": {
-    kick: "How time works",
-    title: "The TVA & the timelines",
-    lede: "The Sacred Timeline was the old TVA's protected path. Earth-616 is the main MCU universe. After Loki season 2 the TVA still exists and no longer prunes every branch.",
+    title: "The TVA and timelines",
+    seo: "The TVA and the Sacred Timeline Explained",
+    lede: "Who guards time, what a variant is, and what Loki changed.",
   },
   "e-multiverse": {
-    kick: "A map of realities",
     title: "The multiverse",
-    lede: "Earth-616 is the main MCU, not another name for the Sacred Timeline. The other known realities, what an incursion is, and how people cross between them.",
+    seo: "The MCU Multiverse Explained: Every Known Earth",
+    lede: "Every universe we've seen so far, and how people cross between them.",
   },
   "e-time": {
-    kick: "The rules of the road",
     title: "Time travel",
-    lede: "The Quantum Realm, and the Endgame rules. You cannot change your own past. Returning the Stones does not erase every branch.",
+    seo: "How Time Travel Works in the MCU",
+    lede: "The rules from Endgame, made simple. You can't change your own past.",
   },
   "e-tech": {
-    kick: "The building blocks",
-    title: "Tech & artifacts",
-    lede: "The gear the story keeps coming back to: arc reactors, vibranium, the shield, Mjolnir, the Mystic Arts, the Ten Rings, and TVA tech.",
+    title: "Gear and magic objects",
+    seo: "MCU Tech and Magic Objects Explained",
+    lede: "The things the story keeps coming back to: Iron Man's suits, vibranium, Cap's shield, Thor's hammer and more.",
   },
   "e-map": {
-    kick: "How it all connects",
-    title: "Connection map",
-    lede: "Everything links to everything. This diagram shows the MCU's story engine and the threads that tie the whole universe together.",
+    title: "How it all connects",
+    seo: "How the MCU Movies Connect: One Simple Map",
+    lede: "One map of the big events, from Iron Man to Doomsday. Follow the numbers.",
   },
   "e-orders": {
-    kick: "Choose your path",
     title: "Watch orders",
-    lede: "There's no wrong order, just the one that suits your time and goals.",
-  },
-  "e-road": {
-    kick: "Your checklist",
-    title: "Road to Doomsday",
-    lede: "Six developments that lead into Doomsday, updated for the movie.",
+    seo: "Best Order to Watch the MCU",
+    lede: "There is no wrong order. Pick the one that fits the time you have.",
   },
 };
 
@@ -405,14 +303,14 @@ export const CHAPTER_BODY: Record<string, () => ReactNode> = {
   "e-mcu": () => <EncRows rows={ENC["e-mcu"]} />,
   "e-phases": () => (
     <>
-      <div className="sagas rv">
+      <div className="sagas">
         <div>
           <b>The Infinity Saga</b>
-          <span>Phases 1–3 · 2008–2019 · Thanos and the Infinity Stones · ends with Endgame</span>
+          <span>Phases 1 to 3, from 2008 to 2019. Thanos and the Infinity Stones.</span>
         </div>
         <div>
           <b>The Multiverse Saga</b>
-          <span>Phases 4–6 · 2021–2027 · branches, universes and incursions · Doomsday, then Secret Wars</span>
+          <span>Phases 4 to 6, from 2021 to 2027. Many universes, then Doomsday and Secret Wars.</span>
         </div>
       </div>
       <EncRows rows={ENC["e-phases"]} />
@@ -446,27 +344,19 @@ export const CHAPTER_BODY: Record<string, () => ReactNode> = {
   "e-map": () => (
     <>
       <ConnectionMap />
-      <p className="rv" style={caption}>
-        Read 1 → 6. Each event sets up the next: the Time Heist cracks time open, and that opens the door to the
-        multiverse.
-      </p>
+      <p className="note">Each event sets up the next one. The Time Heist cracks time open, and that opens the door to the multiverse.</p>
     </>
   ),
   "e-orders": () => <Orders />,
-  "e-road": () => <Road />,
 };
 
-function chapterIcon(id: string) {
-  return MCU_GROUPS.find((g) => g.chapters.some((c) => c.legacyId === id))?.icon ?? "library";
-}
-
-/** One chapter block: the same heading as a guide step, then the body. */
+/** One chapter: the heading, then the body. */
 export function Chapter({ id }: { id: string }) {
   const meta = CHAPTER_META[id];
   const Body = CHAPTER_BODY[id];
   return (
     <div className="echap" id={id}>
-      <SectionHead icon={chapterIcon(id)} kicker={meta.kick} title={meta.title} lede={meta.lede} />
+      <SectionHead title={meta.title} lede={meta.lede} />
       <Body />
     </div>
   );

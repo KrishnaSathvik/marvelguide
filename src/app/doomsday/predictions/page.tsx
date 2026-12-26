@@ -1,33 +1,30 @@
 import type { Metadata } from "next";
 import { Predictions } from "@/components/quiz/Predictions";
-import { Reveal } from "@/components/Reveal";
+import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
-import { PREDICTIONS, quizNeighbors } from "@/lib/quiz/bank";
+import { SECRET_WARS_PREDICTIONS } from "@/lib/quiz/secret-wars";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Avengers: Doomsday Predictions",
-  description:
-    "Yes-or-no guesses for Avengers: Doomsday, saved on your device. The movie is out. Nothing here is scored, and there is no public tally.",
+  title: "Avengers: Secret Wars Predictions",
+  description: "Will Doom die? Will Thor come back? Make your guesses for Avengers: Secret Wars and see how you did in December 2027.",
   path: "/doomsday/predictions",
 });
 
 export default function PredictionsPage() {
   return (
     <main>
+      <SpoilerNote />
       <section id="doomsday-predictions">
         <div className="wrap">
-          <Reveal />
-          <Crumb href="/quizzes" parent="Quizzes" label="Predictions" path="/doomsday/predictions" />
+          <Crumb href="/quizzes" parent="Quizzes" label="Secret Wars guesses" path="/doomsday/predictions" back="All quizzes" />
           <SectionHead
-            icon="crown"
-            kicker="Your guesses"
-            title="Doomsday"
-            accent="predictions"
-            lede="The movie is out. Picks you already saved stay on this device, and you can still change them. Nothing here is scored, and the answers are not filled in for you."
+            title="What happens in"
+            accent="Secret Wars?"
+            lede="Make your guesses now and check them in December 2027. They're saved on this device, and you can change them any time."
           />
-          <Predictions polls={PREDICTIONS} />
-          <Pager {...quizNeighbors("/doomsday/predictions")} />
+          <Predictions polls={SECRET_WARS_PREDICTIONS} />
+          <Pager prev={{ href: "/doomsday/quiz", title: "Are you ready for Secret Wars?" }} next={{ href: "/quizzes", title: "All quizzes" }} />
         </div>
       </section>
     </main>

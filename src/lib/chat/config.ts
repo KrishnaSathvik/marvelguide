@@ -23,6 +23,11 @@ export const LIMITS = {
   maxInputChars: 800,
   /** Messages of history sent to the model (user + assistant). */
   maxHistory: 20,
+  /** Longest single message and longest conversation sent to the model, in characters. */
+  maxMessageChars: 6_000,
+  maxHistoryChars: 24_000,
+  /** Largest request body accepted, in bytes. */
+  maxBodyBytes: 500_000,
   /** Output cap per answer. Includes reasoning tokens, which both models spend even when hidden. */
   maxOutputTokens: { primary: 4_000, fallback: 4_000 },
   /** How hard the models think before answering. "low" gave shallow lore answers; "medium" is the floor for "why/how" questions. */

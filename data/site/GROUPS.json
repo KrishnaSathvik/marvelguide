@@ -11,7 +11,7 @@
    ],
    [
     "e-phases",
-    "Phases & sagas"
+    "Phases and sagas"
    ],
    [
     "e-films",
@@ -35,7 +35,7 @@
    ],
    [
     "e-infinity",
-    "Thanos, the Snap & the Blip"
+    "Thanos and the Snap"
    ]
   ]
  },
@@ -47,7 +47,7 @@
   "ch": [
    [
     "e-heroes",
-    "Character directory"
+    "All characters"
    ],
    [
     "e-villains",
@@ -59,7 +59,7 @@
    ],
    [
     "e-power",
-    "Power scale"
+    "Who's strongest"
    ]
   ]
  },
@@ -71,7 +71,7 @@
   "ch": [
    [
     "e-tva",
-    "The TVA & timelines"
+    "The TVA and timelines"
    ],
    [
     "e-multiverse",
@@ -85,25 +85,21 @@
  },
  {
   "id": "g-toolkit",
-  "n": "Toolkit",
+  "n": "Extras",
   "i": "route",
-  "d": "The tech and magic objects, how it all connects and the best watch orders.",
+  "d": "Famous gear and magic objects, how the big events connect, and the best watch orders.",
   "ch": [
    [
     "e-tech",
-    "Tech & artifacts"
+    "Gear and magic objects"
    ],
    [
     "e-map",
-    "Connection map"
+    "How it all connects"
    ],
    [
     "e-orders",
     "Watch orders"
-   ],
-   [
-    "e-road",
-    "Road to Doomsday"
    ]
   ]
  }

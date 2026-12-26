@@ -2,7 +2,7 @@
  * Watcher site retrieval. Reads the same search index the pages feed, then ranks it for a question.
  * No embeddings: stemming, synonyms, and a few intents are enough for this corpus.
  */
-import { NEWS, type NewsPara } from "@/content";
+import { NEWS, newsDate } from "@/content";
 import { SEARCH_INDEX, type SearchItem } from "@/lib/search-index";
 import { DEFAULT_PREFS, hides, type SpoilerPrefs } from "@/lib/spoiler-prefs";
 
@@ -93,19 +93,15 @@ function intents(query: string): Set<Intent> {
   return new Set(INTENT.filter((item) => item.test.test(query)).map((item) => item.id));
 }
 
-const paraText = (p: NewsPara) => (typeof p === "string" ? p : `${p.label} ${p.text}${p.tag ? ` (${p.tag})` : ""}`);
-
 const NEWS_DOCS: SiteDoc[] = NEWS.map((n) => ({
-  type: n.section === "rumors" ? "Rumor" : "News",
+  type: n.tag === "Rumor" ? "Rumor" : "News",
   title: `${n.title} [${n.tag}]`,
-  text: [n.source, ...n.body.map(paraText), ...(n.spoiler ?? []).map((p) => `(spoiler) ${paraText(p)}`), ...(n.spoilerList ?? []).map((s) => `(spoiler) ${s}`)]
-    .filter(Boolean)
-    .join(" "),
+  text: [newsDate(n), ...n.body, ...(n.spoiler ?? []).map((p) => `(spoiler) ${p}`)].filter(Boolean).join(" "),
   path: "/news",
   target: n.id,
   icon: "zap",
   href: `/news#${n.id}`,
-  spoiler: n.spoiler || n.spoilerList ? "doomsday" : undefined,
+  spoiler: n.spoiler ? "doomsday" : undefined,
 }));
 
 const DOCS: SiteDoc[] = [
@@ -119,12 +115,11 @@ const DOCS: SiteDoc[] = [
 export const isNewsQuestion = (q: string) => intents(q).has("news");
 export const newsDocs = () => NEWS_DOCS;
 
-type Rank = "established" | "report" | "speculation" | "trailer";
+type Rank = "established" | "report" | "speculation";
 
 function rankOf(doc: SiteDoc): Rank {
   const title = doc.title.toLowerCase();
-  if (/\b(rumor|theory|debunked|unconfirmed)\b/.test(title) || doc.type === "Rumor") return "speculation";
-  if (doc.path === "/guide/doom" && ["stolen", "banner", "wanda", "sanctum"].includes(doc.target ?? "")) return "trailer";
+  if (/\b(rumor|theory|not true)\b/.test(title) || doc.type === "Rumor") return "speculation";
   if (title.includes("[report]")) return "report";
   return "established";
 }
@@ -183,7 +178,6 @@ function boost(doc: SiteDoc, asked: Set<Intent>, query: string): number {
   if (!comicsAsk && lane === "comics") extra -= 3;
   if (asked.has("recap") || asked.has("ending") || asked.has("deaths") || asked.has("release")) {
     if (rank === "speculation") extra -= 6;
-    if (rank === "trailer") extra -= 4;
     if (doc.path === "/news" && rank !== "established") extra -= 2;
   }
   if (doc.path === "/doomsday/explained" || doc.path === "/doomsday/fates" || doc.path === "/secret-wars" || doc.path === "/faq") extra += 1.5;

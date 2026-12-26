@@ -150,7 +150,7 @@ export function Directory() {
   };
   return (
     <>
-      <div className="ftools rv">
+      <div className="ftools">
         <label className="finput">
           <Icon name="filter" />
           <input
@@ -159,12 +159,12 @@ export function Directory() {
               setQ(e.target.value);
               setPage(1);
             }}
-            placeholder="Find a character or actor… e.g. Shuri, Pedro Pascal"
+            placeholder="Find a character or actor"
             aria-label="Find a character or actor"
           />
         </label>
         <div className="fbar" style={{ marginTop: 0 }} role="group" aria-label="Filter by team">
-          {[["all", `All (${DIR.length})`] as const, ...TEAMS.map((k) => [k, DIRT[k]] as const)].map(([k, label]) => (
+          {[["all", "Everyone"] as const, ...TEAMS.map((k) => [k, DIRT[k]] as const)].map(([k, label]) => (
             <button
               key={k}
               type="button"
@@ -189,18 +189,18 @@ export function Directory() {
       )}
       <div className="dgrid" ref={grid}>
         {shown.map((c) => (
-          <article key={c.n} className="dc rv" id={`dir-${slug(c.n)}`}>
+          <article key={c.n} className="dc" id={`dir-${slug(c.n)}`}>
             <Art
               artKey={`dir-${slug(c.n)}`}
               alt={c.r !== c.n ? `${c.n} (${c.r})` : c.n}
-              label="Character art"
+              label=""
               icon="users"
               color={C.red}
               sizes="(max-width: 640px) 50vw, 20vw"
             />
             <div className="dtx">
               <span className="dteam">{DIRT[c.t]}</span>
-              <h4>
+              <h2>
                 {MARVEL[c.n] ? (
                   <a href={MARVEL[c.n]} target="_blank" rel="noopener noreferrer">
                     {c.n}
@@ -208,15 +208,14 @@ export function Directory() {
                 ) : (
                   c.n
                 )}
-              </h4>
+              </h2>
               <div className="sub">
                 {c.r !== c.n ? c.r + " · " : ""}
                 {c.a}
               </div>
               <p>{c.d}</p>
               <div className="meet">
-                <Icon name="film" />
-                <span>Meet them in: {c.m}</span>
+                <span>First, watch: {c.m}</span>
               </div>
               {c.s && <span className={`dstat ${statusClass(c.s)}`.trim()}>{c.s}</span>}
             </div>

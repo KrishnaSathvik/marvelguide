@@ -58,7 +58,7 @@ export function Art({
       ) : (
         <div className="ph" role="img" aria-label={alt}>
           <Icon name={icon} />
-          <small>{label}</small>
+          {label && <small>{label}</small>}
         </div>
       )}
     </div>

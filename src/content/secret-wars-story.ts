@@ -4,66 +4,51 @@ export type StoryChapter = {
   id: string;
   title: string;
   paras: string[];
-  art?: { src: string; alt: string; cap: string; tall?: boolean };
+  art?: { src: string; alt: string; cap: string; w: number; h: number; tall?: boolean };
 };
 
+/** What Doomsday leaves for the next movie. The full walk-through lives on /doomsday/explained. */
 export const AFTER_DOOMSDAY: StoryChapter[] = [
   {
     id: "ending",
-    title: "How Doomsday ends",
-    paras: [
-      "Doom wins. He had already torn the World Heart out of Yggdrasil, which is why the universes started crashing. His spell only finishes when the last two Earths collide. Earth-616 and Earth-828 hit. The multiverse as the movies knew it is gone.",
-      "He needs more than the collision. The World Heart is the seed, and the spell takes James, Steve Rogers's son. Steve and Peggy are held there and cannot stop it. The screen goes green.",
-      "Thor dies in Doom's castle. He rips the mask off, says \"Stark?\", and hesitates. Doom kills him. The movie shows Tony Stark's face under the mask and does not explain it. Kevin Feige has said the character is Victor von Doom. Why the face looks like Stark is still unanswered.",
-    ],
-  },
-  {
-    id: "new-world",
-    title: "The world Doom builds",
+    title: "Where Doomsday leaves us",
     art: {
       src: "/sw/god-emperor.jpg",
+      w: 1652,
+      h: 800,
       alt: "God Emperor Doom on the throne, with Reed Richards and Sue Storm beside him",
-      cap: "The 2015 comic. The film's end card uses this name.",
+      cap: "Doom as god and emperor in the 2015 comic.",
     },
     paras: [
-      "Pieces of the dead worlds lock together into one planet. Reed Richards, in white robes, preaches to a crowd. He says Doom raised this land, and he names the witch breed of Avalon, the red demons of the Savage Land, and the fighting pits of Helios. The crowd answers, \"May we be worthy.\"",
-      "Coverage calls this planet Battleworld, after the comics. The movie never says that word. Kevin Feige told Entertainment Weekly to look at the comics, and he described Secret Wars as taking place on one planet. That is as close as Marvel has come to confirming the setting.",
-      "Doom sits the throne in white, from the mask to the cape. The end card says God Emperor Doom will return in Avengers: Secret Wars.",
-    ],
-  },
-  {
-    id: "court",
-    title: "Who is standing next to him",
-    paras: [
-      "The Fantastic Four are beside him, and they do not look like themselves. Sue's hair is white. Johnny is glowing. Ben's skin is black, with molten cracks. Reed is the one talking. They believe Doom saved them. The movie treats that as new memories, not a change of heart.",
-      "Earlier, Doom had been collecting people who could stop him: Wanda, Banner, Strange, Wong, Carol, a masked Spider-Man, Deadpool, Wolverine, and others. The ending does not show where most of them woke up. The movie has not said the spell can be broken.",
+      "Doom wins. The last two Earths collide, and he turns the pieces into one planet with himself as its god. The last card says God Emperor Doom will return.",
+      "Reed, Sue, Johnny and Ben now believe that Doom saved them. Thor and Loki are dead.",
     ],
   },
   {
     id: "steve",
     title: "Steve still remembers",
     paras: [
-      "Steve Rogers is the one the ending treats as awake. He walks toward arena light with a blade. Den of Geek reports the crowd chanting Nomad. Other write-ups use that name too. In the comics, Nomad is a name Steve took after he put the shield down. Here it reads as a punishment: he kept his memory, and everyone else lost theirs.",
-      "Mjolnir does not come when he calls. The movie does not explain why. Reed's sermon names the fighting pits of Helios. The movie never puts Steve inside that sentence.",
+      "Steve Rogers is the only one shown remembering the old worlds. We last see him walking into an arena to fight.",
+      "Another Tony Stark crash-lands on the planet during the credits. We don't know what he knows.",
     ],
   },
   {
-    id: "credits",
-    title: "What the credits add",
+    id: "new-world",
+    title: "Three places to watch",
     paras: [
-      "The credits open with a dedication to Patrick Stewart. Then the ship from the first scene crash-lands on the new world. The side says Stark Solutions. Tony Stark opens his eyes. This is not the Tony who died in Endgame. One report says the distress call came from Earth-1438. That number is hard to hear, so treat it as a report.",
-      "The extra credits shot is Red Hulks riding dinosaurs. Opening weekend kept it on Infinity Vision screens. On December 21 Disney told theaters it can play on standard screens too. Reed already named the Savage Land. The extra scene is the first look at that corner of the planet.",
+      "Reed names three parts of the new world: Avalon, home to witches; the Savage Land; and the fighting pits of Helios.",
+      "The scene at the very end shows Red Hulks riding dinosaurs, which looks like our first visit to the Savage Land.",
     ],
   },
-  {
-    id: "leads",
-    title: "How this leads to Secret Wars",
-    paras: [
-      "Doomsday is the collapse. Secret Wars is the movie set on what Doom built from the wreckage. The date is still December 17, 2027. Kevin Feige has said the studio has already started work and that the movie comes out next year. He also told New Rockstars that some Secret Wars shots were captured during Doomsday, and that full production starts at the top of the new year. After opening weekend, Variety reported Joe Russo saying they have not shot a frame of Secret Wars, and that production is set to begin in London in the new year. Those two comments do not match. Producer Louis D'Esposito, at a London fan event, put the camera start at January 6, with prep already underway at Pinewood. That January date is a report, not a Marvel.com posting. Anthony Russo, asked whether December 2027 is realistic, said all options are on the table. Feige has said he is confident the movie makes the date.",
-      "The open questions are the story. Who still remembers the old worlds? Steve is shown remembering. The Tony who lands in the credits is the other obvious candidate, and the movie does not say what he knows. Can the rewritten memories break? Where did the collected heroes go? What are Avalon, the Savage Land, and Helios once the camera stays there?",
-      "Fans are already tying Steve's arena and the Red Hulks to the 2015 Planet Hulk comic, where a Captain America fights for the Red King. That is a theory. Marvel has not said Secret Wars will follow that comic.",
-    ],
-  },
+];
+
+/** What Marvel and the directors have said about the next movie. */
+export const KNOWN: { h: string; p: string }[] = [
+  { h: "The date", p: "December 17, 2027, only in theaters." },
+  { h: "Filming", p: "It starts in the first week of January and ends in late April, say directors Joe and Anthony Russo." },
+  { h: "The feel", p: "Joe Russo calls it “high fantasy” and says it will be “completely unexpected.”" },
+  { h: "The cast", p: "Only Doctor Doom is confirmed. Doom's Christmas list has close to 90 names on it, but it's a fun post and not a cast list." },
+  { h: "What comes after", p: "Kevin Feige says it ends the Multiverse Saga, and that the movies then go back to one universe." },
 ];
 
 export const COMICS_STORY: StoryChapter[] = [
@@ -72,6 +57,8 @@ export const COMICS_STORY: StoryChapter[] = [
     title: "The 1984 Secret Wars",
     art: {
       src: "/sw/doom-beyonder84.jpg",
+      w: 1200,
+      h: 600,
       alt: "Secret Wars number 10 cover, Doctor Doom fighting the Beyonder",
       cap: "Secret Wars #10, February 1984. Doom against the Beyonder.",
     },
@@ -85,6 +72,8 @@ export const COMICS_STORY: StoryChapter[] = [
     title: "The 2015 story starts with worlds colliding",
     art: {
       src: "/sw/sw1-ribic.jpg",
+      w: 1232,
+      h: 1900,
       alt: "Esad Ribic cover for Secret Wars 2015 number 1, heroes charging with Doctor Doom in front",
       cap: "Esad Ribic's cover for Secret Wars (2015) #1.",
       tall: true,
@@ -99,6 +88,8 @@ export const COMICS_STORY: StoryChapter[] = [
     title: "Doom takes the power",
     art: {
       src: "/sw/doom-throne-strange-sue.jpg",
+      w: 1650,
+      h: 928,
       alt: "Doctor Doom on the throne, Doctor Strange to one side and Sue Storm to the other",
       cap: "Strange stands with him. In this story, Strange is one of the few who knows the truth.",
     },
@@ -112,8 +103,10 @@ export const COMICS_STORY: StoryChapter[] = [
     title: "Battleworld",
     art: {
       src: "/sw/battleworld-map.jpg",
+      w: 1900,
+      h: 915,
       alt: "A labeled map of Battleworld from the 2015 Secret Wars comics",
-      cap: "The 2015 map. The movie never uses this chart, and it never says the word.",
+      cap: "The 2015 map. The movie doesn't show a map.",
     },
     paras: [
       "Each domain is a leftover piece of a dead universe, usually ruled by a baron. A wall called the Shield holds back the places Doom will not let loose, including a land of zombies. A police force of Thor variants keeps order.",
@@ -133,6 +126,8 @@ export const COMICS_STORY: StoryChapter[] = [
     title: "The war for the planet",
     art: {
       src: "/sw/panther-gauntlet.jpg",
+      w: 618,
+      h: 954,
       alt: "Black Panther wearing the Infinity Gauntlet, with Namor beside him",
       cap: "Black Panther and Namor march on Doom.",
       tall: true,
@@ -147,6 +142,8 @@ export const COMICS_STORY: StoryChapter[] = [
     title: "Reed against Doom",
     art: {
       src: "/sw/reed-doom-fight.jpg",
+      w: 1200,
+      h: 675,
       alt: "Reed Richards and Doctor Doom fighting, with pieces of broken worlds around them",
       cap: "The last fight. The Molecule Man has stripped Doom's power so the two can meet as equals.",
     },
@@ -157,9 +154,11 @@ export const COMICS_STORY: StoryChapter[] = [
   },
 ];
 
-export const COMICS_VS_MOVIE: string[] = [
-  "The movie kept the skeleton. Worlds collide. Doom wins. One planet is built from the pieces. Memories are rewritten. Heroes stand beside him. Steve is left with a fight.",
-  "The comics give the raft survivors their memories, and the last fight is Reed against Doom. The movie puts Reed in the pulpit and leaves Steve remembering. The comics have Strange as Doom's sheriff. Doomsday shows Strange among the people Doom collected, not at his side.",
-  "The comics blame the Beyonders, and Doom's wound is envy: he wanted Reed's life. The movie blames Doom for tearing out the World Heart, and his wound is his wife and son, which he lays on Steve. Doomsday has Doom say he took power from gods, sorcerers, and Beyonders. It does not show that fight, and it never mentions the Molecule Man.",
-  "Secret Wars can still follow the comic ending, or it can let Steve, the Tony from the credits, or someone else be the one who remembers. The movie has not chosen.",
+/** Side by side, one line for each difference. */
+export const COMICS_VS_MOVIE: { h: string; comic: string; movie: string }[] = [
+  { h: "Why the worlds crash", comic: "Beings called the Beyonders cause it.", movie: "Doom takes the blame for it, but the movie doesn't show how it began." },
+  { h: "Why Doom does it", comic: "He is jealous of Reed and wants his life.", movie: "He lost his wife and son and blames Steve." },
+  { h: "Reed Richards", comic: "He remembers everything and fights Doom.", movie: "His memory is changed, and he preaches for Doom." },
+  { h: "Who remembers", comic: "Reed and a few others who escaped.", movie: "Steve Rogers. Maybe the new Tony Stark." },
+  { h: "Doctor Strange", comic: "He helps Doom and becomes his sheriff.", movie: "He is Doom's prisoner." },
 ];

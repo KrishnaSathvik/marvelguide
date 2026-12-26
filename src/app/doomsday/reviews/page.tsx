@@ -1,67 +1,50 @@
 import type { Metadata } from "next";
-import { Reveal } from "@/components/Reveal";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
-import { REVIEW_SNAPSHOT } from "@/content/release";
-import { doomsdayStepLabel } from "@/lib/routes";
+import { REVIEW_SNAPSHOT, type Score } from "@/content/release";
+import { doomsdayNeighbors } from "@/lib/routes";
 import { pageMeta } from "@/lib/seo";
-
-export const metadata: Metadata = pageMeta({
-  title: "Avengers: Doomsday Reviews and Box Office",
-  description:
-    "December 21 snapshot of Avengers: Doomsday reviews and box office: Tomatometer, audience, CinemaScore, and the finished opening weekend.",
-  path: "/doomsday/reviews",
-});
 
 const SNAP = REVIEW_SNAPSHOT;
 
+export const metadata: Metadata = pageMeta({
+  title: "Avengers: Doomsday Reviews and Box Office",
+  description: `${SNAP.people[0].value} of critics and ${SNAP.people[1].value} of the audience liked Avengers: Doomsday. It has made ${SNAP.money[0].value} worldwide so far. Checked ${SNAP.retrieved}.`,
+  path: "/doomsday/reviews",
+});
+
+function Scores({ items }: { items: Score[] }) {
+  return (
+    <div className="scores">
+      {items.map((s) => (
+        <article key={s.label} className="score">
+          <b>{s.value}</b>
+          <h3>{s.label}</h3>
+          <p>{s.detail}</p>
+          <a href={s.href} target="_blank" rel="noopener noreferrer">
+            {s.source}
+          </a>
+        </article>
+      ))}
+    </div>
+  );
+}
+
 export default function ReviewsPage() {
-  const cards: { label: string; value: string; detail: string; href?: string; source?: string }[] = [
-    SNAP.critics,
-    SNAP.audience,
-    SNAP.metacritic,
-    SNAP.gap,
-    SNAP.cinemascore,
-    SNAP.posttrak,
-    SNAP.previews,
-    SNAP.friday,
-    SNAP.openingDay,
-    SNAP.international,
-    SNAP.worldwide,
-    SNAP.weekend,
-  ];
   return (
     <main>
       <section>
         <div className="wrap">
-          <Reveal />
-          <Crumb href="/doomsday/explained" parent="Doomsday" label={doomsdayStepLabel("/doomsday/reviews")} path="/doomsday/reviews" />
+          <Crumb href="/guide/story" parent="Doomsday" label="Reviews" path="/doomsday/reviews" />
           <SectionHead
-            icon="gauge"
-            kicker={SNAP.retrieved}
             title="Reviews and"
             accent="box office"
-            lede={`${SNAP.asOf}. Review scores still move.`}
+            lede={`Most critics didn't like it. Most of the audience did, and it's a huge hit. Checked ${SNAP.retrieved}.`}
           />
-          <div className="statgrid">
-            {cards.map((card) => (
-              <article key={card.label} className="stat">
-                <span>{card.label}</span>
-                <b>{card.value}</b>
-                <p>{card.detail}</p>
-                {card.href && card.source ? (
-                  <a href={card.href} target="_blank" rel="noopener noreferrer">
-                    {card.source}
-                  </a>
-                ) : card.source ? (
-                  <em>{card.source}</em>
-                ) : null}
-              </article>
-            ))}
-          </div>
-          <p className="why">
-            <b>How to read the Tomatometer.</b> {`${SNAP.critics.value} means that share of reviews were counted positive. It is not a score out of 100. Metacritic is the one scored out of 100. The ${SNAP.gap.value}-point gap is how far the critics and the audience disagree.`}
-          </p>
-          <Pager prev={{ href: "/doomsday/fates", title: "Where is everyone now?" }} next={{ href: "/secret-wars", title: "Secret Wars" }} />
+          <h2 className="h3">What people think</h2>
+          <Scores items={SNAP.people} />
+          <h2 className="h3">Ticket sales</h2>
+          <Scores items={SNAP.money} />
+          <Pager {...doomsdayNeighbors("/doomsday/reviews")} />
         </div>
       </section>
     </main>

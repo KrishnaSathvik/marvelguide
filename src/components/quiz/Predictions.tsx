@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { Prediction } from "@/lib/quiz/bank";
+import type { SecretWarsPrediction as Prediction } from "@/lib/quiz/secret-wars";
 import { readPredictions, writePrediction } from "@/lib/quiz/progress";
 import { SITE } from "@/lib/seo";
 
@@ -18,11 +18,11 @@ export function Predictions({ polls }: { polls: Prediction[] }) {
   const chosen = polls.filter((poll) => picks[poll.id] === "Yes" || picks[poll.id] === "No").length;
 
   async function copyCard() {
-    const lines = polls.map((poll) => `${poll.question} ${picks[poll.id] ?? "—"}`);
-    const text = ["Marvel Guide · Doomsday predictions", ...lines, `${SITE.url}/doomsday/predictions`].join("\n");
+    const lines = polls.map((poll) => `${poll.question} ${picks[poll.id] ?? "Not sure"}`);
+    const text = ["My Secret Wars guesses", ...lines, `${SITE.url}/doomsday/predictions`].join("\n");
     try {
       await navigator.clipboard.writeText(text);
-      setNote("Copied.");
+      setNote("Copied. Paste it anywhere.");
     } catch {
       setNote(text);
     }
@@ -31,7 +31,7 @@ export function Predictions({ polls }: { polls: Prediction[] }) {
   return (
     <div className="q-polls">
       <p className="src">
-        {ready ? `${chosen} of ${polls.length} picked` : "Saved on this device"}
+        {ready ? `${chosen} of ${polls.length} answered` : " "}
       </p>
       {polls.map((poll) => (
         <article key={poll.id} className="nc">
@@ -55,9 +55,8 @@ export function Predictions({ polls }: { polls: Prediction[] }) {
         </article>
       ))}
       <button type="button" className="btn red" disabled={chosen === 0} onClick={copyCard}>
-        Copy predictions
+        Copy my guesses
       </button>
-      <p>Your picks stay on this device. There is no public tally.</p>
       {note && <p className="src">{note}</p>}
     </div>
   );

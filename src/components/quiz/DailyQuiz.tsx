@@ -17,11 +17,11 @@ export function DailyQuiz({ questions, next }: { questions: Question[]; next?: Q
     if (saved && saved.day === today) setEarlier(`${saved.correct} of ${saved.total}`);
   }, []);
 
-  if (!day) return <p className="lede">Loading today&apos;s set.</p>;
+  if (!day) return <p className="lede">Loading today&apos;s quiz.</p>;
 
   return (
     <>
-      {earlier && <p className="lede">You already scored {earlier} today. You can run it again.</p>}
+      {earlier && <p className="lede">You scored {earlier} today. Want another go?</p>}
       <QuizPlayer
         quizId="daily"
         questions={shuffle(questions, `daily:${day}`).slice(0, 5)}

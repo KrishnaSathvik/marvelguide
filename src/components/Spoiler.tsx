@@ -5,49 +5,41 @@ import { hides, type SpoilerKind } from "@/lib/spoiler-prefs";
 import { revealKind, useSpoilerPrefs } from "./spoiler-store";
 
 /**
- * Blurred until tapped. Pass `kind` to follow the site-wide switch:
- * if that kind is allowed, the block is open. With no kind, it stays a local tap, so quiz
- * explanations and older news cards do not fling themselves open.
+ * Text behind a "Show spoiler" button. It stays in the page for search engines.
+ * Pass `kind` to follow the visitor's saved choice for that kind of spoiler.
  */
 export function Spoiler({
   children,
   style,
   kind,
+  label = "Show spoiler",
 }: {
   children: ReactNode;
   style?: CSSProperties;
   kind?: SpoilerKind;
+  label?: string;
 }) {
   const prefs = useSpoilerPrefs();
   const [open, setOpen] = useState(false);
   const revealed = open || (kind ? !hides(prefs, kind) : false);
+  if (revealed) return <div style={style}>{children}</div>;
   return (
-    <div
-      className={revealed ? "spoil open" : "spoil"}
-      style={style}
-      role={revealed ? undefined : "button"}
-      tabIndex={revealed ? undefined : 0}
-      aria-label={revealed ? undefined : "Spoiler, activate to reveal"}
-      onClick={() => setOpen(true)}
-      onKeyDown={(e) => {
-        if (!revealed && (e.key === "Enter" || e.key === " ")) {
-          e.preventDefault();
-          setOpen(true);
-        }
-      }}
-    >
-      <div className="sv" aria-hidden={!revealed}>
+    <div style={{ position: "relative", ...style }}>
+      <button type="button" className="spoil-btn" onClick={() => setOpen(true)}>
+        {label}
+      </button>
+      <div className="spoil-off" aria-hidden="true" inert>
         {children}
       </div>
     </div>
   );
 }
 
-/** One switch for a whole section. The text stays in the page for search engines and is covered for visitors. */
+/** One button for a whole section. */
 export function SpoilerGate({
   kind,
   children,
-  prompt = "The rest of this page gives away the Secret Wars comics.",
+  prompt = "This part tells the whole story of the Secret Wars comics, including how they end.",
 }: {
   kind: SpoilerKind;
   children: ReactNode;
@@ -61,7 +53,7 @@ export function SpoilerGate({
       <button type="button" className="btn red" onClick={() => revealKind(kind)}>
         Show the comics
       </button>
-      <div className="spoil-gate-blur" aria-hidden="true">
+      <div className="spoil-gate-blur" aria-hidden="true" inert>
         {children}
       </div>
     </div>

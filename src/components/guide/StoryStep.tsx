@@ -1,6 +1,5 @@
 import { Art } from "@/components/Art";
 import { ENCORE_STILL, PosterFrame, WANDA_STILL } from "@/components/EncorePosters";
-import { Icon } from "@/components/Icon";
 import { Lead, Row, SectionHead } from "@/components/ui";
 import { C, STORY } from "@/content";
 
@@ -13,11 +12,9 @@ export function StoryStep() {
   return (
     <>
       <SectionHead
-        icon="book-open"
-        kicker="Step 1 · The story so far"
-        title="How we got to"
-        accent="the end of worlds"
-        lede="From Endgame to Doomsday, in nine chapters. The movie is out. This page stops before the plot, so it can stay spoiler-free. The film itself is on the ending page."
+        title="The story"
+        accent="so far"
+        lede="From Endgame to Doomsday in nine short chapters. It stops before the movie, so nothing in Doomsday is given away."
       />
       <div className="chaps">
         {STORY.map((s, i) => (
@@ -34,24 +31,20 @@ export function StoryStep() {
                     artKey={i < 6 ? `story-${i + 1}` : i === STORY.length - 1 ? "story-7" : `story-bridge-${i}`}
                     fit="contain"
                     alt={`${s.w}: ${s.h}`}
-                    label="Scene still"
+                    label={s.w}
                     icon={s.i}
                     color={C.red}
                   />
                 )}
-                <span className="cnum">{String(i + 1).padStart(2, "0")}</span>
                 <span className="cyr">{s.y}</span>
               </>
             }
           >
-            <h3>{s.h}</h3>
-            <span className="w">
-              <Icon name="film" />
-              {s.w}
-            </span>
-            <h5>What happened</h5>
+            <h2>
+              {i + 1}. {s.h}
+            </h2>
+            <span className="w">{s.w}</span>
             <p>{s.what}</p>
-            <h5>Why it matters</h5>
             <p>{s.why}</p>
             <Lead title="How it leads to Doomsday">{s.lead}</Lead>
           </Row>

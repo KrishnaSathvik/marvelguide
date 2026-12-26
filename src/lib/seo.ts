@@ -7,12 +7,12 @@ export const SITE = {
   tagline: "The road to Avengers: Secret Wars",
 };
 
-const OG_IMAGE = { url: "/opengraph-image.png", width: 1200, height: 630, alt: `${SITE.name}: ${SITE.tagline}` };
+const OG_IMAGE = { url: "/opengraph-image.jpg", width: 1200, height: 630, alt: `${SITE.name}: ${SITE.tagline}` };
 
 /**
  * Full metadata for one page: title, description, canonical URL, Open Graph and Twitter tags.
  * Next merges metadata shallowly (a page's `openGraph` replaces the layout's), so every page builds the
- * complete set here instead of relying on the layout, including the share image (app/opengraph-image.png).
+ * complete set here instead of relying on the layout, including the share image (app/opengraph-image.jpg).
  */
 export function pageMeta({ title, description, path }: { title?: string; description: string; path: string }): Metadata {
   const ogTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} · ${SITE.tagline}`;

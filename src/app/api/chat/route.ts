@@ -43,10 +43,32 @@ const json = (status: number, error: string, extra: Record<string, string> = {})
 
 const textOf = (m: UIMessage) =>
   m.parts
-    .filter((p): p is { type: "text"; text: string } => p.type === "text")
+    .filter((p): p is { type: "text"; text: string } => p?.type === "text" && typeof p.text === "string")
     .map((p) => p.text)
     .join(" ")
     .trim();
+
+/**
+ * The history comes from the visitor's browser, so nothing in it can be trusted: only plain text from the two
+ * sides of the chat is kept (no system messages, tool results or files), long messages are cut, and the oldest
+ * ones drop off once the conversation is over the limit. The newest question is always kept whole and is
+ * checked against its own limit below.
+ */
+function trimHistory(messages: UIMessage[]): UIMessage[] {
+  const out: UIMessage[] = [];
+  let room = LIMITS.maxHistoryChars;
+  for (const m of messages.slice(-LIMITS.maxHistory).reverse()) {
+    if (m.role !== "user" && m.role !== "assistant") continue;
+    if (!Array.isArray(m.parts)) continue;
+    const full = textOf(m);
+    const text = out.length ? full.slice(0, LIMITS.maxMessageChars) : full;
+    if (!text) continue;
+    if (out.length && text.length > room) break;
+    room -= text.length;
+    out.push({ id: String(m.id ?? out.length), role: m.role, parts: [{ type: "text", text }] });
+  }
+  return out.reverse();
+}
 
 export async function POST(req: Request) {
   const started = Date.now();
@@ -71,11 +93,13 @@ export async function POST(req: Request) {
 
   let body: z.infer<typeof Body>;
   try {
-    body = Body.parse(await req.json());
+    const raw = await req.text();
+    if (raw.length > LIMITS.maxBodyBytes) return json(413, "This chat has grown too long. Start a new one.");
+    body = Body.parse(JSON.parse(raw));
   } catch {
     return json(400, "Bad request.");
   }
-  const history = body.messages.slice(-LIMITS.maxHistory);
+  const history = trimHistory(body.messages);
   const last = history[history.length - 1];
   const question = last?.role === "user" ? textOf(last) : "";
   if (!question) return json(400, "Ask a question.");

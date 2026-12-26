@@ -8,7 +8,7 @@ import { useSearchReveal } from "@/lib/search-events";
 
 type Kind = "all" | "live" | "anim" | "spc";
 const CHIPS: [Kind, string][] = [
-  ["all", "All series & specials"],
+  ["all", "All"],
   ["live", "Live-action"],
   ["anim", "Animated"],
   ["spc", "Specials"],
@@ -20,7 +20,7 @@ export function SeriesGrid() {
   useSearchReveal("series-", () => setK("all"));
   return (
     <>
-      <div className="fbar rv" role="group" aria-label="Filter series">
+      <div className="fbar" role="group" aria-label="Filter series">
         {CHIPS.map(([key, label]) => (
           <button
             key={key}
@@ -39,13 +39,13 @@ export function SeriesGrid() {
             <Art
               artKey={s.id}
               alt={`${s.n} poster`}
-              label="Poster"
+              label=""
               icon="tv"
               color={C.purple}
               sizes="(max-width: 640px) 40vw, 240px"
             />
             <div className="sct">
-              <h4>{s.n}</h4>
+              <h2>{s.n}</h2>
               <div className="scm">
                 <span className="sub" style={{ margin: 0 }}>
                   {s.y}

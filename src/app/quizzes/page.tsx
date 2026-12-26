@@ -1,91 +1,57 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BestMark } from "@/components/quiz/BestMark";
-import { Icon } from "@/components/Icon";
-import { Reveal } from "@/components/Reveal";
 import { SectionHead } from "@/components/ui";
-import { QUIZ_PAGES } from "@/lib/quiz/bank";
+import { QUIZ_PAGES, type QuizKind, type QuizPageInfo } from "@/lib/quiz/bank";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Marvel Quiz",
+  title: "Marvel Quizzes: Secret Wars, Avengers, X-Men and More",
   description:
-    "Free MCU trivia and an Avengers: Doomsday readiness quiz. Test the Infinity Saga, X-Men, Fantastic Four, Doctor Doom, and the multiverse. No account.",
+    "Free Marvel quizzes for every kind of fan. Find out if you're ready for Secret Wars, play today's five questions, or pick your favorite team.",
   path: "/quizzes",
 });
 
-const packs = QUIZ_PAGES.filter((page) => page.kind === "pack" || page.kind === "mix");
-const extras = QUIZ_PAGES.filter(
-  (page) => page.kind === "hard" || page.kind === "daily" || page.kind === "challenges" || page.kind === "review",
-);
-const warmups = QUIZ_PAGES.filter((page) => page.kind === "easy");
+const of = (...kinds: QuizKind[]) => QUIZ_PAGES.filter((page) => kinds.includes(page.kind));
+
+function QuizCard({ page }: { page: QuizPageInfo }) {
+  return (
+    <Link href={`/quizzes/${page.slug}`} className="go" id={`quiz-${page.slug}`}>
+      <b>{page.title}</b>
+      <span>{page.lede}</span>
+      <BestMark id={page.slug} />
+    </Link>
+  );
+}
 
 export default function QuizzesPage() {
   return (
     <main>
       <section id="quiz-hub">
         <div className="wrap">
-          <Reveal />
-          <SectionHead
-            icon="circle-help"
-            kicker="Quiz hub"
-            title="Are you ready for"
-            accent="Doomsday?"
-            lede="Start with the readiness test, or pick a category. No Doomsday plot. Scores stay on this device."
-          />
-          <Link href="/doomsday/quiz" className="nc quiz-flag">
-            <div className="top">
-              <small className="d">
-                <Icon name="flame" /> Flagship
-              </small>
-              <BestMark id="readiness" />
-            </div>
-            <h2>Doomsday readiness</h2>
-            <p>Avengers, the multiverse, the X-Men, the Fantastic Four, the New Avengers, and the confirmed cast. Comics are a bonus and do not change the score.</p>
-          </Link>
-          <h2 className="h3 rv">
-            <small>Pick one</small>Choose a set
-          </h2>
-          <div className="grid g3">
-            {packs.map((page) => (
-              <Link key={page.slug} href={`/quizzes/${page.slug}`} className="nc quiz-card" id={`quiz-${page.slug}`}>
-                <div className="top">
-                  {page.kicker !== "Category" && <small className="d">{page.kicker}</small>}
-                  <BestMark id={page.slug} />
-                </div>
-                <h3>{page.title}</h3>
-                <p>{page.lede}</p>
-              </Link>
+          <SectionHead title="Marvel" accent="quizzes" lede="Quick, free, and no sign-up. Your scores stay on this device." />
+          <div className="quizlead">
+            <Link href="/doomsday/quiz" className="go yellow">
+              <b>Are you ready for Secret Wars?</b>
+              <span>15 questions on what happened in Doomsday and what comes next. Has spoilers.</span>
+              <BestMark id="secret-wars" />
+            </Link>
+            <Link href="/doomsday/predictions" className="go">
+              <b>What happens in Secret Wars?</b>
+              <span>Make your guesses now and check them in December 2027. Has spoilers.</span>
+            </Link>
+          </div>
+          <h2 className="h3">Pick a topic</h2>
+          <p className="lede">Nothing here gives Doomsday away.</p>
+          <div className="quizgrid">
+            {of("pack", "mix").map((page) => (
+              <QuizCard key={page.slug} page={page} />
             ))}
           </div>
-          <h2 className="h3 rv">
-            <small>Or</small>Another way
-          </h2>
-          <div className="grid g3">
-            {extras.map((page) => (
-              <Link key={page.slug} href={`/quizzes/${page.slug}`} className="nc quiz-card">
-                <div className="top">
-                  {page.kicker !== "Category" && <small className="d">{page.kicker}</small>}
-                  <BestMark id={page.slug} />
-                </div>
-                <h3>{page.title}</h3>
-                <p>{page.lede}</p>
-              </Link>
-            ))}
-            <Link href="/doomsday/predictions" className="nc quiz-card">
-              <small className="d">Before the movie</small>
-              <h3>Doomsday predictions</h3>
-              <p>Yes-or-no picks. Copy the card, then check it after you see the film. No fake vote totals.</p>
-            </Link>
-            {warmups.map((page) => (
-              <Link key={page.slug} href={`/quizzes/${page.slug}`} className="nc quiz-card">
-                <div className="top">
-                  {page.kicker !== "Category" && <small className="d">{page.kicker}</small>}
-                  <BestMark id={page.slug} />
-                </div>
-                <h3>{page.title}</h3>
-                <p>{page.lede}</p>
-              </Link>
+          <h2 className="h3">More ways to play</h2>
+          <div className="quizgrid">
+            {of("daily", "easy", "hard", "challenges", "readiness", "review").map((page) => (
+              <QuizCard key={page.slug} page={page} />
             ))}
           </div>
         </div>

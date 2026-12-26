@@ -21,14 +21,14 @@ export function ReviewQuiz({ questions, next }: { questions: Question[]; next?: 
     return () => removeEventListener("pageshow", onShow);
   }, [questions]);
 
-  if (!misses) return <p className="lede">Checking this device.</p>;
+  if (!misses) return <p className="lede">Loading.</p>;
   if (misses.length === 0) {
     return (
       <article className="nc">
-        <h2 className="q-ask">Nothing in the pile</h2>
-        <p>Miss a question and it shows up here. The readiness test is the place to start.</p>
+        <h2 className="q-ask">Nothing to fix</h2>
+        <p>When you miss a question, it shows up here.</p>
         <Link className="btn red" href="/doomsday/quiz">
-          Doomsday readiness
+          Play the main quiz
         </Link>
       </article>
     );

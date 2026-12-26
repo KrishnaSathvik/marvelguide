@@ -36,36 +36,20 @@ export const DOOM_POSTERS = [
 
 /** One file per painting. Crops of the same Secret Wars art stay off this list. */
 export const SECRET_WARS_POSTERS = [
-  { file: "sw1-ribic.jpg", title: "Secret Wars #1", year: 2015, w: 1596, h: 2462 },
+  { file: "sw1-ribic.jpg", title: "Secret Wars #1", year: 2015, w: 1232, h: 1900 },
   { file: "sw1-textless.jpg", title: "Secret Wars #1", year: 2015, w: 1200, h: 1845, textless: true },
   { file: "alexross-sw4.jpg", title: "Secret Wars #4", year: 2015, w: 750, h: 1153 },
   { file: "sw9-textless.jpg", title: "Reed and Doom", year: 2015, w: 1200, h: 1845, textless: true },
   { file: "omnibus-alexross.jpg", title: "Secret Wars omnibus", year: 2015, w: 1200, h: 923 },
-  { file: "fan-poster2.jpg", title: "Avengers: Secret Wars", year: 2024, w: 1280, h: 1956 },
-  { file: "fan-poster1.jpg", title: "Avengers: Secret Wars cast", year: 2024, w: 1920, h: 2775 },
-  { file: "battleworld-map.jpg", title: "Battleworld", year: 2015, w: 2000, h: 963 },
+  { file: "fan-poster2.jpg", title: "Avengers: Secret Wars", year: 2024, w: 1243, h: 1900 },
+  { file: "fan-poster1.jpg", title: "Avengers: Secret Wars cast", year: 2024, w: 1315, h: 1900 },
+  { file: "battleworld-map.jpg", title: "Battleworld", year: 2015, w: 1900, h: 915 },
   { file: "doom-beyonder84.jpg", title: "Secret Wars #10", year: 1984, w: 1200, h: 600 },
   { file: "thors-xl.jpg", title: "Thors", year: 2015, w: 900, h: 1412 },
   { file: "panther-gauntlet.jpg", title: "Black Panther and Namor", year: 2015, w: 618, h: 954 },
   { file: "granov-doom.jpg", title: "Doctor Doom, Adi Granov", year: 2015, w: 1200, h: 675 },
   { file: "molecule.jpg", title: "Molecule Man", year: 2015, w: 630, h: 419, textless: true },
 ] as const;
-
-/** Home hero. The vertical cover is phones only. The battle poster is tablet and desktop. */
-export const HOME_POSTERS = {
-  tall: {
-    src: "/sw/sw4-textless.webp",
-    w: 666,
-    h: 1024,
-    alt: "Secret Wars number 4, textless. God Emperor Doom on the throne, with Reed, Sue, Franklin, and Valeria.",
-  },
-  wide: {
-    src: "/sw/sw-battle.jpg",
-    w: 638,
-    h: 480,
-    alt: "Secret Wars. Heroes charge through a blast, with the Secret Wars logo.",
-  },
-} as const;
 
 export function posterPageHref(page: number): string {
   return page <= 1 ? "/posters" : `/posters?page=${page}`;

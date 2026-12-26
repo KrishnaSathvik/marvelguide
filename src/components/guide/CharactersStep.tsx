@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Art } from "@/components/Art";
-import { Icon } from "@/components/Icon";
 import { SectionHead } from "@/components/ui";
 import { Roster } from "./Roster";
 
@@ -8,50 +7,23 @@ export function CharactersStep() {
   return (
     <>
       <SectionHead
-        icon="users"
-        kicker="Step 4 · Characters"
-        title="The"
-        accent="players"
+        title="Who's in"
+        accent="Doomsday"
         lede={
           <>
-            The Doomsday roster. Each card says where to meet them first.{" "}
-            <Link href="/doomsday/fates">Where the film left them</Link> is on its own page.
+            Everyone Marvel announced, and where to meet them first. Seen the movie? <Link href="/doomsday/fates">See who&apos;s left</Link>,
+            including the surprise appearances.
           </>
         }
       />
-      <div className="doom rv" id="char-doom">
+      <div className="doom" id="char-doom">
         <Art artKey="char-doom" alt="Doctor Doom" label="Doctor Doom" />
         <div className="tx">
-          <span className="kicker">
-            <Icon name="crown" />
-            The threat
-          </span>
-          <h3>Doctor Doom</h3>
+          <h2>Doctor Doom</h2>
           <p>
-            <b style={{ color: "#fff" }}>Robert Downey Jr.</b> plays Victor von Doom, a completely new role for the actor
-            who played Tony Stark. In the comics Doom is Reed Richards&apos; great rival, which is why{" "}
-            <em>The Fantastic Four: First Steps</em> matters so much here: its mid-credits scene was his first tease.
+            <b>Robert Downey Jr.</b> plays Victor von Doom, the villain. It&apos;s a new character, not Tony Stark. In the comics he is
+            Reed Richards&apos; great rival. You first see him in the credits of The Fantastic Four: First Steps.
           </p>
-          <div className="acts" style={{ marginTop: 22 }}>
-            <a
-              className="btn"
-              href="https://www.marvel.com/characters/doctor-doom-victor-von-doom"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Icon name="external-link" />
-              Official profile
-            </a>
-            <a
-              className="btn"
-              href="https://www.marvel.com/movies/the-fantastic-four-first-steps"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Icon name="film" />
-              Meet him in First Steps
-            </a>
-          </div>
         </div>
       </div>
       <Roster />

@@ -1,27 +1,31 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 import { SpoilerGate } from "@/components/Spoiler";
+import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
-import { Reveal } from "@/components/Reveal";
 import { YoutubePlay } from "@/components/YoutubePlay";
-import { AFTER_DOOMSDAY, COMICS_STORY, COMICS_VS_MOVIE, type StoryChapter } from "@/content/secret-wars-story";
+import { AFTER_DOOMSDAY, COMICS_STORY, COMICS_VS_MOVIE, KNOWN, type StoryChapter } from "@/content/secret-wars-story";
 import { SECRET_WARS_VIDEOS } from "@/content/secret-wars-videos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "The Road to Avengers: Secret Wars",
+  title: "Avengers: Secret Wars Release Date, Story and Comics Explained",
   description:
-    "What Avengers: Doomsday left behind, how that leads to Avengers: Secret Wars, and the 1984 and 2015 Secret Wars comics.",
+    "Everything we know about Avengers: Secret Wars, out December 17, 2027: how Doomsday sets it up, who is confirmed, when filming starts, and the comics behind it.",
   path: "/secret-wars",
 });
 
-function Chapter({ chapter, n }: { chapter: StoryChapter; n: number }) {
+/** Enough to get the story. The rest are one tap away on YouTube. */
+const VIDEOS = SECRET_WARS_VIDEOS.slice(0, 4);
+
+function Chapter({ chapter }: { chapter: StoryChapter }) {
   return (
     <article id={chapter.id} className="box">
-      <small>{String(n).padStart(2, "0")}</small>
-      <h2>{chapter.title}</h2>
+      <h3>{chapter.title}</h3>
       {chapter.art && (
         <figure className={chapter.art.tall ? "shot tall" : "shot"}>
-          <img src={chapter.art.src} alt={chapter.art.alt} />
+          <Image src={chapter.art.src} alt={chapter.art.alt} width={chapter.art.w} height={chapter.art.h} sizes="(max-width: 800px) 100vw, 800px" />
           <figcaption>{chapter.art.cap}</figcaption>
         </figure>
       )}
@@ -35,58 +39,92 @@ function Chapter({ chapter, n }: { chapter: StoryChapter; n: number }) {
 export default function SecretWarsPage() {
   return (
     <main className="secret-wars">
+      <SpoilerNote>
+        <b>Spoilers ahead.</b> This page gives away how Doomsday ends. The comics stay hidden until you ask for them.
+      </SpoilerNote>
       <section>
         <div className="wrap">
-          <Reveal />
           <Crumb href="/" parent="Home" label="Secret Wars" path="/secret-wars" />
           <SectionHead
-            icon="crown"
-            kicker="Avengers: Secret Wars"
-            title="The road to"
+            title="Avengers:"
             accent="Secret Wars"
-            lede="December 17, 2027. What the last movie left behind, and the comics story the next one is talking to."
+            lede="The next Avengers movie opens December 17, 2027. It picks up right where Doomsday ends, and it finishes the Multiverse Saga."
           />
 
-          <h2 className="h3" id="after">
-            After Doomsday
+          <h2 className="h3" id="known">
+            What we know
           </h2>
-          <div className="explain">
-            {AFTER_DOOMSDAY.map((chapter, i) => (
-              <Chapter key={chapter.id} chapter={chapter} n={i + 1} />
+          <dl className="known">
+            {KNOWN.map((k) => (
+              <div key={k.h}>
+                <dt>{k.h}</dt>
+                <dd>{k.p}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="lede">
+            See the <Link href="/news">latest news</Link>, or <Link href="/doomsday/predictions">make your own guesses</Link>.
+          </p>
+
+          <h2 className="h3" id="after">
+            How Doomsday sets it up
+          </h2>
+          <div className="grid g3">
+            {AFTER_DOOMSDAY.map((chapter) => (
+              <Chapter key={chapter.id} chapter={chapter} />
             ))}
           </div>
+          <p className="lede">
+            Want the whole story? Read <Link href="/doomsday/explained">the ending explained</Link>.
+          </p>
 
           <h2 className="h3" id="comics">
-            The Secret Wars comics
+            The comics behind it
           </h2>
+          <p className="lede">
+            Marvel has told a Secret Wars story twice, in 1984 and 2015. The movies borrow the most from 2015. Nobody has said the next
+            movie will end the same way.
+          </p>
           <SpoilerGate kind="comics">
-            <div className="explain">
-              <article className="box" id="compare">
-                <small>01</small>
-                <h2>Comics and the movie</h2>
-                {COMICS_VS_MOVIE.map((para) => (
-                  <p key={para}>{para}</p>
-                ))}
-              </article>
-              {COMICS_STORY.map((chapter, i) => (
-                <Chapter key={chapter.id} chapter={chapter} n={i + 2} />
+            <h3 className="h4" id="compare">
+              How the movie is different so far
+            </h3>
+            <div className="compare">
+              {COMICS_VS_MOVIE.map((row) => (
+                <article key={row.h}>
+                  <h4>{row.h}</h4>
+                  <p>
+                    <b>2015 comic</b>
+                    {row.comic}
+                  </p>
+                  <p>
+                    <b>Movie</b>
+                    {row.movie}
+                  </p>
+                </article>
               ))}
             </div>
-            <h2 className="h3" id="watch">
-              Watch
-            </h2>
+            <h3 className="h4">The story in the comics</h3>
+            <div className="explain">
+              {COMICS_STORY.map((chapter) => (
+                <Chapter key={chapter.id} chapter={chapter} />
+              ))}
+            </div>
+            <h3 className="h4" id="watch">
+              Rather watch it?
+            </h3>
             <div className="sw-videos">
-              {SECRET_WARS_VIDEOS.map((video) => (
+              {VIDEOS.map((video) => (
                 <article key={video.id}>
-                  <h3>{video.title}</h3>
-                  {video.by ? <small>{video.by}</small> : null}
+                  <h4>{video.title}</h4>
                   <YoutubePlay id={video.id} title={video.title} />
+                  <small>{video.by} on YouTube</small>
                 </article>
               ))}
             </div>
           </SpoilerGate>
 
-          <Pager prev={{ href: "/doomsday/reviews", title: "Reviews" }} next={{ href: "/mcu/basics/what-is-the-mcu", title: "MCU Explained" }} />
+          <Pager prev={{ href: "/doomsday/reviews", title: "Reviews and box office" }} next={{ href: "/news", title: "News" }} />
         </div>
       </section>
     </main>

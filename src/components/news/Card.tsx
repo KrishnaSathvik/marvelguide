@@ -1,102 +1,65 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { ReactNode } from "react";
 import { Spoiler } from "@/components/Spoiler";
-import type { NewsItem, NewsPara } from "@/content";
+import { Drawings } from "@/components/Zoom";
+import { newsDate, type NewsItem, type NewsTag } from "@/content";
 
-const TAG_CLASS: Record<NewsItem["tag"], string> = {
-  Official: "canon",
-  Canon: "canon",
-  Confirmed: "soft",
-  Report: "report",
-  Unconfirmed: "rumor",
+const TAG_CLASS: Record<NewsTag, string> = {
+  Confirmed: "canon",
+  Report: "soft",
   Rumor: "rumor",
-  Theory: "theory",
-  Debunked: "debunked",
+  "Fan theory": "theory",
+  "Not true": "debunked",
 };
 
-function Para({ p }: { p: NewsPara }) {
-  if (typeof p === "string") return <p>{p}</p>;
-  return (
-    <p>
-      <b>{p.label}</b> {p.text}
-    </p>
-  );
-}
-
-export function Sources({ links }: { links: NewsItem["links"] }) {
+function Sources({ links }: { links: NewsItem["links"] }) {
   if (!links.length) return null;
   return (
     <div className="src">
-      Sources:{" "}
-      {links.map((l) => (
-        <SourceLink key={l.url} href={l.url}>
-          {l.name}
-        </SourceLink>
-      ))}
+      {links.map((l) =>
+        l.url.startsWith("/") ? (
+          <Link key={l.url} href={l.url}>
+            {l.name}
+          </Link>
+        ) : (
+          <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer">
+            {l.name}
+          </a>
+        ),
+      )}
     </div>
-  );
-}
-
-function SourceLink({ href, children }: { href: string; children: ReactNode }) {
-  if (href.startsWith("/")) return <Link href={href}>{children}</Link>;
-  return (
-    <a href={href} target="_blank" rel="noopener noreferrer">
-      {children}
-    </a>
   );
 }
 
 export function Card({ n }: { n: NewsItem }) {
   return (
-    <article className={n.big ? "nc big rv" : "nc rv"} id={n.id}>
+    <article className={n.big ? "nc big" : "nc"} id={n.id}>
       <div className="top">
-        <small className="d">{n.source}</small>
         <span className={`tag ${TAG_CLASS[n.tag]}`}>{n.tag}</span>
+        <time dateTime={n.date}>{newsDate(n)}</time>
       </div>
-      <h3>{n.title}</h3>
-      {n.body.map((p, i) => (
-        <Para key={i} p={p} />
+      <h2>{n.title}</h2>
+      {n.body.map((p) => (
+        <p key={p}>{p}</p>
       ))}
-      {(n.spoiler || n.images) && (
+      {n.images && <Drawings images={n.images} credit="Drawings posted by Robert Downey Jr. on Instagram, December 25, 2026." />}
+      {n.spoiler && (
         <Spoiler>
-          {n.spoiler?.map((p, i) => (
-            <Para key={i} p={p} />
+          {n.spoiler.map((p) => (
+            <p key={p}>{p}</p>
           ))}
-          {n.images && (
+          {n.spoilerImages && (
             <div className="ig-grid">
-              {n.images.map((img) => (
+              {n.spoilerImages.map((img) => (
                 <figure key={img.src}>
-                  <Image src={img.src} alt={img.alt} width={img.w} height={img.h} sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" />
+                  <Image src={img.src} alt={img.alt} width={img.w} height={img.h} sizes="(max-width: 700px) 45vw, 200px" />
                 </figure>
               ))}
             </div>
           )}
         </Spoiler>
       )}
-      {n.spoilerList && (
-        <Spoiler>
-          <ul>
-            {n.spoilerList.map((li) => (
-              <li key={li}>{li}</li>
-            ))}
-          </ul>
-        </Spoiler>
-      )}
       <Sources links={n.links} />
     </article>
-  );
-}
-
-export function RumorCard({ n }: { n: NewsItem }) {
-  return (
-    <div className="rm rv" id={n.id}>
-      <span className={`tag ${TAG_CLASS[n.tag]}`}>{n.tag}</span>
-      <h3 className="rmh">{n.title}</h3>
-      {n.body.map((p, i) => (
-        <Para key={i} p={p} />
-      ))}
-      <Sources links={n.links} />
-    </div>
   );
 }

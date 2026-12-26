@@ -35,10 +35,10 @@ export function shuffle<T>(items: readonly T[], seed: string): T[] {
 
 export function rankFor(correct: number, total: number): { title: string; line: string } {
   const ratio = total === 0 ? 0 : correct / total;
-  if (ratio >= 0.9) return { title: "Doomsday ready", line: "You know the story this movie is pulling from." };
-  if (ratio >= 0.7) return { title: "Avengers level", line: "Strong recall. Only a few gaps left." };
-  if (ratio >= 0.45) return { title: "On the road", line: "You have the highlights. A few titles would fill the gaps." };
-  return { title: "Start with the guide", line: "The watch guide is the short path into the movie." };
+  if (ratio >= 0.9) return { title: "Worthy", line: "You could lift the hammer. Hardly anything gets past you." };
+  if (ratio >= 0.7) return { title: "Avenger", line: "Great score. Just a few gaps left." };
+  if (ratio >= 0.45) return { title: "In training", line: "You know the big moments. A rewatch would fill in the rest." };
+  return { title: "New recruit", line: "Everyone starts somewhere. Have a look around the guide and try again." };
 }
 
 export function normAnswer(s: string): string {

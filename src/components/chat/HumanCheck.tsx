@@ -103,10 +103,10 @@ export function HumanCheck({ onVerified }: { onVerified: () => void }) {
 
   return (
     <div className="chat-human">
-      <p>Quick check before you ask (keeps the guide free for everyone):</p>
+      <p>One quick check before you ask:</p>
       <div ref={box} />
-      {state === "loading" && <p className="chat-tool">Loading check…</p>}
-      {state === "checking" && <p className="chat-tool">Verifying…</p>}
+      {state === "loading" && <p className="chat-tool">Loading…</p>}
+      {state === "checking" && <p className="chat-tool">Checking…</p>}
       {state === "error" && <p className="chat-error">The check didn&apos;t go through. Reload the page and try again.</p>}
     </div>
   );

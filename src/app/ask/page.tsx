@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   ...pageMeta({
     title: "Ask the Watcher",
     description:
-      "Ask anything about the MCU and Avengers: Doomsday. An unofficial fan guide that labels rumors.",
+      "Ask anything about Marvel, Avengers: Doomsday or Secret Wars.",
     path: "/ask",
   }),
   // Reachable from the chat button, and kept out of the sitemap. Don't let it compete in search.

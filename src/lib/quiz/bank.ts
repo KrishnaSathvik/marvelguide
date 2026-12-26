@@ -33,18 +33,15 @@ export type Challenge =
   | (ChallengeBase & { type: "multi_select"; options: string[]; correctAnswers: string[] })
   | (ChallengeBase & { type: "true_false"; correctAnswer: boolean });
 
-export type Prediction = { id: string; question: string; options: ["Yes", "No"] };
-
-export type QuizKind = "pack" | "mix" | "hard" | "easy" | "daily" | "challenges" | "review";
+export type QuizKind = "readiness" | "pack" | "mix" | "hard" | "easy" | "daily" | "challenges" | "review";
 
 export type QuizPageInfo = {
   slug: string;
   title: string;
   /** Search-result title. The layout adds " · Marvel Guide". */
   seoTitle: string;
-  /** Search-result description. Kept off the page so the quiz stays simple. */
+  /** Search-result description. */
   seoDescription: string;
-  kicker: string;
   lede: string;
   kind: QuizKind;
   packId?: string;
@@ -54,7 +51,6 @@ export type QuizPageInfo = {
 type Bank = {
   questions: Question[];
   challengeExamples: Challenge[];
-  predictionPolls: { id: string; question: string; options: string[] }[];
   readiness: {
     tracks: { id: string; packId: string; sampleCount: number }[];
     optionalBonusPack: string;
@@ -66,39 +62,34 @@ const bank = raw as Bank;
 
 export const QUESTIONS: Question[] = bank.questions;
 export const CHALLENGES: Challenge[] = bank.challengeExamples;
-export const PREDICTIONS: Prediction[] = bank.predictionPolls.map((poll) => ({
-  id: poll.id,
-  question: poll.question,
-  options: ["Yes", "No"],
-}));
 
 const TRACK_TITLE: Record<string, string> = {
-  avengers: "Avengers and the Infinity Saga",
-  multiverse: "Multiverse and the TVA",
-  "x-men": "Legacy X-Men",
+  avengers: "Avengers",
+  multiverse: "Multiverse",
+  "x-men": "X-Men",
   "fantastic-four": "Fantastic Four",
   "new-avengers-wakanda": "New Avengers and Wakanda",
-  "confirmed-cast": "Confirmed Doomsday cast",
+  "confirmed-cast": "The cast",
 };
 
 /** Titles from the bank's watch list → a real page on this site. */
 const WATCH_HREF: Record<string, { href: string; why: string }> = {
   "The Avengers": { href: "/mcu/basics/films#film-the-avengers", why: "The first time the team shares a fight." },
   "Avengers: Infinity War": { href: "/mcu/basics/films#film-avengers-infinity-war", why: "The Snap, and why the stones matter." },
-  "Avengers: Endgame": { href: "/mcu/basics/films#film-avengers-endgame", why: "Where Steve stays, and where this story picks up." },
-  Loki: { href: "/mcu/basics/series#series-loki-s1-2", why: "The TVA, and the man holding the branches." },
+  "Avengers: Endgame": { href: "/mcu/basics/films#film-avengers-endgame", why: "Where Steve stays with Peggy." },
+  Loki: { href: "/mcu/basics/series#series-loki-s1-2", why: "The TVA, and how Loki holds it all together." },
   "Doctor Strange in the Multiverse of Madness": {
     href: "/mcu/basics/films#film-doctor-strange-in-the-multiverse-of-madness",
-    why: "Incursions, and what happened to Wanda.",
+    why: "Crashing universes, and what happened to Wanda.",
   },
-  "X-Men (2000)": { href: "/guide/watch#watch-xmen", why: "Xavier, Magneto, Cyclops, and Mystique." },
+  "X-Men (2000)": { href: "/guide/watch#watch-xmen", why: "Meet Professor X, Magneto, Cyclops and Mystique." },
   X2: { href: "/guide/watch#watch-x2", why: "Nightcrawler, and the split between Xavier and Magneto." },
-  "X-Men: Days of Future Past": { href: "/guide/watch", why: "The film that rewrites the Fox timeline. It sits with the X-Men titles on the watch list." },
+  "X-Men: Days of Future Past": { href: "/guide/watch", why: "The one that rewrites X-Men history." },
   "The Fantastic Four: First Steps": {
     href: "/mcu/basics/films#film-the-fantastic-four-first-steps",
     why: "Earth-828, and Doom's first scene.",
   },
-  "Thunderbolts*": { href: "/mcu/basics/films#film-thunderbolts", why: "The New Avengers, before the name sticks." },
+  "Thunderbolts*": { href: "/mcu/basics/films#film-thunderbolts", why: "How the New Avengers got together." },
   "Black Panther: Wakanda Forever": {
     href: "/mcu/basics/films#film-black-panther-wakanda-forever",
     why: "Shuri, Namor, and Talokan.",
@@ -107,7 +98,7 @@ const WATCH_HREF: Record<string, { href: string; why: string }> = {
     href: "/mcu/basics/films#film-captain-america-brave-new-world",
     why: "Sam Wilson with the shield.",
   },
-  "Official Doomsday cast guide": { href: "/guide/characters", why: "Who is confirmed, who is set up, and who is still a rumor." },
+  "Official Doomsday cast guide": { href: "/guide/characters", why: "Everyone in the movie, and who plays them." },
 };
 
 export type WatchRec = { title: string; href: string; why: string; trackId: string };
@@ -118,13 +109,19 @@ export type Asked = Question & { trackTitle?: string };
 
 export const QUIZ_PAGES: QuizPageInfo[] = [
   {
+    slug: "before-doomsday",
+    title: "Before Doomsday",
+    seoTitle: "Marvel Quiz Before Avengers: Doomsday",
+    seoDescription: "24 questions on the Avengers, X-Men, Fantastic Four and the multiverse. No spoilers for Avengers: Doomsday.",
+    lede: "24 questions on the stories that lead to Doomsday. No spoilers for the movie.",
+    kind: "readiness",
+  },
+  {
     slug: "infinity-saga",
     title: "The Infinity Saga",
     seoTitle: "Infinity Saga Quiz",
-    seoDescription:
-      "MCU trivia from Iron Man through Avengers: Endgame. The Infinity Stones, the team, and the choices Avengers: Doomsday is still living with.",
-    kicker: "Category",
-    lede: "Iron Man through Endgame. The stones, the team, and the choices that Doomsday is still living with.",
+    seoDescription: "Test yourself on Iron Man through Avengers: Endgame, from the first team to the last snap.",
+    lede: "Iron Man through Endgame.",
     kind: "pack",
     packId: "infinity-saga",
   },
@@ -132,29 +129,26 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     slug: "heroes-and-villains",
     title: "Heroes and villains",
     seoTitle: "Marvel Heroes and Villains Quiz",
-    seoDescription: "Name the heroes, villains, and rivalries the MCU expects you to know before Avengers: Doomsday.",
-    kicker: "Category",
-    lede: "Names, rivalries, and the people a Doomsday crowd is expected to already know.",
+    seoDescription: "How well do you know Marvel's heroes, villains and rivals? Ten quick questions.",
+    lede: "Names, powers and rivals.",
     kind: "pack",
     packId: "heroes-and-villains",
   },
   {
     slug: "artifacts-and-locations",
-    title: "Stones, artifacts, places",
-    seoTitle: "Infinity Stones Quiz",
-    seoDescription: "Where the Infinity Stones were hidden, what held them, and the places the MCU keeps coming back to.",
-    kicker: "Category",
-    lede: "Infinity Stones, the objects that held them, and the places the saga keeps coming back to.",
+    title: "Stones and places",
+    seoTitle: "Infinity Stones and Marvel Places Quiz",
+    seoDescription: "Where were the Infinity Stones hidden, and what held them? Ten questions on Marvel's famous objects and places.",
+    lede: "The Infinity Stones, magic objects and famous places.",
     kind: "pack",
     packId: "artifacts-and-locations",
   },
   {
     slug: "cosmic-and-spider-man",
-    title: "Cosmic Marvel and Spider-Man",
-    seoTitle: "Spider-Man and Cosmic Marvel Quiz",
-    seoDescription: "Trivia on Spider-Man, the Guardians, and the cosmic corners of the MCU outside the main Avengers lineup.",
-    kicker: "Category",
-    lede: "Space, the webs, and the corners of the MCU that sit outside the Avengers lineup.",
+    title: "Space and Spider-Man",
+    seoTitle: "Spider-Man and Guardians of the Galaxy Quiz",
+    seoDescription: "Ten questions on Spider-Man, the Guardians and Marvel's stories in space.",
+    lede: "Spider-Man, the Guardians and life in space.",
     kind: "pack",
     packId: "cosmic-and-spider-man",
   },
@@ -162,19 +156,17 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     slug: "multiverse",
     title: "The multiverse",
     seoTitle: "MCU Multiverse Quiz",
-    seoDescription: "The TVA, branched timelines, and incursions. The multiverse rules Avengers: Doomsday is built on.",
-    kicker: "Category",
-    lede: "The TVA, branched timelines, and incursions. This is the machinery Doomsday is built on.",
+    seoDescription: "The TVA, timelines and crashing universes. Ten questions on how the multiverse works.",
+    lede: "The TVA, timelines and other universes.",
     kind: "pack",
     packId: "multiverse",
   },
   {
     slug: "x-men",
-    title: "Legacy X-Men",
-    seoTitle: "X-Men Quiz",
-    seoDescription: "Trivia on the Fox X-Men films. Xavier, Magneto, and the legacy team returning for Avengers: Doomsday.",
-    kicker: "Category",
-    lede: "The Fox films. Xavier, Magneto, and the team Marvel brought back for Doomsday.",
+    title: "X-Men",
+    seoTitle: "X-Men Movie Quiz",
+    seoDescription: "Ten questions on the X-Men films, from Professor X and Magneto to Wolverine.",
+    lede: "The X-Men films.",
     kind: "pack",
     packId: "x-men-legacy",
   },
@@ -182,9 +174,8 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     slug: "fantastic-four",
     title: "Fantastic Four",
     seoTitle: "Fantastic Four Quiz",
-    seoDescription: "Earth-828 trivia. Reed, Sue, Johnny, Ben, and how The Fantastic Four: First Steps introduces Doctor Doom.",
-    kicker: "Category",
-    lede: "Earth-828. Reed, Sue, Johnny, Ben, and the first time this universe meets Doom.",
+    seoDescription: "Ten questions on Reed, Sue, Johnny and Ben, and the world of First Steps.",
+    lede: "Reed, Sue, Johnny, Ben and their world.",
     kind: "pack",
     packId: "fantastic-four",
   },
@@ -192,124 +183,111 @@ export const QUIZ_PAGES: QuizPageInfo[] = [
     slug: "new-avengers-and-wakanda",
     title: "New Avengers and Wakanda",
     seoTitle: "New Avengers and Wakanda Quiz",
-    seoDescription: "Thunderbolts*, the New Avengers, Talokan, and Wakanda. The people standing with Sam Wilson before Doomsday.",
-    kicker: "Category",
-    lede: "Thunderbolts*, Talokan, and the people standing next to Sam Wilson.",
+    seoDescription: "Ten questions on Thunderbolts*, the New Avengers, Wakanda and Talokan.",
+    lede: "Yelena's team, Shuri and Namor.",
     kind: "pack",
     packId: "new-avengers-and-wakanda",
   },
   {
     slug: "doctor-doom",
-    title: "Doctor Doom, the comics",
+    title: "Doctor Doom in the comics",
     seoTitle: "Doctor Doom Quiz",
-    seoDescription: "Comics trivia on Doctor Doom, Latveria, and Secret Wars. Separate from the Avengers: Doomsday movie.",
-    kicker: "Comics",
-    lede: "Latveria, the Fantastic Four, and Secret Wars on the page. This round is comics. It is separate from the movie, so skipping it does not change a readiness score.",
+    seoDescription: "How well do you know Doctor Doom from the comics? Ten questions on Latveria, his rivals and Secret Wars.",
+    lede: "Latveria, old rivals and Secret Wars.",
     kind: "pack",
     packId: "doctor-doom-comics",
     comics: true,
   },
   {
     slug: "doomsday-confirmed",
-    title: "Confirmed Doomsday cast",
+    title: "Who plays who?",
     seoTitle: "Avengers: Doomsday Cast Quiz",
-    seoDescription: "Who Marvel has confirmed for Avengers: Doomsday. Official names only, with no plot guesses.",
-    kicker: "Category",
-    lede: "Names Marvel has put on the official list. No plot guesses.",
+    seoDescription: "Match the actor to the character. Ten quick questions on the cast of Avengers: Doomsday.",
+    lede: "The actors in Doomsday.",
     kind: "pack",
     packId: "doomsday-confirmed",
   },
   {
     slug: "films-and-series",
-    title: "Movies and series",
+    title: "Movies and shows",
     seoTitle: "MCU Movies and Series Quiz",
-    seoDescription: "Match the story to the movie or Disney+ series, from the early MCU films through the shows.",
-    kicker: "Category",
-    lede: "Which story is which, from the early films through the Disney+ shows.",
+    seoDescription: "Which movie or show is it? Ten questions across the whole MCU.",
+    lede: "Which movie or show is it?",
     kind: "pack",
     packId: "films-and-series",
   },
   {
     slug: "legacy-and-comics",
-    title: "Legacy Marvel and comics",
+    title: "Marvel comics",
     seoTitle: "Marvel Comics Quiz",
-    seoDescription: "Comics and legacy Marvel trivia behind the names on screen. Separate from the MCU movie continuity.",
-    kicker: "Comics",
-    lede: "The page, not the screen. Useful if you want the history behind a name. Movie-only fans can skip it.",
+    seoDescription: "Ten questions on the comics behind the movies.",
+    lede: "The stories behind the movies.",
     kind: "pack",
     packId: "legacy-and-comics",
     comics: true,
   },
   {
     slug: "marvel-2026",
-    title: "Marvel 2026",
+    title: "Marvel in 2026",
     seoTitle: "Marvel 2026 Quiz",
-    seoDescription:
-      "Trivia on Wonder Man, Daredevil: Born Again, Spider-Man: Brand New Day, and VisionQuest. Recent-story answers stay hidden until you tap them.",
-    kicker: "Category",
-    lede: "Wonder Man, Daredevil: Born Again, Brand New Day, and VisionQuest. Explanations for this set stay blurred until you tap them.",
+    seoDescription: "Ten questions on Wonder Man, Daredevil: Born Again, Spider-Man: Brand New Day and VisionQuest.",
+    lede: "Wonder Man, Daredevil, Brand New Day and VisionQuest.",
     kind: "pack",
     packId: "marvel-2026",
   },
   {
     slug: "mcu",
-    title: "MCU trivia",
+    title: "A bit of everything",
     seoTitle: "MCU Trivia Quiz",
-    seoDescription: "A mixed MCU trivia quiz from films and series that are already out. No unreleased Avengers: Doomsday plot.",
-    kicker: "Mixed",
-    lede: "A mixed set from the films and series already out.",
+    seoDescription: "Ten mixed questions from across the MCU movies and shows.",
+    lede: "Ten mixed questions.",
     kind: "mix",
   },
   {
-    slug: "hard",
-    title: "Hard questions",
-    seoTitle: "Hard MCU Quiz",
-    seoDescription: "The harder MCU trivia questions. Multiple choice, with no unreleased Avengers: Doomsday plot.",
-    kicker: "Hard",
-    lede: "The difficult end of the bank. Still multiple choice, and no unreleased plot.",
-    kind: "hard",
-  },
-  {
     slug: "easy",
-    title: "Easy questions",
-    seoTitle: "Easy MCU Quiz",
-    seoDescription: "An easy MCU trivia warm-up. The same questions every time, with no unreleased movie plot.",
-    kicker: "Easy",
-    lede: "A warm-up. The same set every time, and no unreleased plot.",
+    title: "Easy",
+    seoTitle: "Easy Marvel Quiz",
+    seoDescription: "Ten easy Marvel questions. A good place to start for new fans.",
+    lede: "Ten easy ones to warm up.",
     kind: "easy",
   },
   {
+    slug: "hard",
+    title: "Hard",
+    seoTitle: "Hard Marvel Quiz",
+    seoDescription: "Only for real fans. The hardest Marvel questions we have.",
+    lede: "Only for real fans.",
+    kind: "hard",
+  },
+  {
     slug: "daily",
-    title: "Daily Marvel",
+    title: "Today's quiz",
     seoTitle: "Daily Marvel Quiz",
-    seoDescription: "A daily Marvel quiz. The same questions for everyone until the day changes. No account.",
-    kicker: "Today",
-    lede: "The same for everyone until the day rolls over. No account. Your score stays on this device.",
+    seoDescription: "Five new Marvel questions every day, the same for everyone.",
+    lede: "Five new questions every day, the same for everyone.",
     kind: "daily",
   },
   {
     slug: "challenges",
-    title: "Challenges",
-    seoTitle: "Marvel Timeline Challenge",
-    seoDescription: "Put MCU events in order, match a character to a clue, and take on short Marvel challenges.",
-    kicker: "Rounds",
-    lede: "Put a timeline back in order, match a name to a face, or take a character from one clue at a time.",
+    title: "Puzzles",
+    seoTitle: "Marvel Timeline and Matching Puzzles",
+    seoDescription: "Put Marvel movies in order, match heroes to names, and guess the character from clues.",
+    lede: "Put movies in order, match names and guess who.",
     kind: "challenges",
   },
   {
     slug: "review",
-    title: "Mistake review",
-    seoTitle: "Quiz Mistake Review",
-    seoDescription: "Replay the Marvel quiz questions you missed on this device.",
-    kicker: "Your misses",
-    lede: "Questions you got wrong on this device. Get one right and it leaves the pile.",
+    title: "Try again",
+    seoTitle: "Marvel Quiz: Try Your Missed Questions",
+    seoDescription: "Another go at the Marvel questions you missed.",
+    lede: "The questions you missed. Get one right and it goes away.",
     kind: "review",
   },
 ];
 
 export type QuizLink = { href: string; title: string };
 
-const HUB: QuizLink = { href: "/quizzes", title: "Quiz hub" };
+const HUB: QuizLink = { href: "/quizzes", title: "All quizzes" };
 
 function pageLink(page: QuizPageInfo): QuizLink {
   return { href: `/quizzes/${page.slug}`, title: page.title };
@@ -318,13 +296,9 @@ function pageLink(page: QuizPageInfo): QuizLink {
 /** Previous and next inside the list the visitor started: a category, or a way to play. */
 export function quizNeighbors(href: string): { prev: QuizLink; next: QuizLink } {
   const sets = QUIZ_PAGES.filter((page) => page.kind === "pack" || page.kind === "mix").map(pageLink);
-  const ways: QuizLink[] = [
-    ...QUIZ_PAGES.filter(
-      (page) => page.kind === "hard" || page.kind === "daily" || page.kind === "challenges" || page.kind === "review",
-    ).map(pageLink),
-    { href: "/doomsday/predictions", title: "Doomsday predictions" },
-    ...QUIZ_PAGES.filter((page) => page.kind === "easy").map(pageLink),
-  ];
+  const ways = [
+    ...["daily", "easy", "hard", "challenges", "readiness", "review"].flatMap((kind) => QUIZ_PAGES.filter((page) => page.kind === kind)),
+  ].map(pageLink);
   const list = sets.some((item) => item.href === href) ? sets : ways.some((item) => item.href === href) ? ways : null;
   if (!list) return { prev: HUB, next: sets[0] ?? HUB };
   const index = list.findIndex((item) => item.href === href);
@@ -367,6 +341,7 @@ export function questionsFor(page: QuizPageInfo): Question[] {
         QUESTIONS.filter((q) => q.continuity === "MCU" && q.spoilerPolicy !== "released-comics"),
         "mcu-mix",
       ).slice(0, 10);
+    case "readiness":
     case "daily":
     case "challenges":
     case "review":

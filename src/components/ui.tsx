@@ -6,48 +6,35 @@ import { Icon } from "./Icon";
 /* Small shared building blocks that mirror legacy markup/classes. */
 
 const TAGS: Record<string, [string, string]> = {
-  canon: ["canon", "Canon"],
-  soft: ["soft", "Soft canon"],
-  theory: ["theory", "Theory"],
-  report: ["report", "Report"],
-  edit: ["edit", "Editorial"],
+  theory: ["theory", "Fan theory"],
+  report: ["soft", "Report"],
   rumor: ["rumor", "Rumor"],
-  connected: ["soft", "Connected"],
 };
 
-/** Certainty label (legacy `tagH`). */
+/** Says when something is not certain. Facts from the movies carry no label. */
 export function Tag({ t }: { t?: string }) {
   const v = t && TAGS[t];
   if (!v) return null;
   return <span className={`tag ${v[0]}`}>{v[1]}</span>;
 }
 
-/** Kicker + big heading + lede at the top of a section (legacy `.kicker` / `.h2` / `.lede`). */
+/** Page heading: a title, with part of it in red, and one or two plain sentences under it. */
 export function SectionHead({
-  icon,
-  kicker,
   title,
   accent,
   after,
   lede,
 }: {
-  icon: string;
-  kicker: string;
-  /** Heading text before the red accent. */
   title: string;
   /** Red part of the heading. */
   accent?: string;
-  /** Heading text after the red accent. */
+  /** Heading text after the red part. */
   after?: string;
   lede?: ReactNode;
 }) {
   return (
     <>
-      <span className="kicker rv">
-        <Icon name={icon} />
-        <em style={{ color: "#fff" }}>{kicker}</em>
-      </span>
-      <h1 className="h2 rv">
+      <h1 className="h2">
         {title}
         {accent && (
           <>
@@ -57,13 +44,16 @@ export function SectionHead({
         )}
         {after && <> {after}</>}
       </h1>
-      {lede && <p className="lede rv">{lede}</p>}
+      {lede && <p className="lede">{lede}</p>}
     </>
   );
 }
 
-/** Breadcrumb: parent link › current label (legacy `.crumb`). `path` is this page, used only in the matching schema. */
-export function Crumb({ href, parent, label, path }: { href: string; parent: string; label: string; path: string }) {
+/**
+ * Tells search engines where this page sits. `path` is this page.
+ * With `back`, visitors also get a link to the parent. Pages with a section bar don't need one.
+ */
+export function Crumb({ href, parent, label, path, back }: { href: string; parent: string; label: string; path: string; back?: string }) {
   const data = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -75,11 +65,11 @@ export function Crumb({ href, parent, label, path }: { href: string; parent: str
   return (
     <>
       <script type="application/ld+json">{jsonLd(data)}</script>
-      <nav className="crumb" aria-label="Breadcrumb">
-        <Link href={href}>{parent}</Link>
-        <span aria-hidden="true">›</span>
-        <span>{label}</span>
-      </nav>
+      {back && (
+        <Link className="back" href={href}>
+          ← {back}
+        </Link>
+      )}
     </>
   );
 }
@@ -92,7 +82,7 @@ export function Pager({ prev, next }: { prev: PagerLink; next: PagerLink }) {
     <nav className="pager" aria-label="Pages">
       {prev ? (
         <Link className="pv" href={prev.href} prefetch>
-          <small>{prev.top ?? "← Back"}</small>
+          <small>← {prev.top ?? "Back"}</small>
           <b>{prev.title}</b>
         </Link>
       ) : (
@@ -103,7 +93,7 @@ export function Pager({ prev, next }: { prev: PagerLink; next: PagerLink }) {
       )}
       {next ? (
         <Link className="nx" href={next.href} prefetch>
-          <small>{next.top ?? "Next →"}</small>
+          <small>{next.top ?? "Next"} →</small>
           <b>{next.title}</b>
         </Link>
       ) : (
@@ -136,7 +126,7 @@ export function Row({
   children: ReactNode;
 }) {
   return (
-    <article id={id} className={["chap rv", className, index % 2 ? "flip" : ""].filter(Boolean).join(" ")} style={style}>
+    <article id={id} className={["chap", className, index % 2 ? "flip" : ""].filter(Boolean).join(" ")} style={style}>
       <div className="cimg">{media}</div>
       <div className="ctx">{children}</div>
     </article>

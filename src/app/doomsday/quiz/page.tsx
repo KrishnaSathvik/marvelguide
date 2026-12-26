@@ -1,43 +1,40 @@
 import type { Metadata } from "next";
 import { QuizPlayer } from "@/components/quiz/QuizPlayer";
-import { Reveal } from "@/components/Reveal";
+import { SpoilerNote } from "@/components/SpoilerNote";
 import { Crumb, Pager, SectionHead } from "@/components/ui";
-import { quizNeighbors, readinessSet } from "@/lib/quiz/bank";
+import { secretWarsSet } from "@/lib/quiz/secret-wars";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Avengers: Doomsday Quiz",
-  description:
-    "Find out if you are ready for Avengers: Doomsday. Questions on the Avengers, X-Men, Fantastic Four, the multiverse, Wakanda, and the confirmed cast. No movie plot.",
+  title: "Are You Ready for Secret Wars? The Avengers: Doomsday Quiz",
+  description: "15 questions on what happened in Avengers: Doomsday and what it means for Secret Wars. Contains spoilers.",
   path: "/doomsday/quiz",
 });
 
-export default function DoomsdayQuizPage() {
-  const set = readinessSet();
-  const step = quizNeighbors("/doomsday/quiz");
+const NEXT = { href: "/doomsday/predictions", title: "Secret Wars guesses" };
+
+export default function SecretWarsQuizPage() {
+  const set = secretWarsSet();
   return (
     <main>
+      <SpoilerNote />
       <section id="doomsday-quiz">
         <div className="wrap">
-          <Reveal />
-          <Crumb href="/quizzes" parent="Quizzes" label="Doomsday readiness" path="/doomsday/quiz" />
+          <Crumb href="/quizzes" parent="Quizzes" label="Are you ready for Secret Wars?" path="/doomsday/quiz" back="All quizzes" />
           <SectionHead
-            icon="flame"
-            kicker="No movie plot"
-            title="Doomsday"
-            accent="readiness"
-            lede="A short test across the teams that lead into the movie. A miss points at a title already on this site. The comics round is optional and stays off the score."
+            title="Are you ready for"
+            accent="Secret Wars?"
+            lede="15 questions on what happened in Doomsday and what comes next. Watch the movie first."
           />
           <QuizPlayer
-            quizId="readiness"
+            quizId="secret-wars"
             questions={set.questions}
             tracks={set.tracks}
             recommendations={set.recommendations}
-            bonus={set.bonus}
             sharePath="/doomsday/quiz"
-            next={step.next}
+            next={NEXT}
           />
-          <Pager prev={step.prev} next={step.next} />
+          <Pager prev={{ href: "/quizzes", title: "All quizzes" }} next={NEXT} />
         </div>
       </section>
     </main>

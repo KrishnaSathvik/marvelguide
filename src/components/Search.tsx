@@ -11,13 +11,23 @@ import { Icon } from "./Icon";
 type Indexed = SearchItem & { _t: string; _x: string };
 type IndexModule = typeof import("@/lib/search-index");
 
-const TRY = ["Doctor Doom", "Loki", "Incursion", "Earth-828", "Runtime", "Is Loki required?"];
+const TRY = ["Who dies", "Doctor Doom", "Loki", "Secret Wars", "Incursion", "Earth-828"];
 const norm = (s: string) =>
   s
     .toLowerCase()
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[\u2019']/g, "'");
+
+/** Too common to insist on, so "who is loki" still finds Loki. */
+const SMALL = new Set("a an the and or of to in on is are was who what when where why how did do does".split(" "));
+/** People type "die", "dies" and "died" for the same thing. */
+const SAME: Record<string, string[]> = { dies: ["die", "dies", "died", "dead"], die: ["die", "dies", "died", "dead"], died: ["die", "dies", "died", "dead"], dead: ["die", "dies", "died", "dead"] };
+const startsWord = (text: string, w: string) =>
+  (SAME[w] ?? [w]).some((v) => {
+    const at = ` ${text}`.search(new RegExp(`[^a-z0-9]${v.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}${SAME[w] ? "(?![a-z])" : ""}`));
+    return at !== -1;
+  });
 
 /** Wrap matched words in <mark> (legacy `hl`), without building HTML strings. */
 function highlight(s: string, words: string[]): ReactNode {
@@ -124,11 +134,16 @@ export function Search() {
         .map((it): [number, Indexed] | null => {
           let sc = 0;
           for (const w of words) {
-            const inT = it._t.includes(w),
-              inX = it._x.includes(w);
-            if (!inT && !inX) return null;
-            sc += inT ? (it._t.startsWith(w) ? 12 : 8) : 2;
+            // Match from the start of a word, so "dies" doesn't find "Diesel" and "who" doesn't find everything.
+            const inT = startsWord(it._t, w),
+              inX = startsWord(it._x, w);
+            if (!inT && !inX) {
+              if (SMALL.has(w)) continue;
+              return null;
+            }
+            sc += inT ? (it._t.startsWith(w) ? 12 : 8) : SMALL.has(w) ? 0 : 2;
           }
+          if (!sc) return null;
           if (it._t === whole) sc += 30;
           return [sc, it];
         })
@@ -206,7 +221,7 @@ export function Search() {
               setSel(0);
             }}
             onKeyDown={onInputKey}
-            placeholder="Search the MCU…"
+            placeholder="Search Marvel"
             autoComplete="off"
             spellCheck={false}
             aria-label="Search the site"
@@ -215,7 +230,9 @@ export function Search() {
             aria-controls="search-results"
             aria-activedescendant={list[sel] ? `sr-${sel}` : undefined}
           />
-          <kbd onClick={close}>Esc</kbd>
+          <button type="button" className="sclose" onClick={close}>
+            Close
+          </button>
         </div>
         <div className="chips">
           {groups.map((g) => (
@@ -239,7 +256,7 @@ export function Search() {
             <div className="none">Loading…</div>
           ) : !words.length && group === "All" ? (
             <div className="sempty">
-              <p>Type a film, character, place or word you don&apos;t get. Or try one of these:</p>
+              <p>Try a hero, a movie or a question.</p>
               <div className="try">
                 {TRY.map((t) => (
                   <button
@@ -265,7 +282,9 @@ export function Search() {
           ) : (
             <>
               {list.map((it, i) => {
-                const shown = maskSearchItem(it, spoilers);
+                const masked = maskSearchItem(it, spoilers);
+                // Doomsday results never give the plot away in the list. The page behind them does.
+                const shown = it.spoiler === "doomsday" ? { ...masked, title: it.safeTitle ?? it.title, text: "Doomsday spoilers" } : masked;
                 return (
                   <div
                     key={`${it.path}#${it.target ?? ""}:${it.title}`}
@@ -289,7 +308,7 @@ export function Search() {
               })}
               {total > list.length && (
                 <div className="more">
-                  Showing {list.length} of {total}. Type more to narrow it down.
+                  Showing the first {list.length}. Type more to narrow it down.
                 </div>
               )}
             </>

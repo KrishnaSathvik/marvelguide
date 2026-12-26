@@ -1,17 +1,15 @@
 import { SectionHead } from "@/components/ui";
 import { WatchList } from "./WatchList";
 
-export function WatchStep({ list }: { list?: string }) {
+export function WatchStep() {
   return (
     <>
       <SectionHead
-        icon="monitor-play"
-        kicker="Step 2 · What to watch"
-        title="The"
-        accent="watch list"
-        lede="What to watch before Secret Wars. Doomsday is in theaters, so the weekend list ends with it. The other lists are the titles that lead into that film. Mark titles as watched to track your progress."
+        title="What to"
+        accent="watch"
+        lede="Pick a list and tick off what you've seen. Your progress is saved on this device."
       />
-      <WatchList list={list} />
+      <WatchList />
     </>
   );
 }

@@ -1,51 +1,44 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
-import { Suspense, type ComponentType } from "react";
+import type { ComponentType } from "react";
 import { CharactersStep } from "@/components/guide/CharactersStep";
 import { DoomStep } from "@/components/guide/DoomStep";
 import { StoryStep } from "@/components/guide/StoryStep";
 import { UniversesStep } from "@/components/guide/UniversesStep";
 import { WatchStep } from "@/components/guide/WatchStep";
 import { Crumb, Pager } from "@/components/ui";
-import { doomsdayStepLabel, findStep, GUIDE_STEPS } from "@/lib/routes";
-import { Reveal } from "@/components/Reveal";
+import { SpoilerNote } from "@/components/SpoilerNote";
+import { doomsdayNeighbors, findStep, GUIDE_STEPS } from "@/lib/routes";
 
-const STEP: Record<string, { Body: ComponentType; alt?: boolean; description: string }> = {
+const STEP: Record<string, { Body: ComponentType; seo: string; description: string }> = {
   story: {
     Body: StoryStep,
-    description: "Nine chapters from Endgame to Doomsday, including Endgame: Encore and the VisionQuest finale.",
+    seo: "The Story Before Avengers: Doomsday, Explained",
+    description: "Everything that leads to Avengers: Doomsday in nine short chapters, from Endgame to VisionQuest. No spoilers for the movie.",
   },
   watch: {
     Body: WatchStep,
-    alt: true,
+    seo: "What to Watch Before Avengers: Secret Wars",
     description:
-      "What to watch before Avengers: Secret Wars: the weekend list ending with Doomsday, Disney+'s official 15, and deep cuts that include Endgame: Encore and VisionQuest.",
+      "Six titles for one weekend, Disney+'s own list of 15, or the extras. Pick a Marvel watch list and tick off what you've seen.",
   },
   universes: {
     Body: UniversesStep,
-    description: "Earth-616, Earth-828 and Earth-10005, plus the unidentified Earth-1127 from Endgame: Encore.",
+    seo: "Earth-616, Earth-828 and Earth-10005 Explained",
+    description: "The three universes in Avengers: Doomsday in plain words: who lives where, and why universes crash into each other.",
   },
   characters: {
     Body: CharactersStep,
-    alt: true,
-    description:
-      "The Avengers: Doomsday roster, including Doctor Strange, Scarlet Witch, Captain Marvel, Kate Bishop, and Ms. Marvel.",
+    seo: "Avengers: Doomsday Cast and Characters",
+    description: "Every character Marvel announced for Avengers: Doomsday, who plays them, and what to watch to meet them first.",
   },
   doom: {
     Body: DoomStep,
+    seo: "Why Does Doctor Doom Do It? His Plan Explained",
     description:
-      "What the Avengers: Doomsday trailers established about Doctor Doom, and what the film itself answered.",
+      "What Doctor Doom wants in Avengers: Doomsday, why he blames Steve Rogers, and why he looks like Tony Stark. Contains spoilers.",
   },
-};
-
-/** Search titles. Visible headings stay the short step names. The layout template adds " · Marvel Guide". */
-const SEO_TITLE: Partial<Record<(typeof GUIDE_STEPS)[number]["slug"], string>> = {
-  story: "The Story Before Avengers: Doomsday",
-  watch: "What to Watch Before Avengers: Secret Wars",
-  universes: "The Universes in Avengers: Doomsday",
-  characters: "Avengers: Doomsday Cast",
-  doom: "What Does Doctor Doom Want?",
 };
 
 export function generateStaticParams() {
@@ -56,71 +49,29 @@ export async function generateMetadata({ params }: PageProps<"/guide/[step]">): 
   const step = findStep((await params).step);
   return step
     ? pageMeta({
-        title: SEO_TITLE[step.slug] ?? step.title,
+        title: STEP[step.slug].seo,
         description: STEP[step.slug].description,
         path: `/guide/${step.slug}`,
       })
     : {};
 }
 
-export default function GuideStepPage({ params, searchParams }: PageProps<"/guide/[step]">) {
-  // params are read inside <Suspense> so client navigations stay instant (Cache Components).
-  return (
-    <main>
-      <Suspense fallback={<Fallback />}>
-        <Step params={params} searchParams={searchParams} />
-      </Suspense>
-    </main>
-  );
-}
-
-/** Shown only if a navigation arrives before the page's content (links prefetch it, so this is rare). */
-function Fallback() {
-  return (
-    <section>
-      <div className="wrap" style={{ minHeight: "60vh" }} />
-    </section>
-  );
-}
-
-function one(value: string | string[] | undefined) {
-  return Array.isArray(value) ? value[0] : value;
-}
-
-async function Step({
-  params,
-  searchParams,
-}: {
-  params: PageProps<"/guide/[step]">["params"];
-  searchParams: PageProps<"/guide/[step]">["searchParams"];
-}) {
+/** Every step is known at build time, so the page is sent whole instead of being filled in by a script. */
+export default async function GuideStepPage({ params }: PageProps<"/guide/[step]">) {
   const step = findStep((await params).step);
   if (!step) notFound();
-  const i = GUIDE_STEPS.indexOf(step);
-  const prev = GUIDE_STEPS[i - 1];
-  const next = GUIDE_STEPS[i + 1];
-  const { Body, alt } = STEP[step.slug];
-  const list = step.slug === "watch" ? one((await searchParams).list) : undefined;
+  const { Body } = STEP[step.slug];
+  const href = `/guide/${step.slug}`;
   return (
-    <section id={step.legacyId} className={alt ? "alt" : undefined}>
-      <div className="wrap">
-        <Reveal />
-        <Crumb
-          href="/guide/story"
-          parent="Doomsday Guide"
-          label={doomsdayStepLabel(`/guide/${step.slug}`)}
-          path={`/guide/${step.slug}`}
-        />
-        {step.slug === "watch" ? <WatchStep list={list} /> : <Body />}
-        <Pager
-          prev={prev ? { href: `/guide/${prev.slug}`, title: prev.title } : { href: "/", title: "Home" }}
-          next={
-            next
-              ? { href: `/guide/${next.slug}`, title: next.title }
-              : { href: "/doomsday/explained", title: "Ending explained" }
-          }
-        />
-      </div>
-    </section>
+    <main>
+      {step.slug === "doom" && <SpoilerNote />}
+      <section id={step.legacyId}>
+        <div className="wrap">
+          <Crumb href="/guide/story" parent="Doomsday" label={step.label} path={href} />
+          <Body />
+          <Pager {...doomsdayNeighbors(href)} />
+        </div>
+      </section>
+    </main>
   );
 }

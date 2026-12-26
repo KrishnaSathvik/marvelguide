@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { redirect } from "next/navigation";
 import { PosterGallery, PosterPager } from "@/components/PosterGallery";
-import { Icon } from "@/components/Icon";
+import { SectionHead } from "@/components/ui";
 import { Reveal } from "@/components/Reveal";
 import { doomPosterShots, POSTER_PAGE_SIZE, posterPageCount, posterPageHref, posterShots, secretWarsPosterShots } from "@/lib/posters";
 import { getArtMap } from "@/lib/art";
@@ -18,8 +18,8 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const total = secretWarsShots.length + doomPosterShots(await getArtMap()).length + movieShots.length;
   const { page } = pageFrom((await searchParams).page, posterPageCount(total));
   return pageMeta({
-    title: page > 1 ? `Posters, page ${page}` : "Posters",
-    description: `${total} posters. Secret Wars comic and fan art first, then the Doomsday one-sheets, then the movies.`,
+    title: page > 1 ? `Marvel Movie Posters, Page ${page}` : "Marvel Movie Posters: Doomsday, Secret Wars and Every MCU Film",
+    description: `${total} Marvel posters in full size: Secret Wars art, every Avengers: Doomsday poster, and all the MCU movies.`,
     path: posterPageHref(page),
   });
 }
@@ -39,8 +39,8 @@ function PosterBlock({ page, shots, pages }: { page: number; shots: readonly Pos
   const to = start + visible.length;
   return (
     <>
-      <p className="lede rv">
-        {from}–{to} of {shots.length}. Tap one to open the full file.
+      <p className="note">
+        {from} to {to} of {shots.length}
       </p>
       <PosterGallery shots={visible} />
       <PosterPager page={page} pages={pages} />
@@ -62,16 +62,11 @@ export default async function PostersPage({ searchParams }: Props) {
       <section className="poster-page">
         <div className="wrap">
           <Reveal />
-          <span className="kicker rv">
-            <Icon name="film" /> Full size
-          </span>
-          <h1 className="h2 rv">
-            Movie <span className="r">posters</span>
-          </h1>
+          <SectionHead title="Marvel" accent="posters" lede="Tap any poster to see it full size or save it." />
           <Suspense fallback={<PosterBlock page={1} shots={shots} pages={pages} />}>
             <PosterRequest searchParams={searchParams} shots={shots} pages={pages} />
           </Suspense>
-          <p className="disclaimer rv">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+          <p className="note">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
         </div>
       </section>
     </main>
